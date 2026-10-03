@@ -1,13 +1,15 @@
 import os
 import numpy as np
 import pandas as pd
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # CONFIG
 # ============================================================
 
-ROOT = r"C:\Users\SAI SUDHISH\Desktop\transferlab"
+ROOT = f"{_REPO_ROOT}"
 
 INPUT_PATH = os.path.join(
     ROOT,

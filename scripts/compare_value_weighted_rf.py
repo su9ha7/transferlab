@@ -3,27 +3,29 @@ import numpy as np
 
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # PATHS
 # ============================================================
 
-BASE = r"C:\Users\SAI SUDHISH\Desktop\transferlab"
+BASE = f"{_REPO_ROOT}"
 
 PER90_PATH = (
     BASE +
-    r"\data\processed\ml_ready_dataset_per90_enriched.csv"
+    "/data/processed/ml_ready_dataset_per90_enriched.csv"
 )
 
 CONTEXT_PATH = (
     BASE +
-    r"\data\processed\claude_style_features_context.csv"
+    "/data/processed/claude_style_features_context.csv"
 )
 
 OUTPUT_PATH = (
     BASE +
-    r"\data\processed\value_weighted_rf_results.csv"
+    "/data/processed/value_weighted_rf_results.csv"
 )
 
 

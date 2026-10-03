@@ -1,13 +1,15 @@
 import pandas as pd
 from pathlib import Path
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 # --------------------------------------------------
 # 1. Find the Forward folder
 # --------------------------------------------------
 
 base_path = Path(
-    r"..\data\raw\pl_archive\Premier-League-Stats-main"
-    r"\pl_stats\players\by_position\Forward"
+    f"{_REPO_ROOT}/data/raw/pl_archive/Premier-League-Stats-main"
+    "/pl_stats/players/by_position/Forward"
 )
 
 seasons = [

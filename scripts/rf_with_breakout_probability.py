@@ -3,6 +3,8 @@ import numpy as np
 
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
@@ -10,8 +12,8 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 # ============================================================
 
 DATA_PATH = (
-    r"C:\Users\SAI SUDHISH\Desktop\transferlab\data\processed"
-    r"\claude_style_features_context.csv"
+    f"{_REPO_ROOT}/data/processed"
+    "/claude_style_features_context.csv"
 )
 
 # Same 41-feature regression set

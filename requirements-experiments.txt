@@ -1,0 +1,6 @@
+# Optional: only needed to re-run archived experiments / data collection scripts
+-r requirements.txt
+lightgbm>=4.0       # lightgbm_market_experiment.py
+rapidfuzz>=3.0      # fuzzy name matching scripts
+requests>=2.31
+curl_cffi>=0.6      # collect_sofascore_outfield_stats.py

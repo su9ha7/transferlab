@@ -5,9 +5,11 @@ from pathlib import Path
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.metrics import roc_auc_score, average_precision_score
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
-ROOT = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+ROOT = Path(f"{_REPO_ROOT}")
 
 DATA_PATH = (
     ROOT

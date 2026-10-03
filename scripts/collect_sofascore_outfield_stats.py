@@ -2,8 +2,10 @@ import time
 import pandas as pd
 from pathlib import Path
 from curl_cffi import requests
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
-ROOT = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+ROOT = Path(f"{_REPO_ROOT}")
 OUT = ROOT / "data" / "processed" / "sofascore_outfield_season_stats.csv"
 
 SEASONS = {

@@ -1,0 +1,13 @@
+# Official environment used to produce the reported results (Python 3.14.7, Windows).
+# scikit-learn is pinned exactly: Random Forest output can change between versions.
+scikit-learn==1.9.1
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.7.0
+duckdb==1.5.5        # only for scripts that read the raw Transfermarkt DuckDB
+# Dashboard (app.py)
+streamlit==1.65.0
+plotly==7.1.0
+pytest>=7.4          # tests only

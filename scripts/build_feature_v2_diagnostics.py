@@ -1,13 +1,15 @@
 import pandas as pd
 import numpy as np
 from pathlib import Path
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # PATHS
 # ============================================================
 
-BASE_DIR = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+BASE_DIR = Path(f"{_REPO_ROOT}")
 
 INPUT = BASE_DIR / "data" / "processed" / "claude_style_features_context.csv"
 OUTPUT = BASE_DIR / "data" / "processed" / "feature_v2_diagnostics.csv"

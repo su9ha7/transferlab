@@ -2,6 +2,8 @@ import pandas as pd
 import re
 import unicodedata
 from rapidfuzz import process, fuzz
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ==================================================
@@ -9,7 +11,7 @@ from rapidfuzz import process, fuzz
 # ==================================================
 
 ml = pd.read_csv(
-    r"..\data\processed\ml_ready_dataset_enriched.csv"
+    f"{_REPO_ROOT}/data/processed/ml_ready_dataset_enriched.csv"
 )
 
 
@@ -66,8 +68,8 @@ ml["source_season"] = (
 # ==================================================
 
 base = (
-    r"..\data\raw\pl_archive\Premier-League-Stats-main"
-    r"\pl_stats\players\by_position"
+    f"{_REPO_ROOT}/data/raw/pl_archive/Premier-League-Stats-main"
+    "/pl_stats/players/by_position"
 )
 
 positions = [

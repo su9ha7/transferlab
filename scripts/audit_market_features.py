@@ -1,11 +1,13 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
-BASE = r"C:\Users\SAI SUDHISH\Desktop\transferlab"
+BASE = f"{_REPO_ROOT}"
 
 PATH = (
     BASE +
-    r"\data\processed\ml_ready_dataset_position_enriched.csv"
+    "/data/processed/ml_ready_dataset_position_enriched.csv"
 )
 
 df = pd.read_csv(PATH)

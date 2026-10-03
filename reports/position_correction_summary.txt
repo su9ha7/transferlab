@@ -1,0 +1,45 @@
+POSITION CORRECTION IMPACT (wide_neutral mapping)
+============================================================
+Rows: 1666
+Rows whose position changed: 76
+Rows with any changed model feature: 1447
+  of which position unchanged (percentile shifted only): 1371
+
+Rows changed per column:
+position                                 76
+pos_Attack                               59
+pos_Midfield                             73
+pos_Defender                             20
+attack_shots_per_90                      56
+attack_shots_on_target_per_90            56
+attack_touches_box_per_90                57
+attack_successful_dribbles_per_90        56
+attack_unsuccessful_dribbles_per_90      56
+midfield_key_passes_per_90               70
+midfield_through_balls_per_90            56
+midfield_passes_per_90                   71
+midfield_recoveries_per_90               71
+midfield_tackles_won_per_90              67
+midfield_ground_duels_won_per_90         71
+midfield_ground_duels_per_90             71
+defender_tackles_won_per_90              19
+defender_interceptions_per_90            19
+defender_clearances_per_90               20
+defender_aerial_duels_won_per_90         18
+defender_aerial_duels_per_90             19
+defender_ground_duels_won_per_90         20
+defender_ground_duels_per_90             20
+defender_passes_per_90                   20
+mv_pct_within_position_season          1447
+minutes_pct_within_position_season     1313
+
+Position counts (snapshot -> corrected):
+            snapshot  corrected
+position                       
+Defender         608        610
+Midfield         492        467
+Attack           437        460
+Goalkeeper       129        129
+
+Untouched columns verified identical: 35
+Output: data/processed/market_acceleration_features_2020_2024_season_position.csv

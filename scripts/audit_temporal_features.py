@@ -1,17 +1,19 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # PATHS
 # ============================================================
 
-BASE = r"C:\Users\SAI SUDHISH\Desktop\transferlab\data\processed"
+BASE = f"{_REPO_ROOT}/data/processed"
 
-SOURCE_FILE = BASE + r"\ml_ready_dataset_per90_enriched.csv"
-CONTEXT_FILE = BASE + r"\claude_style_features_context.csv"
+SOURCE_FILE = BASE + "/ml_ready_dataset_per90_enriched.csv"
+CONTEXT_FILE = BASE + "/claude_style_features_context.csv"
 
-OUTPUT_FILE = BASE + r"\temporal_feature_audit.csv"
+OUTPUT_FILE = BASE + "/temporal_feature_audit.csv"
 
 
 # ============================================================

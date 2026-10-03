@@ -10,6 +10,8 @@ from sklearn.ensemble import (
 
 from sklearn.impute import SimpleImputer
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
@@ -17,7 +19,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 # ============================================================
 
 ROOT = Path(
-    r"C:\Users\SAI SUDHISH\Desktop\transferlab"
+    f"{_REPO_ROOT}"
 )
 
 DATA_PATH = (

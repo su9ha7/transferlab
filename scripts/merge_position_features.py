@@ -3,13 +3,15 @@ import numpy as np
 import re
 import unicodedata
 from pathlib import Path
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # PATHS
 # ============================================================
 
-ROOT = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+ROOT = Path(f"{_REPO_ROOT}")
 
 ML_FILE = ROOT / "data" / "processed" / "ml_ready_dataset_enriched.csv"
 

@@ -3,13 +3,15 @@ import numpy as np
 
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # CONFIG
 # ============================================================
 
-DATA_PATH = r"C:\Users\SAI SUDHISH\Desktop\transferlab\data\processed\claude_style_features_context.csv"
+DATA_PATH = f"{_REPO_ROOT}/data/processed/claude_style_features_context.csv"
 
 N_ESTIMATORS = 500
 MAX_FEATURES = 0.5
@@ -405,8 +407,8 @@ print(summary.to_string(index=False))
 # ============================================================
 
 OUTPUT_PATH = (
-    r"C:\Users\SAI SUDHISH\Desktop\transferlab"
-    r"\data\processed\rolling_validation_results.csv"
+    f"{_REPO_ROOT}"
+    "/data/processed/rolling_validation_results.csv"
 )
 
 results_df.to_csv(

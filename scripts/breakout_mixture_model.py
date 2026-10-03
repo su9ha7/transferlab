@@ -17,13 +17,15 @@ from sklearn.metrics import (
     brier_score_loss,
 )
 from sklearn.model_selection import StratifiedKFold
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # CONFIG
 # ============================================================
 
-ROOT = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+ROOT = Path(f"{_REPO_ROOT}")
 
 DATA_FILE = (
     ROOT

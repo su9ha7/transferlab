@@ -4,13 +4,15 @@ from pathlib import Path
 from rapidfuzz import fuzz
 import unicodedata
 import re
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # ACTUAL PROJECT ROOT
 # ============================================================
 
-ROOT = Path(r"C:\Users\SAI SUDHISH\Desktop\transferlab")
+ROOT = Path(f"{_REPO_ROOT}")
 
 MAPPING = ROOT / "data" / "processed" / "sofascore_transfermarkt_gk_mapping_validated.csv"
 DB = ROOT / "data" / "raw" / "transfermarket" / "transfermarkt-datasets.duckdb"

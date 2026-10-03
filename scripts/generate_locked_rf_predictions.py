@@ -4,19 +4,25 @@ import pandas as pd
 
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.impute import SimpleImputer
+from pathlib import Path as _Path
+_REPO_ROOT = _Path(__file__).resolve().parents[1]  # project root, derived from this file's location
 
 
 # ============================================================
 # CONFIG
 # ============================================================
 
-ROOT = r"C:\Users\SAI SUDHISH\Desktop\transferlab"
+ROOT = f"{_REPO_ROOT}"
 
+# Official input: season-specific positions from historical lineups
+# (scripts/apply_season_positions.py, wide_neutral policy). The original
+# snapshot-position dataset, market_acceleration_features_2020_2024.csv,
+# is kept unchanged as an archived reference.
 DATA_PATH = os.path.join(
     ROOT,
     "data",
     "processed",
-    "market_acceleration_features_2020_2024.csv"
+    "market_acceleration_features_2020_2024_season_position.csv"
 )
 
 OUTPUT_PATH = os.path.join(
@@ -342,9 +348,7 @@ for validation_season in VALIDATION_SEASONS:
             validation_season,
 
         "player":
-            valid["player"].values
-            if "player" in valid.columns
-            else "Unknown",
+            valid["player_name"].values,
 
         "current_market_value_eur":
             current_value,
