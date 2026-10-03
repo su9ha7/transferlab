@@ -1,0 +1,39 @@
+POSITION AUDIT (snapshot vs season-specific lineup position) - policy: tm_taxonomy
+================================================================
+Player-seasons: 1666
+Changed position vs snapshot: 117 (7.0%)
+Players with >=1 changed season: 81 of 686
+No historical lineup position (snapshot fallback): 0
+Unresolved ties (snapshot kept / alphabetical): 1
+Unmapped lineup position labels (ignored): []
+
+Source of season position:
+source
+gb1_starts         1610
+all_comp_starts      37
+gb1_bench            18
+tie                   1
+
+Changed by season:
+        sum  count
+season            
+2020     24    334
+2021     23    321
+2022     20    335
+2023     23    341
+2024     27    335
+
+Transitions (snapshot -> season):
+snapshot_position  season_position
+Defender           Midfield           44
+Attack             Midfield           35
+Midfield           Attack             27
+                   Defender            8
+Defender           Attack              2
+Attack             Defender            1
+
+Changed rows by minutes played:
+band
+<450       14
+450-900    18
+900+       79

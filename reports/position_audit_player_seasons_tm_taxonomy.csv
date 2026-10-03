@@ -1,0 +1,1667 @@
+player_name,player_id,season,minutes_played,snapshot_position,season_position,source,changed,gb1_starts_voting,share_of_voting_starts,gb1_starts_by_slot
+Aaron Connolly,434207,2020,790.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+Aaron Cresswell,92571,2020,3172.0,Defender,Defender,gb1_starts,False,36,1.0,Left-Back:21; Centre-Back:15
+Aaron Ramsdale,427568,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Aaron Wan-Bissaka,477758,2020,3060.0,Defender,Defender,gb1_starts,False,34,1.0,Right-Back:34
+Abdoulaye Doucouré,127187,2020,2451.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:18; Defensive Midfield:10; Right Midfield:1
+Adam Lallana,43530,2020,1588.0,Midfield,Midfield,gb1_starts,False,16,0.875,Central Midfield:7; Attacking Midfield:6; Centre-Forward:1; Defensive Midfield:1; Second Striker:1
+Adam Webster,212847,2020,2595.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Adama Traoré,204103,2020,2642.0,Attack,Attack,gb1_starts,False,28,0.893,Right Winger:12; Centre-Forward:7; Left Winger:5; Right Midfield:2; Left Midfield:1; Second Striker:1
+Ademola Lookman,406040,2020,2751.0,Attack,Attack,gb1_starts,False,31,0.71,Left Winger:17; Attacking Midfield:8; Centre-Forward:3; Right Winger:2; Left Midfield:1
+Ainsley Maitland-Niles,285845,2020,1719.0,Defender,Midfield,gb1_starts,True,19,0.895,Central Midfield:13; Right Midfield:3; Left-Back:2; Left Midfield:1
+Alex Iwobi,242631,2020,1539.0,Attack,Attack,gb1_starts,False,17,0.588,Right Winger:9; Right Midfield:5; Attacking Midfield:1; Left Winger:1; Left Midfield:1
+Alex McCarthy,95976,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,30,1.0,Goalkeeper:30
+Alex Oxlade-Chamberlain,143424,2020,244.0,Midfield,Midfield,gb1_bench,False,2,0.5,Central Midfield:1; Right Winger:1
+Alex Telles,255755,2020,691.0,Defender,Defender,gb1_starts,False,8,1.0,Left-Back:8
+Alexandre Lacazette,93720,2020,1928.0,Attack,Attack,gb1_starts,False,22,1.0,Centre-Forward:22
+Alexis Mac Allister,534033,2020,1116.0,Midfield,Midfield,gb1_starts,False,13,0.923,Attacking Midfield:9; Central Midfield:2; Centre-Forward:1; Right Midfield:1
+Alisson,105470,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,33,1.0,Goalkeeper:33
+Allan,126422,2020,2052.0,Midfield,Midfield,gb1_starts,False,23,1.0,Defensive Midfield:20; Central Midfield:3
+Allan Saint-Maximin,272642,2020,1568.0,Attack,Attack,gb1_starts,False,19,1.0,Second Striker:10; Left Winger:7; Centre-Forward:2
+Alphonse Areola,120629,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Andreas Christensen,196948,2020,1371.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Andrew Robertson,234803,2020,3385.0,Defender,Defender,gb1_starts,False,38,1.0,Left-Back:38
+Andriy Yarmolenko,69015,2020,,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Andros Townsend,61842,2020,2259.0,Attack,Attack,gb1_starts,False,25,1.0,Right Winger:24; Left Winger:1
+André Gomes,221025,2020,1568.0,Midfield,Midfield,gb1_starts,False,17,1.0,Central Midfield:12; Defensive Midfield:3; Attacking Midfield:1; Right Midfield:1
+Angelo Ogbonna,48002,2020,2493.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Anthony Gordon,503733,2020,,Attack,Attack,gb1_starts,False,1,1.0,Left Winger:1
+Anthony Martial,182877,2020,1485.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:12; Left Winger:5
+Antonio Rüdiger,86202,2020,1710.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+Anwar El Ghazi,183720,2020,1612.0,Attack,Attack,gb1_starts,False,17,1.0,Left Winger:16; Right Winger:1
+Arthur Masuaku,181380,2020,1008.0,Defender,Defender,gb1_starts,False,12,0.75,Left-Back:9; Left Midfield:3
+Ashley Barnes,63200,2020,1336.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:11; Second Striker:4
+Ashley Westwood,91317,2020,3411.0,Midfield,Midfield,gb1_starts,False,38,1.0,Central Midfield:23; Defensive Midfield:15
+Axel Tuanzebe,342046,2020,402.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Aymeric Laporte,176553,2020,1343.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:13; Left-Back:1
+Ayoze Pérez,246968,2020,1332.0,Attack,Attack,gb1_starts,False,15,0.8,Right Winger:7; Attacking Midfield:3; Second Striker:3; Centre-Forward:2
+Ben Chilwell,316125,2020,2290.0,Defender,Defender,gb1_starts,False,27,0.593,Left-Back:16; Left Midfield:11
+Ben Davies,192765,2020,,Defender,Defender,gb1_starts,False,14,0.929,Left-Back:10; Centre-Back:3; Left Midfield:1
+Ben Godfrey,343475,2020,2683.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:18; Left-Back:8; Right-Back:3
+Ben Johnson,468002,2020,517.0,Defender,Midfield,gb1_starts,True,5,1.0,Left Midfield:5
+Ben Mee,74810,2020,2694.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Ben White,335721,2020,3194.0,Defender,Defender,gb1_starts,False,36,0.778,Centre-Back:26; Defensive Midfield:7; Right-Back:2; Right Midfield:1
+Benjamin Mendy,157495,2020,955.0,Defender,Defender,gb1_starts,False,11,0.818,Left-Back:9; Left Midfield:2
+Bernardo Silva,241641,2020,2071.0,Midfield,Midfield,gb1_starts,False,24,0.875,Central Midfield:11; Attacking Midfield:8; Right Midfield:2; Centre-Forward:1; Left Winger:1; Right Winger:1
+Bernd Leno,72476,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+Bertrand Traoré,131996,2020,2333.0,Attack,Attack,gb1_starts,False,29,1.0,Right Winger:28; Left Winger:1
+Billy Gilmour,423744,2020,259.0,Midfield,Midfield,gb1_starts,False,3,1.0,Defensive Midfield:2; Central Midfield:1
+Brandon Williams,507700,2020,187.0,Defender,Defender,gb1_starts,False,2,1.0,Right-Back:2
+Bruno Fernandes,240306,2020,3105.0,Midfield,Midfield,gb1_starts,False,35,0.971,Attacking Midfield:34; Right Winger:1
+Bukayo Saka,433177,2020,2559.0,Attack,Midfield,gb1_starts,True,30,0.7,Left Midfield:9; Right Midfield:9; Right Winger:5; Central Midfield:3; Left-Back:3; Left Winger:1
+Callum Hudson-Odoi,392768,2020,1057.0,Attack,Attack,all_comp_starts,False,10,0.5,Right Midfield:5; Right Winger:3; Second Striker:2
+Callum Wilson,123682,2020,2085.0,Attack,Attack,gb1_starts,False,23,1.0,Centre-Forward:23
+Calum Chambers,215118,2020,752.0,Defender,Defender,gb1_starts,False,8,1.0,Right-Back:8
+Caoimhín Kelleher,340918,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Cenk Tosun,45671,2020,,Attack,Attack,all_comp_starts,False,0,,
+Charlie Taylor,195633,2020,2429.0,Defender,Defender,gb1_starts,False,28,1.0,Left-Back:28
+Cheikhou Kouyaté,66934,2020,3123.0,Midfield,Defender,gb1_starts,True,35,0.914,Centre-Back:32; Defensive Midfield:3
+Chris Wood,108725,2020,2750.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:32
+Christian Pulisic,315779,2020,1736.0,Attack,Attack,gb1_starts,False,18,0.556,Attacking Midfield:8; Left Winger:5; Right Winger:5
+Ché Adams,346779,2020,2673.0,Attack,Attack,gb1_starts,False,30,1.0,Centre-Forward:30
+Ciaran Clark,98240,2020,1893.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Conor Coady,128901,2020,3304.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Craig Dawson,121477,2020,1926.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Curtis Jones,433188,2020,1178.0,Midfield,Midfield,gb1_starts,False,13,1.0,Central Midfield:13
+Cédric Soares,112988,2020,745.0,Defender,Defender,gb1_starts,False,8,1.0,Left-Back:5; Right-Back:3
+César Azpilicueta,57500,2020,2191.0,Defender,Defender,gb1_starts,False,24,0.875,Centre-Back:14; Right-Back:7; Right Midfield:3
+Dale Stephens,49755,2020,258.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:3
+Dan Burn,134270,2020,2059.0,Defender,Defender,gb1_starts,False,23,0.957,Centre-Back:11; Left-Back:11; Left Midfield:1
+Daniel Amartey,214056,2020,719.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:7; Right-Back:1
+Daniel James,319301,2020,911.0,Attack,Attack,gb1_starts,False,11,1.0,Right Winger:8; Left Winger:3
+Daniel Podence,256977,2020,1676.0,Attack,Attack,gb1_starts,False,22,0.682,Attacking Midfield:7; Second Striker:7; Left Winger:4; Centre-Forward:3; Right Winger:1
+Danny Ings,134294,2020,2185.0,Attack,Attack,gb1_starts,False,26,1.0,Centre-Forward:26
+Danny Welbeck,67063,2020,1546.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:16; Left Winger:1
+David de Gea,59377,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,26,1.0,Goalkeeper:26
+Davinson Sánchez,341429,2020,1486.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:17
+Declan Rice,357662,2020,2879.0,Midfield,Midfield,gb1_starts,False,32,1.0,Defensive Midfield:32
+Dele Alli,207929,2020,618.0,Midfield,Midfield,gb1_starts,False,7,1.0,Attacking Midfield:7
+Demarai Gray,292417,2020,,Attack,Attack,all_comp_starts,False,0,,
+Diego Llorente,246291,2020,1205.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:14
+Diogo Jota,340950,2020,1113.0,Attack,Attack,gb1_starts,False,12,1.0,Left Winger:5; Right Winger:4; Centre-Forward:3
+Divock Origi,148368,2020,182.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Dominic Calvert-Lewin,306024,2020,2874.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:32
+Donny van de Beek,288255,2020,513.0,Midfield,Midfield,gb1_starts,False,4,1.0,Central Midfield:3; Attacking Midfield:1
+Douglas Luiz,447661,2020,2789.0,Midfield,Midfield,gb1_starts,False,32,1.0,Defensive Midfield:30; Central Midfield:2
+Dwight Gayle,196522,2020,505.0,Attack,Attack,gb1_starts,False,4,1.0,Centre-Forward:3; Right Winger:1
+Dwight McNeil,584769,2020,3071.0,Attack,Midfield,gb1_starts,True,34,0.529,Left Midfield:16; Left Winger:16; Right Midfield:2
+Eberechi Eze,479999,2020,2562.0,Midfield,Midfield,gb1_starts,False,29,0.862,Left Midfield:15; Central Midfield:5; Attacking Midfield:4; Left Winger:3; Right Midfield:1; Right Winger:1
+Eddie Nketiah,340324,2020,414.0,Attack,Attack,gb1_starts,False,4,1.0,Centre-Forward:4
+Ederson,238223,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Edinson Cavani,48280,2020,1368.0,Attack,Attack,gb1_starts,False,13,1.0,Centre-Forward:13
+Edouard Mendy,442531,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,31,1.0,Goalkeeper:31
+Emil Krafth,184528,2020,1290.0,Defender,Defender,gb1_starts,False,14,1.0,Right-Back:9; Centre-Back:5
+Emile Smith Rowe,392765,2020,1448.0,Midfield,Midfield,gb1_starts,False,18,1.0,Attacking Midfield:15; Left Midfield:3
+Emiliano Martínez,111873,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Eric Bailly,286384,2020,915.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Eric Dier,175722,2020,2520.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Erik Pieters,43763,2020,1262.0,Defender,Defender,gb1_starts,False,13,0.846,Left-Back:10; Left Midfield:2; Right-Back:1
+Ezri Konsa,413403,2020,3195.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:33; Right-Back:2
+Fabian Delph,50362,2020,261.0,Midfield,Midfield,gb1_starts,False,2,1.0,Left Midfield:2
+Fabian Schär,135343,2020,1246.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:13
+Fabinho,225693,2020,2564.0,Midfield,Defender,gb1_starts,True,28,0.607,Centre-Back:17; Defensive Midfield:11
+Federico Fernández,85475,2020,2082.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:24
+Fernandinho,26267,2020,1184.0,Midfield,Midfield,gb1_starts,False,12,1.0,Defensive Midfield:10; Central Midfield:2
+Ferran Torres,398184,2020,1305.0,Attack,Attack,gb1_starts,False,15,0.933,Right Winger:7; Centre-Forward:4; Left Winger:3; Attacking Midfield:1
+Fraser Forster,52570,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,8,1.0,Goalkeeper:8
+Fred,191614,2020,2395.0,Midfield,Midfield,gb1_starts,False,27,1.0,Defensive Midfield:18; Central Midfield:9
+Fábio Silva,505653,2020,1355.0,Attack,Attack,gb1_starts,False,11,1.0,Centre-Forward:10; Left Winger:1
+Gabriel,435338,2020,,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Gabriel Jesus,363205,2020,2059.0,Attack,Attack,gb1_starts,False,22,1.0,Centre-Forward:20; Left Winger:2
+Gabriel Martinelli,655488,2020,587.0,Attack,Attack,gb1_starts,False,7,1.0,Left Winger:6; Centre-Forward:1
+Giovani Lo Celso,348795,2020,950.0,Midfield,Midfield,gb1_starts,False,11,1.0,Central Midfield:4; Attacking Midfield:3; Defensive Midfield:2; Right Midfield:2
+Granit Xhaka,111455,2020,2522.0,Midfield,Midfield,gb1_starts,False,29,0.828,Central Midfield:13; Defensive Midfield:11; Left-Back:4; Centre-Back:1
+Hakim Ziyech,217111,2020,1179.0,Attack,Midfield,gb1_starts,True,15,0.533,Attacking Midfield:7; Right Winger:7; Right Midfield:1
+Hamza Choudhury,341501,2020,314.0,Midfield,Midfield,gb1_starts,False,4,1.0,Defensive Midfield:3; Central Midfield:1
+Harry Kane,132098,2020,3085.0,Attack,Attack,gb1_starts,False,35,1.0,Centre-Forward:35
+Harry Maguire,177907,2020,3048.0,Defender,Defender,gb1_starts,False,34,1.0,Centre-Back:34
+Harry Winks,249126,2020,861.0,Midfield,Midfield,gb1_starts,False,9,1.0,Defensive Midfield:9
+Harvey Barnes,398065,2020,1949.0,Attack,Midfield,gb1_starts,True,22,0.636,Left Midfield:12; Left Winger:7; Attacking Midfield:2; Centre-Forward:1
+Heung-min Son,91845,2020,,Attack,Attack,gb1_starts,False,36,0.972,Left Winger:29; Centre-Forward:4; Right Winger:2; Attacking Midfield:1
+Hugo Lloris,17965,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Ibrahima Diallo,413032,2020,1012.0,Midfield,Midfield,gb1_starts,False,10,1.0,Central Midfield:8; Defensive Midfield:2
+Illan Meslier,542586,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+Isaac Hayden,206225,2020,1944.0,Midfield,Midfield,gb1_starts,False,22,0.773,Defensive Midfield:13; Centre-Back:5; Central Midfield:4
+Issa Diop,272622,2020,1379.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Jack Butland,128899,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Jack Cork,40613,2020,1353.0,Midfield,Midfield,gb1_starts,False,15,1.0,Defensive Midfield:8; Central Midfield:7
+Jack Grealish,203460,2020,2184.0,Attack,Attack,gb1_starts,False,24,0.708,Left Winger:17; Attacking Midfield:7
+Jack Harrison,417346,2020,2855.0,Attack,Attack,gb1_starts,False,34,0.765,Left Winger:22; Left Midfield:5; Right Winger:4; Right Midfield:3
+Jack Stephens,163744,2020,1539.0,Defender,Defender,gb1_starts,False,17,0.941,Centre-Back:11; Left-Back:4; Defensive Midfield:1; Right-Back:1
+Jacob Murphy,199527,2020,1621.0,Attack,Midfield,gb1_starts,True,17,0.765,Right Midfield:13; Right Winger:3; Right-Back:1
+Jacob Ramsey,503749,2020,617.0,Midfield,Midfield,gb1_starts,False,6,0.833,Central Midfield:5; Right Winger:1
+Jakub Moder,384461,2020,648.0,Midfield,Midfield,gb1_starts,False,7,1.0,Left Midfield:6; Central Midfield:1
+Jamaal Lascelles,183318,2020,1627.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+Jamal Lewis,346018,2020,1833.0,Defender,Defender,gb1_starts,False,20,0.8,Left-Back:16; Left Midfield:4
+James Justin,413220,2020,2070.0,Defender,Defender,gb1_starts,False,23,0.739,Left-Back:11; Right-Back:5; Left Midfield:4; Right Midfield:2; Centre-Back:1
+James Maddison,294057,2020,2103.0,Midfield,Midfield,gb1_starts,False,24,1.0,Attacking Midfield:23; Central Midfield:1
+James McArthur,41416,2020,1471.0,Midfield,Midfield,gb1_starts,False,17,1.0,Central Midfield:11; Defensive Midfield:6
+James Milner,3333,2020,1062.0,Midfield,Midfield,gb1_starts,False,11,0.909,Central Midfield:10; Right-Back:1
+James Tarkowski,173504,2020,3240.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+James Tomkins,61592,2020,552.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+James Ward-Prowse,181579,2020,3420.0,Midfield,Midfield,gb1_starts,False,38,0.974,Central Midfield:31; Defensive Midfield:6; Right-Back:1
+Jamie Shackleton,534700,2020,455.0,Midfield,Midfield,gb1_starts,False,3,0.667,Central Midfield:1; Defensive Midfield:1; Right-Back:1
+Jamie Vardy,197838,2020,2844.0,Attack,Attack,gb1_starts,False,31,1.0,Centre-Forward:31
+Jan Bednarek,243028,2020,3101.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:33; Right-Back:3
+Jannik Vestergaard,99331,2020,2575.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Japhet Tanganga,346478,2020,488.0,Defender,Defender,gb1_starts,False,6,1.0,Right-Back:6
+Jarrod Bowen,314875,2020,2576.0,Attack,Attack,gb1_starts,False,30,0.967,Right Winger:22; Centre-Forward:6; Attacking Midfield:1; Second Striker:1
+Javier Manquillo,162029,2020,826.0,Defender,Defender,gb1_starts,False,10,1.0,Right-Back:10
+Jay Rodríguez,53360,2020,1256.0,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:9; Second Striker:2; Right Winger:1
+Jaïro Riedewald,241481,2020,1817.0,Midfield,Midfield,gb1_starts,False,19,1.0,Defensive Midfield:10; Central Midfield:9
+Jean-Philippe Gbamin,182894,2020,11.0,Defender,Midfield,gb1_bench,True,0,,
+Jean-Philippe Mateta,420002,2020,217.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Jeff Hendrick,148262,2020,1424.0,Midfield,Midfield,gb1_starts,False,17,1.0,Right Midfield:7; Central Midfield:5; Defensive Midfield:5
+Jeffrey Schlupp,157506,2020,1425.0,Midfield,Midfield,gb1_starts,False,15,0.867,Left Midfield:5; Central Midfield:4; Right Midfield:4; Centre-Forward:1; Left Winger:1
+Jesse Lingard,141660,2020,1424.0,Midfield,Midfield,gb1_starts,False,16,0.688,Attacking Midfield:11; Centre-Forward:3; Left Winger:2
+Joachim Andersen,260827,2020,2730.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Joe Gomez,256178,2020,590.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Joe Rodon,297212,2020,732.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:8
+Joe Willock,340329,2020,1215.0,Midfield,Midfield,gb1_starts,False,13,1.0,Central Midfield:7; Attacking Midfield:5; Right Midfield:1
+Joel Matip,82105,2020,691.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Joel Ward,92572,2020,2255.0,Defender,Defender,gb1_starts,False,25,1.0,Right-Back:25
+Joelinton,333241,2020,1985.0,Midfield,Attack,gb1_starts,True,23,1.0,Centre-Forward:16; Left Winger:4; Right Winger:3
+John McGinn,193116,2020,3330.0,Midfield,Midfield,gb1_starts,False,37,1.0,Central Midfield:35; Attacking Midfield:1; Defensive Midfield:1
+John Ruddy,29712,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+John Stones,186590,2020,1934.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Jonjo Shelvey,71292,2020,2617.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:14; Defensive Midfield:14; Left Midfield:1
+Jonjoe Kenny,258883,2020,,Defender,Defender,gb1_starts,False,1,1.0,Right-Back:1
+Jonny Evans,42412,2020,2476.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Jonny Otto,175446,2020,,Defender,Midfield,gb1_starts,True,7,0.571,Left Midfield:4; Left-Back:3
+Jordan Ayew,108354,2020,2097.0,Attack,Attack,gb1_starts,False,23,1.0,Centre-Forward:12; Right Winger:8; Left Winger:3
+Jordan Henderson,61651,2020,1707.0,Midfield,Midfield,gb1_starts,False,20,0.6,Defensive Midfield:9; Centre-Back:8; Central Midfield:3
+Jordan Pickford,130164,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,31,1.0,Goalkeeper:31
+Jorginho,102017,2020,2014.0,Midfield,Midfield,gb1_starts,False,23,1.0,Defensive Midfield:23
+Josh Brownhill,293569,2020,2814.0,Midfield,Midfield,gb1_starts,False,32,0.938,Central Midfield:14; Right Midfield:9; Defensive Midfield:5; Second Striker:2; Attacking Midfield:1; Left Midfield:1
+Joshua King,91059,2020,138.0,Attack,Attack,all_comp_starts,False,0,,
+João Cancelo,182712,2020,2302.0,Defender,Defender,gb1_starts,False,27,0.889,Right-Back:14; Left-Back:10; Right Midfield:2; Central Midfield:1
+João Moutinho,29364,2020,2533.0,Midfield,Midfield,gb1_starts,False,28,1.0,Central Midfield:20; Defensive Midfield:6; Attacking Midfield:2
+Joël Veltman,111195,2020,2282.0,Defender,Defender,gb1_starts,False,25,0.64,Right Midfield:9; Centre-Back:8; Right-Back:8
+Juan Mata,44068,2020,509.0,Midfield,Attack,all_comp_starts,True,6,0.5,Attacking Midfield:3; Right Winger:3
+Jóhann Berg Gudmundsson,89231,2020,1366.0,Attack,Attack,gb1_starts,False,16,1.0,Right Winger:16
+Kai Havertz,309400,2020,1521.0,Attack,Midfield,gb1_starts,True,18,0.556,Attacking Midfield:10; Centre-Forward:6; Right Winger:2
+Kalvin Phillips,351749,2020,2429.0,Midfield,Midfield,gb1_starts,False,28,0.964,Defensive Midfield:27; Centre-Back:1
+Karl Darlow,99397,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,25,1.0,Goalkeeper:25
+Kasper Schmeichel,16911,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Keinan Davis,412660,2020,266.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Kelechi Iheanacho,295330,2020,1456.0,Attack,Attack,gb1_starts,False,16,1.0,Centre-Forward:15; Second Striker:1
+Kepa Arrizabalaga,192279,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,6,1.0,Goalkeeper:6
+Kevin De Bruyne,88755,2020,2001.0,Midfield,Midfield,gb1_starts,False,23,0.87,Attacking Midfield:15; Central Midfield:5; Centre-Forward:3
+Kevin Long,111114,2020,636.0,Defender,Defender,gb1_starts,False,7,1.0,Centre-Back:7
+Ki-Jana Hoever,485583,2020,574.0,Defender,Defender,gb1_starts,False,5,1.0,Right-Back:5
+Kieran Tierney,300716,2020,2301.0,Defender,Defender,gb1_starts,False,26,0.923,Left-Back:18; Centre-Back:6; Left Midfield:2
+Konstantinos Tsimikas,338070,2020,6.0,Defender,Defender,all_comp_starts,False,0,,
+Kortney Hause,233124,2020,630.0,Defender,Defender,gb1_starts,False,7,1.0,Centre-Back:7
+Kurt Zouma,157509,2020,2027.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Kyle Walker,95424,2020,1946.0,Defender,Defender,gb1_starts,False,22,1.0,Right-Back:21; Centre-Back:1
+Kyle Walker-Peters,341051,2020,2648.0,Defender,Defender,gb1_starts,False,30,1.0,Right-Back:30
+Leander Dendoncker,168157,2020,2500.0,Midfield,Midfield,gb1_starts,False,28,0.786,Defensive Midfield:18; Centre-Back:6; Central Midfield:4
+Leandro Trossard,144028,2020,2620.0,Attack,Attack,gb1_starts,False,30,0.567,Attacking Midfield:13; Centre-Forward:5; Left Winger:5; Second Striker:5; Right Winger:2
+Lewis Dunk,148153,2020,2932.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Liam Cooper,75067,2020,2187.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Lucas Digne,126664,2020,2682.0,Defender,Defender,gb1_starts,False,30,0.7,Left-Back:21; Left Midfield:9
+Lucas Moura,77100,2020,1402.0,Attack,Attack,gb1_starts,False,14,0.857,Right Winger:6; Second Striker:4; Centre-Forward:1; Attacking Midfield:1; Left Winger:1; Left Midfield:1
+Luka Milivojevic,74300,2020,2363.0,Midfield,Midfield,gb1_starts,False,27,1.0,Defensive Midfield:19; Central Midfield:8
+Lukasz Fabianski,29692,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+Luke Ayling,67420,2020,3401.0,Defender,Defender,gb1_starts,False,38,1.0,Right-Back:25; Centre-Back:13
+Luke Shaw,183288,2020,2655.0,Defender,Defender,gb1_starts,False,30,1.0,Left-Back:30
+Luke Thomas,505194,2020,969.0,Defender,Midfield,gb1_starts,True,12,0.75,Left Midfield:9; Left-Back:3
+Manuel Lanzini,135853,2020,560.0,Midfield,Midfield,gb1_starts,False,5,1.0,Attacking Midfield:3; Central Midfield:1; Defensive Midfield:1
+Marc Albrighton,61560,2020,1743.0,Midfield,Midfield,gb1_starts,False,17,1.0,Right Midfield:16; Left Midfield:1
+Marcos Alonso,112515,2020,959.0,Defender,Midfield,gb1_starts,True,11,0.636,Left Midfield:7; Left-Back:4
+Marcus Rashford,258923,2020,2928.0,Attack,Attack,gb1_starts,False,33,1.0,Left Winger:19; Centre-Forward:9; Right Winger:5
+Mark Noble,31835,2020,706.0,Midfield,Midfield,gb1_starts,False,8,1.0,Defensive Midfield:3; Attacking Midfield:2; Central Midfield:2; Right Midfield:1
+Martin Dúbravka,74960,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,13,1.0,Goalkeeper:13
+Martin Ødegaard,316264,2020,866.0,Midfield,Midfield,gb1_starts,False,9,1.0,Attacking Midfield:9
+Marvelous Nakamba,324882,2020,751.0,Midfield,Midfield,gb1_starts,False,9,1.0,Defensive Midfield:9
+Marçal,137745,2020,621.0,Defender,Defender,gb1_starts,False,7,0.714,Left-Back:5; Left Midfield:2
+Mason Greenwood,532826,2020,1824.0,Attack,Attack,gb1_starts,False,21,1.0,Right Winger:14; Centre-Forward:6; Second Striker:1
+Mason Holgate,348623,2020,2289.0,Defender,Defender,gb1_starts,False,26,0.962,Right-Back:15; Centre-Back:10; Defensive Midfield:1
+Mason Mount,346483,2020,2892.0,Midfield,Midfield,gb1_starts,False,32,0.969,Attacking Midfield:23; Central Midfield:4; Left Midfield:3; Right Midfield:1; Right Winger:1
+Matej Vydra,101500,2020,1366.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Mateo Kovacic,51471,2020,1818.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:11; Central Midfield:10
+Mateusz Klich,92738,2020,2395.0,Midfield,Midfield,gb1_starts,False,28,1.0,Central Midfield:15; Attacking Midfield:10; Defensive Midfield:3
+Matt Doherty,171679,2020,1238.0,Defender,Defender,gb1_starts,False,13,0.923,Right-Back:11; Left-Back:1; Right Midfield:1
+Matt Ritchie,92469,2020,1352.0,Midfield,Midfield,gb1_starts,False,15,0.733,Left Midfield:10; Left-Back:4; Right Midfield:1
+Matt Targett,250478,2020,3405.0,Defender,Defender,gb1_starts,False,38,1.0,Left-Back:38
+Matthew Lowton,102258,2020,3060.0,Defender,Defender,gb1_starts,False,34,1.0,Right-Back:34
+Matty Cash,425334,2020,2378.0,Defender,Defender,gb1_starts,False,28,1.0,Right-Back:28
+Maximilian Kilman,525247,2020,1307.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:13; Left-Back:1
+Michael Keane,118534,2020,2989.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Michail Antonio,104124,2020,1983.0,Attack,Attack,gb1_starts,False,24,1.0,Centre-Forward:24
+Miguel Almirón,272999,2020,2436.0,Attack,Midfield,gb1_starts,True,28,0.714,Attacking Midfield:11; Central Midfield:7; Right Winger:4; Centre-Forward:3; Left Midfield:2; Left Winger:1
+Mohamed Elneny,160438,2020,1542.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:16; Central Midfield:1
+Mohamed Salah,148455,2020,3079.0,Attack,Attack,gb1_starts,False,34,1.0,Right Winger:30; Centre-Forward:4
+Mohammed Salisu,563963,2020,842.0,Defender,Defender,gb1_starts,False,8,1.0,Left-Back:5; Centre-Back:3
+Morgan Gibbs-White,429014,2020,410.0,Midfield,Attack,gb1_starts,True,4,0.75,Attacking Midfield:1; Centre-Forward:1; Left Winger:1; Right Winger:1
+Morgan Sanson,174094,2020,291.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:2; Defensive Midfield:1
+Moussa Djenepo,485424,2020,1238.0,Attack,Attack,gb1_starts,False,15,0.867,Left Winger:11; Right Winger:2; Left Midfield:1; Right Midfield:1
+Moussa Sissoko,46001,2020,1577.0,Midfield,Midfield,gb1_starts,False,15,1.0,Defensive Midfield:6; Central Midfield:5; Right Midfield:4
+N'Golo Kanté,225083,2020,2145.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:18; Central Midfield:6
+Naby Keïta,302215,2020,523.0,Midfield,Midfield,gb1_starts,False,7,1.0,Central Midfield:7
+Nampalys Mendy,111051,2020,1458.0,Midfield,Midfield,gb1_starts,False,15,1.0,Defensive Midfield:15
+Nathan Aké,177476,2020,797.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:8; Left-Back:1
+Nathan Redmond,129078,2020,1730.0,Attack,Attack,gb1_starts,False,17,0.941,Left Winger:6; Second Striker:6; Right Winger:3; Centre-Forward:1; Right Midfield:1
+Nathan Tella,340322,2020,742.0,Attack,Attack,gb1_starts,False,7,1.0,Second Striker:4; Right Winger:2; Left Winger:1
+Nathaniel Clyne,85177,2020,1147.0,Defender,Defender,gb1_starts,False,13,1.0,Right-Back:13
+Neal Maupay,217115,2020,2517.0,Attack,Attack,gb1_starts,False,29,0.966,Centre-Forward:23; Second Striker:4; Attacking Midfield:1; Left Winger:1
+Neco Williams,503680,2020,248.0,Defender,Defender,gb1_starts,False,3,1.0,Right-Back:3
+Nemanja Matić,74683,2020,1101.0,Midfield,Midfield,gb1_starts,False,12,1.0,Defensive Midfield:12
+Nick Pope,192080,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,32,1.0,Goalkeeper:32
+Nicolas Pépé,343052,2020,1612.0,Attack,Attack,gb1_starts,False,16,1.0,Right Winger:13; Left Winger:3
+Nélson Semedo,231572,2020,2988.0,Defender,Defender,gb1_starts,False,34,0.676,Right-Back:21; Right Midfield:10; Left-Back:2; Right Winger:1
+Oleksandr Zinchenko,203853,2020,1474.0,Defender,Defender,gb1_starts,False,15,0.933,Left-Back:14; Central Midfield:1
+Ollie Watkins,324358,2020,3329.0,Attack,Attack,gb1_starts,False,37,1.0,Centre-Forward:37
+Oriol Romeu,66100,2020,1767.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:12; Central Midfield:8
+Ozan Kabak,361260,2020,803.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Pablo Fornals,357885,2020,2581.0,Midfield,Midfield,gb1_starts,False,31,0.839,Left Midfield:15; Attacking Midfield:7; Left Winger:5; Right Midfield:4
+Pablo Marí,210178,2020,900.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Pascal Groß,82873,2020,2481.0,Midfield,Midfield,gb1_starts,False,27,1.0,Central Midfield:13; Right Midfield:7; Defensive Midfield:5; Attacking Midfield:2
+Pascal Struijk,410708,2020,2076.0,Defender,Defender,gb1_starts,False,22,0.773,Centre-Back:17; Defensive Midfield:5
+Patrick Bamford,183334,2020,3062.0,Attack,Attack,gb1_starts,False,37,1.0,Centre-Forward:37
+Paul Dummett,170321,2020,1256.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:9; Left-Back:5
+Paul Pogba,122153,2020,1896.0,Midfield,Midfield,gb1_starts,False,21,1.0,Central Midfield:12; Left Midfield:6; Defensive Midfield:2; Right Midfield:1
+Pedro Neto,487465,2020,2558.0,Attack,Attack,gb1_starts,False,30,0.933,Left Winger:13; Right Winger:8; Second Striker:4; Centre-Forward:3; Attacking Midfield:2
+Phil Foden,406635,2020,1613.0,Midfield,Midfield,gb1_starts,False,17,0.647,Left Midfield:8; Central Midfield:3; Left Winger:3; Right Winger:2; Centre-Forward:1
+Pierre-Emerick Aubameyang,58864,2020,2336.0,Attack,Attack,gb1_starts,False,26,1.0,Left Winger:13; Centre-Forward:12; Right Winger:1
+Pierre-Emile Højbjerg,167799,2020,3420.0,Midfield,Midfield,gb1_starts,False,38,1.0,Defensive Midfield:34; Central Midfield:4
+Raheem Sterling,134425,2020,2537.0,Attack,Attack,gb1_starts,False,28,0.964,Left Winger:20; Centre-Forward:4; Right Winger:3; Attacking Midfield:1
+Raphinha,411295,2020,2363.0,Attack,Attack,gb1_starts,False,26,0.692,Right Winger:15; Right Midfield:4; Left Winger:3; Left Midfield:3; Attacking Midfield:1
+Rayan Aït-Nouri,578391,2020,1403.0,Defender,Defender,gb1_starts,False,16,0.688,Left-Back:11; Left Midfield:5
+Raúl Jiménez,206040,2020,824.0,Attack,Attack,gb1_starts,False,10,1.0,Centre-Forward:9; Right Winger:1
+Reece James,472423,2020,2367.0,Defender,Defender,gb1_starts,False,25,0.6,Right-Back:13; Right Midfield:10; Centre-Back:2
+Ricardo Pereira,215876,2020,958.0,Defender,Midfield,gb1_starts,True,10,0.6,Right Midfield:6; Right-Back:2; Left-Back:1; Right Winger:1
+Richarlison,378710,2020,2867.0,Attack,Attack,gb1_starts,False,33,1.0,Centre-Forward:16; Left Winger:16; Right Winger:1
+Riyad Mahrez,171424,2020,1954.0,Attack,Attack,gb1_starts,False,23,0.957,Right Winger:21; Centre-Forward:1; Right Midfield:1
+Rob Holding,253341,2020,2558.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Robert Sánchez,403151,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,27,1.0,Goalkeeper:27
+Robin Koch,328784,2020,1131.0,Defender,Defender,gb1_starts,False,13,0.846,Centre-Back:11; Defensive Midfield:2
+Robin Olsen,75458,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,7,1.0,Goalkeeper:7
+Rodri,357565,2020,2747.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:31
+Rodrigo,131505,2020,1286.0,Attack,Midfield,gb1_starts,True,14,0.786,Attacking Midfield:11; Second Striker:2; Centre-Forward:1
+Romain Saïss,204198,2020,2408.0,Defender,Defender,gb1_starts,False,27,0.963,Centre-Back:23; Left-Back:3; Left Midfield:1
+Ross Barkley,131978,2020,1576.0,Midfield,Midfield,gb1_starts,False,18,1.0,Attacking Midfield:16; Central Midfield:2
+Ruben Loftus-Cheek,202886,2020,1974.0,Midfield,Midfield,gb1_starts,False,22,0.909,Attacking Midfield:14; Central Midfield:3; Right Midfield:3; Centre-Forward:2
+Ryan Bertrand,40611,2020,2599.0,Defender,Defender,gb1_starts,False,29,1.0,Left-Back:28; Right-Back:1
+Ryan Fraser,146795,2020,925.0,Attack,Attack,gb1_starts,False,9,0.778,Left Winger:4; Second Striker:3; Central Midfield:1; Attacking Midfield:1
+Ryan Fredericks,140191,2020,567.0,Defender,Defender,gb1_starts,False,6,0.667,Right-Back:4; Left Midfield:1; Right Midfield:1
+Rúben Dias,258004,2020,2845.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Rúben Neves,225161,2020,2679.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:28; Central Midfield:3
+Sadio Mané,200512,2020,2810.0,Attack,Attack,gb1_starts,False,31,1.0,Left Winger:30; Right Winger:1
+Saïd Benrahma,290532,2020,1389.0,Attack,Attack,all_comp_starts,False,14,0.5,Attacking Midfield:5; Left Winger:5; Left Midfield:2; Right Winger:1; Second Striker:1
+Scott McTominay,315969,2020,2127.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:20; Central Midfield:4
+Sead Kolasinac,94005,2020,,Defender,Defender,gb1_starts,False,1,1.0,Centre-Back:1
+Sean Longstaff,346707,2020,1406.0,Midfield,Midfield,gb1_starts,False,15,1.0,Central Midfield:11; Defensive Midfield:4
+Sergio Reguilón,282429,2020,2248.0,Defender,Defender,gb1_starts,False,26,0.885,Left-Back:23; Left Midfield:3
+Shane Long,37304,2020,,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Solly March,209212,2020,1675.0,Attack,Midfield,gb1_starts,True,19,1.0,Left Midfield:18; Right Midfield:1
+Steven Alzate,476237,2020,897.0,Midfield,Midfield,gb1_starts,False,10,1.0,Central Midfield:6; Defensive Midfield:2; Left Midfield:2
+Steven Bergwijn,284165,2020,1211.0,Attack,Attack,gb1_starts,False,13,1.0,Right Winger:9; Left Winger:3; Centre-Forward:1
+Stuart Armstrong,130765,2020,2771.0,Midfield,Midfield,gb1_starts,False,32,1.0,Right Midfield:16; Left Midfield:9; Central Midfield:6; Defensive Midfield:1
+Stuart Dallas,158764,2020,3410.0,Defender,Midfield,gb1_starts,True,38,0.526,Left-Back:10; Central Midfield:9; Right-Back:8; Attacking Midfield:7; Right Midfield:4
+Séamus Coleman,68390,2020,1613.0,Defender,Defender,gb1_starts,False,18,0.611,Right-Back:11; Right Midfield:7
+Takumi Minamino,165793,2020,1006.0,Attack,Attack,gb1_starts,False,11,0.818,Left Winger:7; Centre-Forward:2; Attacking Midfield:1; Right Midfield:1
+Tanguy Ndombélé,450936,2020,2106.0,Midfield,Midfield,gb1_starts,False,28,1.0,Attacking Midfield:12; Defensive Midfield:8; Central Midfield:7; Left Midfield:1
+Tariq Lamptey,504148,2020,889.0,Defender,Midfield,gb1_starts,True,11,0.909,Right Midfield:10; Right-Back:1
+Theo Walcott,33713,2020,1641.0,Attack,Attack,gb1_starts,False,20,1.0,Right Winger:11; Centre-Forward:3; Left Winger:3; Second Striker:3
+Thiago Alcántara,60444,2020,1858.0,Midfield,Midfield,gb1_starts,False,20,1.0,Central Midfield:15; Defensive Midfield:5
+Thiago Silva,29241,2020,1938.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Thomas Partey,230784,2020,1534.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:17; Central Midfield:1
+Timo Werner,170527,2020,2603.0,Attack,Attack,gb1_starts,False,29,1.0,Centre-Forward:14; Left Winger:12; Second Striker:3
+Timothy Castagne,262226,2020,2346.0,Defender,Defender,gb1_starts,False,27,0.667,Right-Back:11; Left Midfield:5; Centre-Back:4; Right Midfield:4; Left-Back:3
+Tom Davies,314210,2020,1426.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:10; Central Midfield:5; Left Midfield:1; Right Midfield:1
+Tomáš Souček,283628,2020,3419.0,Midfield,Midfield,gb1_starts,False,38,1.0,Defensive Midfield:32; Central Midfield:6
+Trent Alexander-Arnold,314353,2020,3033.0,Defender,Defender,gb1_starts,False,34,1.0,Right-Back:34
+Trezeguet,234189,2020,1166.0,Attack,Attack,gb1_starts,False,12,1.0,Right Winger:8; Left Winger:4
+Tyler Roberts,296986,2020,1338.0,Attack,Midfield,gb1_starts,True,14,0.857,Attacking Midfield:12; Second Striker:2
+Tyrick Mitchell,730893,2020,1710.0,Defender,Defender,gb1_starts,False,19,1.0,Left-Back:19
+Tyrone Mings,253677,2020,3195.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Vicente Guaita,64399,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Victor Lindelöf,184573,2020,2586.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:28; Right-Back:1
+Virgil van Dijk,139208,2020,371.0,Defender,Defender,gb1_starts,False,5,1.0,Centre-Back:5
+Vladimír Coufal,157672,2020,3055.0,Defender,Defender,gb1_starts,False,34,0.765,Right-Back:26; Right Midfield:8
+Wesley Fofana,475411,2020,2264.0,Defender,Defender,gb1_starts,False,27,1.0,Centre-Back:27
+Wilfred Ndidi,274839,2020,2179.0,Midfield,Midfield,gb1_starts,False,25,0.84,Defensive Midfield:21; Centre-Back:4
+Wilfried Zaha,145988,2020,2614.0,Attack,Attack,gb1_starts,False,29,1.0,Centre-Forward:20; Left Winger:9
+Will Smallbone,444211,2020,173.0,Midfield,Midfield,gb1_starts,False,2,1.0,Left Midfield:1; Right Midfield:1
+Willy Boly,142310,2020,1880.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Willy Caballero,19948,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Yan Valery,406008,2020,,Defender,Defender,gb1_starts,False,1,1.0,Right-Back:1
+Yerry Mina,289446,2020,1939.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Youri Tielemans,249565,2020,3358.0,Midfield,Midfield,gb1_starts,False,37,1.0,Defensive Midfield:21; Central Midfield:15; Attacking Midfield:1
+Yves Bissouma,410425,2020,3111.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:23; Central Midfield:12
+Zack Steffen,221624,2020,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Çağlar Söyüncü,320141,2020,1816.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+İlkay Gündoğan,53622,2020,2030.0,Midfield,Midfield,gb1_starts,False,23,1.0,Central Midfield:23
+Aaron Cresswell,92571,2021,2728.0,Defender,Defender,gb1_starts,False,31,1.0,Left-Back:27; Centre-Back:4
+Aaron Ramsdale,427568,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,34,1.0,Goalkeeper:34
+Aaron Wan-Bissaka,477758,2021,1794.0,Defender,Defender,gb1_starts,False,20,0.9,Right-Back:17; Right Midfield:2; Left-Back:1
+Abdoulaye Doucouré,127187,2021,2538.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:21; Defensive Midfield:8
+Adam Armstrong,250426,2021,1414.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:16; Left Winger:1
+Adam Forshaw,121257,2021,1529.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:9; Central Midfield:8
+Adam Lallana,43530,2021,1560.0,Midfield,Midfield,gb1_starts,False,18,0.944,Defensive Midfield:8; Central Midfield:7; Attacking Midfield:2; Centre-Forward:1
+Adam Webster,212847,2021,1431.0,Defender,Defender,gb1_starts,False,16,1.0,Centre-Back:16
+Adama Traoré,204103,2021,1063.0,Attack,Attack,gb1_starts,False,10,0.9,Left Winger:4; Right Winger:3; Centre-Forward:2; Attacking Midfield:1
+Ainsley Maitland-Niles,285845,2021,264.0,Defender,Midfield,gb1_starts,True,2,1.0,Central Midfield:2
+Albert Sambi Lokonga,381967,2021,1133.0,Midfield,Midfield,gb1_starts,False,12,1.0,Central Midfield:7; Defensive Midfield:5
+Alejandro Garnacho,811779,2021,12.0,Attack,Attack,gb1_bench,False,0,,
+Alex Iwobi,242631,2021,2037.0,Attack,Midfield,gb1_starts,True,22,0.591,Right Winger:6; Right Midfield:6; Attacking Midfield:5; Left Winger:3; Central Midfield:2
+Alex McCarthy,95976,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,17,1.0,Goalkeeper:17
+Alex Oxlade-Chamberlain,143424,2021,787.0,Midfield,Midfield,gb1_starts,False,9,0.778,Central Midfield:6; Centre-Forward:1; Right Midfield:1; Right Winger:1
+Alexis Mac Allister,534033,2021,2116.0,Midfield,Midfield,gb1_starts,False,22,0.909,Attacking Midfield:11; Central Midfield:4; Left Midfield:3; Centre-Forward:2; Defensive Midfield:2
+Alisson,105470,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Allan Saint-Maximin,272642,2021,2809.0,Attack,Attack,gb1_starts,False,31,1.0,Left Winger:20; Centre-Forward:5; Second Striker:5; Right Winger:1
+Alphonse Areola,120629,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Andrew Robertson,234803,2021,2541.0,Defender,Defender,gb1_starts,False,29,1.0,Left-Back:29
+Angelo Ogbonna,48002,2021,922.0,Defender,Defender,gb1_starts,False,11,1.0,Centre-Back:11
+Anthony Elanga,583189,2021,1214.0,Attack,Attack,gb1_starts,False,14,1.0,Right Winger:10; Left Winger:3; Centre-Forward:1
+Anthony Gordon,503733,2021,2283.0,Attack,Attack,gb1_starts,False,25,0.96,Right Winger:15; Left Winger:9; Attacking Midfield:1
+Anthony Martial,182877,2021,209.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:1; Left Winger:1
+Ashley Young,14086,2021,1240.0,Defender,Defender,gb1_starts,False,10,0.5,Left-Back:5; Attacking Midfield:2; Left Winger:2; Central Midfield:1
+Asmir Begovic,33873,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,3,1.0,Goalkeeper:3
+Aymeric Laporte,176553,2021,2834.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Ayoze Pérez,246968,2021,442.0,Attack,Attack,gb1_starts,False,6,0.667,Right Winger:4; Attacking Midfield:2
+Ben Chilwell,316125,2021,541.0,Defender,Midfield,gb1_starts,True,6,1.0,Left Midfield:6
+Ben Davies,192765,2021,2539.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:26; Left-Back:2
+Ben Godfrey,343475,2021,2031.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:14; Left-Back:6; Right-Back:3
+Ben Johnson,468002,2021,1398.0,Defender,Defender,gb1_starts,False,16,0.812,Right-Back:9; Left-Back:3; Right Midfield:2; Centre-Back:1; Left Midfield:1
+Ben Mee,74810,2021,1840.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Ben White,335721,2021,2880.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:29; Right-Back:3
+Bernardo Silva,241641,2021,2859.0,Midfield,Midfield,gb1_starts,False,33,0.909,Central Midfield:22; Attacking Midfield:8; Centre-Forward:2; Right Winger:1
+Bernd Leno,72476,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,4,1.0,Goalkeeper:4
+Bertrand Traoré,131996,2021,213.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Billy Gilmour,423744,2021,1858.0,Midfield,Midfield,gb1_starts,False,21,1.0,Central Midfield:14; Defensive Midfield:7
+Boubakary Soumaré,344605,2021,1100.0,Midfield,Midfield,gb1_starts,False,12,1.0,Defensive Midfield:6; Central Midfield:5; Attacking Midfield:1
+Bruno Fernandes,240306,2021,3118.0,Midfield,Midfield,gb1_starts,False,35,0.829,Attacking Midfield:25; Central Midfield:3; Left Winger:3; Centre-Forward:2; Left Midfield:1; Right Winger:1
+Bruno Guimarães,520624,2021,1033.0,Midfield,Midfield,gb1_starts,False,11,1.0,Central Midfield:7; Defensive Midfield:4
+Bryan Gil,537382,2021,86.0,Attack,Attack,all_comp_starts,False,0,,
+Bryan Mbeumo,413039,2021,2915.0,Attack,Attack,gb1_starts,False,34,1.0,Second Striker:20; Right Winger:9; Centre-Forward:5
+Bukayo Saka,433177,2021,2991.0,Attack,Midfield,gb1_starts,True,36,0.75,Right Midfield:25; Right Winger:7; Left Winger:2; Left Midfield:2
+Callum Wilson,123682,2021,1388.0,Attack,Attack,gb1_starts,False,16,1.0,Centre-Forward:16
+Calum Chambers,215118,2021,1000.0,Defender,Defender,gb1_starts,False,11,0.909,Centre-Back:9; Defensive Midfield:1; Right-Back:1
+Cameron Archer,533662,2021,24.0,Attack,Attack,gb1_bench,False,0,,
+Caoimhín Kelleher,340918,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Carney Chukwuemeka,659459,2021,295.0,Midfield,Midfield,gb1_starts,False,2,1.0,Attacking Midfield:1; Central Midfield:1
+Cheikhou Kouyaté,66934,2021,1978.0,Midfield,Midfield,gb1_starts,False,23,0.913,Defensive Midfield:18; Central Midfield:3; Centre-Back:2
+Chris Wood,108725,2021,2705.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:32
+Christian Eriksen,69633,2021,938.0,Midfield,Midfield,gb1_starts,False,10,1.0,Central Midfield:8; Attacking Midfield:2
+Christian Nørgaard,148367,2021,3059.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:30; Central Midfield:4; Attacking Midfield:1
+Christian Pulisic,315779,2021,1286.0,Attack,Midfield,gb1_starts,True,13,0.538,Attacking Midfield:6; Centre-Forward:5; Right Midfield:1; Right Winger:1
+Ché Adams,346779,2021,2041.0,Attack,Attack,gb1_starts,False,23,1.0,Centre-Forward:22; Second Striker:1
+Cody Drameh,531957,2021,126.0,Defender,Defender,gb1_starts,False,1,1.0,Right-Back:1
+Cole Palmer,568177,2021,122.0,Midfield,Attack,gb1_starts,True,1,1.0,Centre-Forward:1
+Conor Coady,128901,2021,3363.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Craig Dawson,121477,2021,2754.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Cristian Romero,355915,2021,1846.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Cristiano Ronaldo,8198,2021,2458.0,Attack,Attack,gb1_starts,False,27,1.0,Centre-Forward:27
+Crysencio Summerville,474701,2021,126.0,Attack,Attack,gb1_bench,False,0,,
+Curtis Jones,433188,2021,855.0,Midfield,Midfield,gb1_starts,False,10,1.0,Central Midfield:10
+Cédric Soares,112988,2021,1485.0,Defender,Defender,gb1_starts,False,16,1.0,Right-Back:16
+César Azpilicueta,57500,2021,2074.0,Defender,Defender,gb1_starts,False,24,0.667,Centre-Back:12; Right Midfield:8; Right-Back:4
+Dan Burn,134270,2021,2462.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Daniel Amartey,214056,2021,2119.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Daniel James,319301,2021,2500.0,Attack,Attack,gb1_starts,False,31,0.968,Centre-Forward:14; Right Winger:6; Left Winger:5; Second Striker:5; Attacking Midfield:1
+Daniel Podence,256977,2021,1481.0,Attack,Attack,gb1_starts,False,15,0.933,Left Winger:4; Second Striker:4; Right Winger:4; Centre-Forward:2; Attacking Midfield:1
+Danny Ings,134294,2021,1904.0,Attack,Attack,gb1_starts,False,22,1.0,Centre-Forward:22
+Danny Ward,203026,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Danny Welbeck,67063,2021,1477.0,Attack,Attack,gb1_starts,False,15,0.933,Centre-Forward:11; Left Winger:3; Attacking Midfield:1
+David Raya,262749,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,24,1.0,Goalkeeper:24
+David de Gea,59377,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Davinson Sánchez,341429,2021,1626.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:17
+Declan Rice,357662,2021,3178.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:35
+Dejan Kulusevski,431755,2021,1265.0,Midfield,Attack,gb1_starts,True,14,0.786,Right Winger:11; Attacking Midfield:3
+Demarai Gray,292417,2021,2348.0,Attack,Attack,gb1_starts,False,28,0.821,Left Winger:18; Attacking Midfield:5; Right Winger:3; Second Striker:2
+Diego Llorente,246291,2021,2343.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:26; Right-Back:2
+Diogo Dalot,357147,2021,1799.0,Defender,Defender,gb1_starts,False,19,1.0,Right-Back:19
+Diogo Jota,340950,2021,2372.0,Attack,Attack,gb1_starts,False,27,1.0,Centre-Forward:18; Left Winger:7; Right Winger:2
+Dominic Calvert-Lewin,306024,2021,1285.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Donny van de Beek,288255,2021,552.0,Midfield,Midfield,gb1_starts,False,5,1.0,Central Midfield:4; Defensive Midfield:1
+Douglas Luiz,447661,2021,2720.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:25; Central Midfield:6
+Dwight McNeil,584769,2021,3112.0,Attack,Attack,gb1_starts,False,35,0.571,Left Winger:12; Left Midfield:11; Right Winger:8; Right Midfield:3; Attacking Midfield:1
+Eberechi Eze,479999,2021,602.0,Midfield,Midfield,gb1_starts,False,6,1.0,Central Midfield:3; Left Midfield:2; Defensive Midfield:1
+Eddie Nketiah,340324,2021,824.0,Attack,Attack,gb1_starts,False,8,1.0,Centre-Forward:8
+Ederson,238223,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Edouard Mendy,442531,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,34,1.0,Goalkeeper:34
+Emerson Royal,476344,2021,2289.0,Defender,Midfield,gb1_starts,True,26,0.692,Right Midfield:18; Right-Back:8
+Emil Krafth,184528,2021,1635.0,Defender,Defender,gb1_starts,False,18,1.0,Right-Back:14; Centre-Back:4
+Emile Smith Rowe,392765,2021,1920.0,Midfield,Midfield,gb1_starts,False,21,0.905,Left Midfield:13; Attacking Midfield:3; Central Midfield:3; Left Winger:2
+Emiliano Buendía,321247,2021,1901.0,Attack,Midfield,gb1_starts,True,22,0.545,Attacking Midfield:12; Right Winger:8; Left Winger:2
+Emiliano Martínez,111873,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Emmanuel Dennis,448854,2021,2589.0,Attack,Attack,gb1_starts,False,30,1.0,Centre-Forward:13; Left Winger:13; Right Winger:4
+Eric Dier,175722,2021,3072.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Ethan Pinnock,442248,2021,2697.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Ezri Konsa,413403,2021,2481.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Fabian Schär,135343,2021,2161.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Fabinho,225693,2021,2316.0,Midfield,Midfield,gb1_starts,False,26,1.0,Defensive Midfield:26
+Frank Onyeka,421637,2021,1050.0,Midfield,Midfield,gb1_starts,False,12,1.0,Central Midfield:11; Defensive Midfield:1
+Fraser Forster,52570,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,19,1.0,Goalkeeper:19
+Fred,191614,2021,2035.0,Midfield,Midfield,gb1_starts,False,24,1.0,Central Midfield:12; Defensive Midfield:12
+Gabriel,435338,2021,,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Gabriel Jesus,363205,2021,1878.0,Attack,Attack,gb1_starts,False,21,1.0,Right Winger:11; Centre-Forward:10
+Gabriel Martinelli,655488,2021,1866.0,Attack,Attack,gb1_starts,False,21,1.0,Left Winger:19; Centre-Forward:1; Right Winger:1
+Granit Xhaka,111455,2021,2331.0,Midfield,Midfield,gb1_starts,False,27,0.963,Central Midfield:23; Defensive Midfield:3; Left-Back:1
+Hakim Ziyech,217111,2021,1315.0,Attack,Midfield,gb1_starts,True,14,0.571,Attacking Midfield:7; Right Winger:5; Central Midfield:1; Left Winger:1
+Harry Kane,132098,2021,3232.0,Attack,Attack,gb1_starts,False,36,1.0,Centre-Forward:36
+Harry Maguire,177907,2021,2514.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Harvey Barnes,398065,2021,2105.0,Attack,Midfield,gb1_starts,True,24,0.875,Left Midfield:20; Left Winger:3; Attacking Midfield:1
+Harvey Elliott,565822,2021,346.0,Midfield,Midfield,gb1_starts,False,4,1.0,Attacking Midfield:4
+Hee-chan Hwang,292246,2021,,Attack,Attack,gb1_starts,False,20,1.0,Left Winger:16; Centre-Forward:4
+Heung-min Son,91845,2021,,Attack,Attack,gb1_starts,False,35,0.886,Left Winger:26; Attacking Midfield:4; Centre-Forward:4; Right Winger:1
+Hugo Lloris,17965,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Ibrahima Diallo,413032,2021,1018.0,Midfield,Midfield,gb1_starts,False,10,1.0,Central Midfield:5; Defensive Midfield:4; Right Midfield:1
+Ibrahima Konaté,357119,2021,990.0,Defender,Defender,gb1_starts,False,11,1.0,Centre-Back:11
+Illan Meslier,542586,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Issa Diop,272622,2021,962.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Ivan Toney,251664,2021,2908.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:32
+Jack Grealish,203460,2021,1917.0,Attack,Attack,gb1_starts,False,22,0.955,Left Winger:18; Centre-Forward:3; Attacking Midfield:1
+Jack Harrison,417346,2021,2648.0,Attack,Attack,gb1_starts,False,32,0.969,Left Winger:31; Left Midfield:1
+Jack Stephens,163744,2021,811.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Jacob Murphy,199527,2021,1459.0,Attack,Attack,gb1_starts,False,13,0.538,Right Winger:5; Right Midfield:4; Left Winger:2; Right-Back:2
+Jacob Ramsey,503749,2021,2476.0,Midfield,Midfield,gb1_starts,False,29,0.966,Central Midfield:21; Left Midfield:6; Attacking Midfield:1; Right Winger:1
+Jadon Sancho,401173,2021,1902.0,Attack,Attack,gb1_starts,False,20,1.0,Left Winger:16; Right Winger:3; Centre-Forward:1
+Jamaal Lascelles,183318,2021,2055.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Jamal Lewis,346018,2021,263.0,Defender,Defender,gb1_starts,False,4,1.0,Left-Back:4
+James Justin,413220,2021,997.0,Defender,Defender,gb1_starts,False,11,1.0,Right-Back:7; Left-Back:4
+James Maddison,294057,2021,2466.0,Midfield,Midfield,gb1_starts,False,28,0.964,Attacking Midfield:16; Right Midfield:9; Central Midfield:2; Right Winger:1
+James McArthur,41416,2021,1436.0,Midfield,Midfield,gb1_starts,False,15,1.0,Central Midfield:11; Defensive Midfield:4
+James Milner,3333,2021,850.0,Midfield,Midfield,gb1_starts,False,9,0.778,Central Midfield:5; Defensive Midfield:2; Right-Back:2
+James Tarkowski,173504,2021,3107.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+James Tomkins,61592,2021,546.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+James Ward-Prowse,181579,2021,3217.0,Midfield,Midfield,gb1_starts,False,36,1.0,Central Midfield:34; Attacking Midfield:1; Defensive Midfield:1
+Jamie Vardy,197838,2021,1805.0,Attack,Attack,gb1_starts,False,20,1.0,Centre-Forward:20
+Jan Bednarek,243028,2021,2631.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Japhet Tanganga,346478,2021,740.0,Defender,Defender,gb1_starts,False,10,0.9,Right-Back:5; Centre-Back:4; Right Midfield:1
+Jarrod Bowen,314875,2021,2987.0,Attack,Attack,gb1_starts,False,34,0.941,Right Winger:29; Centre-Forward:3; Attacking Midfield:2
+Jason Steele,73564,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Javier Manquillo,162029,2021,1261.0,Defender,Defender,gb1_starts,False,15,0.867,Right-Back:11; Left-Back:2; Right Midfield:2
+Jaïro Riedewald,241481,2021,116.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Jean-Philippe Mateta,420002,2021,1148.0,Attack,Attack,gb1_starts,False,13,1.0,Centre-Forward:13
+Jeffrey Schlupp,157506,2021,1846.0,Midfield,Midfield,gb1_starts,False,20,0.95,Central Midfield:16; Left Midfield:3; Left Winger:1
+Jeremy Sarmiento,568005,2021,45.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Jesse Lingard,141660,2021,356.0,Midfield,Midfield,all_comp_starts,False,2,0.5,Attacking Midfield:1; Right Winger:1
+Joachim Andersen,260827,2021,2915.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Joe Gelhardt,503980,2021,738.0,Attack,Attack,gb1_starts,False,5,1.0,Centre-Forward:5
+Joe Gomez,256178,2021,330.0,Defender,Defender,gb1_starts,False,4,1.0,Right-Back:4
+Joe Willock,340329,2021,2042.0,Midfield,Midfield,gb1_starts,False,24,1.0,Central Midfield:20; Attacking Midfield:2; Defensive Midfield:2
+Joel Matip,82105,2021,2790.0,Defender,Defender,gb1_starts,False,31,1.0,Centre-Back:31
+Joel Ward,92572,2021,2486.0,Defender,Defender,gb1_starts,False,27,1.0,Right-Back:22; Left-Back:3; Centre-Back:2
+Joelinton,333241,2021,2558.0,Midfield,Midfield,gb1_starts,False,30,0.6,Attacking Midfield:15; Centre-Forward:6; Left Winger:5; Central Midfield:3; Right Winger:1
+John McGinn,193116,2021,3092.0,Midfield,Midfield,gb1_starts,False,35,1.0,Central Midfield:26; Right Midfield:6; Defensive Midfield:3
+John Stones,186590,2021,1118.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:8; Right-Back:4
+Jonjo Shelvey,71292,2021,1985.0,Midfield,Midfield,gb1_starts,False,22,1.0,Defensive Midfield:21; Central Midfield:1
+Jonny Evans,42412,2021,1350.0,Defender,Defender,gb1_starts,False,16,1.0,Centre-Back:16
+Jonny Otto,175446,2021,,Defender,Defender,gb1_bench,False,10,0.5,Right Midfield:5; Right-Back:3; Left-Back:1; Centre-Back:1
+Jordan Ayew,108354,2021,2023.0,Attack,Attack,gb1_starts,False,23,0.957,Right Winger:22; Right Midfield:1
+Jordan Henderson,61651,2021,2603.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:20; Defensive Midfield:9
+Jordan Pickford,130164,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+Jorginho,102017,2021,2278.0,Midfield,Midfield,gb1_starts,False,26,1.0,Defensive Midfield:26
+Josh Dasilva,340321,2021,252.0,Midfield,Midfield,gb1_starts,False,2,1.0,Central Midfield:1; Right Midfield:1
+José Sá,249994,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+João Cancelo,182712,2021,3228.0,Defender,Defender,gb1_starts,False,36,1.0,Left-Back:22; Right-Back:14
+João Moutinho,29364,2021,2975.0,Midfield,Midfield,gb1_starts,False,34,1.0,Central Midfield:23; Defensive Midfield:11
+Joël Veltman,111195,2021,2881.0,Defender,Defender,gb1_starts,False,33,0.909,Centre-Back:16; Right-Back:14; Right Midfield:3
+Junior Firpo,374139,2021,1715.0,Defender,Defender,gb1_starts,False,19,1.0,Left-Back:19
+Kai Havertz,309400,2021,1810.0,Attack,Attack,gb1_starts,False,22,0.727,Centre-Forward:15; Attacking Midfield:6; Left Winger:1
+Kalvin Phillips,351749,2021,1595.0,Midfield,Midfield,gb1_starts,False,18,0.889,Defensive Midfield:16; Centre-Back:2
+Kelechi Iheanacho,295330,2021,1259.0,Attack,Attack,gb1_starts,False,13,1.0,Centre-Forward:13
+Kepa Arrizabalaga,192279,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,4,1.0,Goalkeeper:4
+Kevin De Bruyne,88755,2021,2205.0,Midfield,Midfield,gb1_starts,False,25,0.88,Central Midfield:17; Attacking Midfield:5; Centre-Forward:3
+Kieran Tierney,300716,2021,1918.0,Defender,Defender,gb1_starts,False,22,1.0,Left-Back:22
+Kieran Trippier,95810,2021,429.0,Defender,Defender,gb1_starts,False,5,1.0,Right-Back:5
+Kiernan Dewsbury-Hall,475188,2021,2105.0,Midfield,Midfield,gb1_starts,False,23,0.957,Central Midfield:18; Attacking Midfield:2; Defensive Midfield:1; Left Midfield:1; Second Striker:1
+Konstantinos Tsimikas,338070,2021,873.0,Defender,Defender,gb1_starts,False,9,1.0,Left-Back:9
+Kristoffer Ajer,328658,2021,1987.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:14; Right-Back:9
+Kurt Zouma,157509,2021,2080.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:24
+Kyle Walker,95424,2021,1755.0,Defender,Defender,gb1_starts,False,20,1.0,Right-Back:20
+Kyle Walker-Peters,341051,2021,2632.0,Defender,Defender,gb1_starts,False,29,0.862,Left-Back:18; Right-Back:7; Right Midfield:4
+Leander Dendoncker,168157,2021,1946.0,Midfield,Midfield,gb1_starts,False,21,1.0,Central Midfield:11; Defensive Midfield:8; Attacking Midfield:2
+Leandro Trossard,144028,2021,2810.0,Attack,Attack,gb1_starts,False,32,0.594,Centre-Forward:11; Left Midfield:7; Attacking Midfield:6; Left Winger:5; Right Winger:2; Second Striker:1
+Leon Bailey,387626,2021,756.0,Attack,Attack,gb1_starts,False,7,0.714,Right Winger:3; Attacking Midfield:2; Left Winger:1; Second Striker:1
+Lewis Dunk,148153,2021,2574.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Liam Cooper,75067,2021,1815.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Lucas Digne,126664,2021,2442.0,Defender,Defender,gb1_starts,False,29,0.966,Left-Back:28; Left Midfield:1
+Lucas Moura,77100,2021,1772.0,Attack,Attack,gb1_starts,False,19,0.947,Right Winger:17; Attacking Midfield:1; Second Striker:1
+Luis Díaz,480692,2021,960.0,Attack,Attack,gb1_starts,False,11,1.0,Left Winger:9; Right Winger:2
+Luka Milivojevic,74300,2021,776.0,Midfield,Midfield,gb1_starts,False,9,1.0,Defensive Midfield:9
+Lukasz Fabianski,29692,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Luke Ayling,67420,2021,2275.0,Defender,Defender,gb1_starts,False,26,1.0,Right-Back:14; Centre-Back:12
+Luke Shaw,183288,2021,1602.0,Defender,Defender,gb1_starts,False,19,0.895,Left-Back:17; Left Midfield:2
+Luke Thomas,505194,2021,1912.0,Defender,Defender,gb1_starts,False,21,0.857,Left-Back:18; Left Midfield:3
+Lyanco,379807,2021,906.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Mads Roerslev,391005,2021,1233.0,Defender,Midfield,gb1_starts,True,12,0.667,Right Midfield:8; Centre-Back:2; Right-Back:2
+Manuel Lanzini,135853,2021,1787.0,Midfield,Midfield,gb1_starts,False,19,1.0,Attacking Midfield:14; Central Midfield:5
+Marc Albrighton,61560,2021,1127.0,Midfield,Midfield,gb1_starts,False,11,0.818,Right Midfield:9; Right Winger:1; Right-Back:1
+Marc Cucurella,284857,2021,3092.0,Defender,Defender,gb1_starts,False,35,0.771,Left-Back:18; Centre-Back:9; Left Midfield:8
+Marc Guéhi,392757,2021,3223.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Marcus Rashford,258923,2021,1232.0,Attack,Attack,gb1_starts,False,13,1.0,Right Winger:5; Centre-Forward:4; Left Winger:4
+Martin Dúbravka,74960,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,26,1.0,Goalkeeper:26
+Martin Ødegaard,316264,2021,2791.0,Midfield,Midfield,gb1_starts,False,32,1.0,Attacking Midfield:24; Central Midfield:8
+Mason Holgate,348623,2021,2133.0,Defender,Defender,gb1_starts,False,23,0.913,Centre-Back:21; Defensive Midfield:2
+Mason Mount,346483,2021,2364.0,Midfield,Midfield,gb1_starts,False,27,0.926,Attacking Midfield:20; Central Midfield:5; Centre-Forward:1; Right Winger:1
+Mateo Kovacic,51471,2021,1557.0,Midfield,Midfield,gb1_starts,False,16,1.0,Defensive Midfield:11; Central Midfield:5
+Mateusz Klich,92738,2021,2079.0,Midfield,Midfield,gb1_starts,False,26,1.0,Central Midfield:16; Attacking Midfield:5; Defensive Midfield:5
+Mathias Jensen,319859,2021,1600.0,Midfield,Midfield,gb1_starts,False,19,1.0,Central Midfield:16; Defensive Midfield:2; Attacking Midfield:1
+Matt Doherty,171679,2021,874.0,Defender,Midfield,gb1_starts,True,9,1.0,Right Midfield:7; Left Midfield:2
+Matt Ritchie,92469,2021,1334.0,Midfield,Defender,gb1_starts,True,14,0.643,Left-Back:9; Left Midfield:5
+Matt Targett,250478,2021,2873.0,Defender,Defender,gb1_starts,False,33,0.818,Left-Back:27; Left Midfield:6
+Matty Cash,425334,2021,3380.0,Defender,Defender,gb1_starts,False,38,0.868,Right-Back:33; Right Midfield:5
+Maximilian Kilman,525247,2021,2688.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Maxwel Cornet,234781,2021,1776.0,Attack,Attack,gb1_starts,False,21,0.81,Centre-Forward:11; Left Winger:6; Left Midfield:3; Right Midfield:1
+Michael Keane,118534,2021,2792.0,Defender,Defender,gb1_starts,False,31,1.0,Centre-Back:31
+Michael Olise,566723,2021,1137.0,Attack,Attack,gb1_starts,False,12,0.917,Right Winger:11; Attacking Midfield:1
+Michail Antonio,104124,2021,2975.0,Attack,Attack,gb1_starts,False,34,1.0,Centre-Forward:33; Left Winger:1
+Miguel Almirón,272999,2021,1720.0,Attack,Attack,gb1_starts,False,19,0.842,Right Winger:16; Central Midfield:3
+Mohamed Elneny,160438,2021,801.0,Midfield,Midfield,gb1_starts,False,8,1.0,Defensive Midfield:7; Central Midfield:1
+Mohamed Elyounoussi,186644,2021,2042.0,Attack,Attack,gb1_starts,False,23,0.783,Left Winger:10; Right Winger:6; Attacking Midfield:3; Left Midfield:1; Centre-Forward:1; Right Midfield:1; Second Striker:1
+Mohamed Salah,148455,2021,2761.0,Attack,Attack,gb1_starts,False,30,1.0,Right Winger:30
+Mohammed Salisu,563963,2021,2972.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:32; Left-Back:1
+Moisés Caicedo,687626,2021,664.0,Midfield,Midfield,gb1_starts,False,8,1.0,Central Midfield:5; Defensive Midfield:3
+Morgan Gibbs-White,429014,2021,7.0,Midfield,Midfield,gb1_bench,False,0,,
+Morgan Sanson,174094,2021,352.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:3
+Moussa Djenepo,485424,2021,455.0,Attack,Attack,gb1_starts,False,5,1.0,Left Winger:5
+N'Golo Kanté,225083,2021,1777.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:14; Central Midfield:7
+Naby Keïta,302215,2021,1173.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:14
+Nampalys Mendy,111051,2021,1033.0,Midfield,Midfield,gb1_starts,False,12,1.0,Defensive Midfield:11; Central Midfield:1
+Nathan Aké,177476,2021,920.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:5; Left-Back:5
+Nathan Collins,469050,2021,1669.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:17; Right-Back:1
+Nathaniel Clyne,85177,2021,1351.0,Defender,Defender,gb1_starts,False,15,0.933,Right-Back:14; Right Midfield:1
+Neal Maupay,217115,2021,2275.0,Attack,Attack,gb1_starts,False,25,1.0,Centre-Forward:24; Second Striker:1
+Neco Williams,503680,2021,7.0,Defender,Defender,all_comp_starts,False,0,,
+Nick Pope,192080,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Nélson Semedo,231572,2021,2137.0,Defender,Defender,gb1_starts,False,25,0.64,Right-Back:16; Right Midfield:9
+Odsonne Édouard,344152,2021,1567.0,Attack,Attack,gb1_starts,False,18,1.0,Centre-Forward:12; Left Winger:6
+Oleksandr Zinchenko,203853,2021,1044.0,Defender,Defender,gb1_starts,False,10,1.0,Left-Back:10
+Oliver Skipp,406638,2021,1348.0,Midfield,Midfield,gb1_starts,False,14,1.0,Defensive Midfield:13; Central Midfield:1
+Ollie Watkins,324358,2021,2955.0,Attack,Attack,gb1_starts,False,33,1.0,Centre-Forward:32; Left Winger:1
+Pablo Fornals,357885,2021,2799.0,Midfield,Midfield,gb1_starts,False,32,0.906,Left Midfield:15; Attacking Midfield:10; Central Midfield:2; Right Midfield:2; Centre-Forward:1; Left Winger:1; Right Winger:1
+Pascal Groß,82873,2021,2043.0,Midfield,Midfield,gb1_starts,False,24,0.958,Central Midfield:12; Right Midfield:7; Attacking Midfield:3; Defensive Midfield:1; Second Striker:1
+Pascal Struijk,410708,2021,2051.0,Defender,Defender,gb1_starts,False,22,0.955,Centre-Back:17; Left-Back:4; Defensive Midfield:1
+Patrick Bamford,183334,2021,559.0,Attack,Attack,gb1_starts,False,7,1.0,Centre-Forward:7
+Patson Daka,365172,2021,1161.0,Attack,Attack,gb1_starts,False,13,1.0,Centre-Forward:13
+Pedro Neto,487465,2021,465.0,Attack,Attack,gb1_starts,False,5,1.0,Second Striker:3; Left Winger:1; Right Winger:1
+Phil Foden,406635,2021,2133.0,Midfield,Attack,gb1_starts,True,24,0.833,Centre-Forward:13; Left Winger:6; Left Midfield:3; Attacking Midfield:1; Right Winger:1
+Philippe Coutinho,80444,2021,1339.0,Midfield,Midfield,gb1_starts,False,16,0.688,Attacking Midfield:11; Left Winger:5
+Pierre-Emerick Aubameyang,58864,2021,,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:12
+Pierre-Emile Højbjerg,167799,2021,3198.0,Midfield,Midfield,gb1_starts,False,36,1.0,Defensive Midfield:21; Central Midfield:15
+Pontus Jansson,125314,2021,3322.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Raheem Sterling,134425,2021,2127.0,Attack,Attack,gb1_starts,False,23,1.0,Left Winger:11; Right Winger:10; Centre-Forward:2
+Raphaël Varane,164770,2021,1829.0,Defender,Defender,gb1_starts,False,20,1.0,Centre-Back:20
+Rayan Aït-Nouri,578391,2021,1827.0,Defender,Midfield,gb1_starts,True,20,0.6,Left Midfield:12; Left-Back:8
+Raúl Jiménez,206040,2021,2637.0,Attack,Attack,gb1_starts,False,30,1.0,Centre-Forward:27; Right Winger:3
+Reece James,472423,2021,1865.0,Defender,Midfield,gb1_starts,True,22,0.955,Right Midfield:20; Centre-Back:1; Left Midfield:1
+Ricardo Pereira,215876,2021,992.0,Defender,Defender,gb1_starts,False,13,0.846,Right-Back:11; Right Midfield:2
+Richarlison,378710,2021,2526.0,Attack,Attack,gb1_starts,False,28,1.0,Centre-Forward:21; Left Winger:7
+Rico Henry,339556,2021,2784.0,Defender,Midfield,gb1_starts,True,33,0.667,Left Midfield:22; Left-Back:11
+Riyad Mahrez,171424,2021,1491.0,Attack,Attack,gb1_starts,False,15,1.0,Right Winger:15
+Rob Holding,253341,2021,840.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Robert Sánchez,403151,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Robin Koch,328784,2021,1574.0,Defender,Midfield,gb1_starts,True,17,0.588,Defensive Midfield:10; Centre-Back:4; Right-Back:3
+Robin Olsen,75458,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Rodri,357565,2021,2887.0,Midfield,Midfield,gb1_starts,False,33,1.0,Defensive Midfield:33
+Rodrigo,131505,2021,2270.0,Attack,Attack,gb1_starts,False,27,0.741,Second Striker:10; Centre-Forward:9; Attacking Midfield:7; Left Winger:1
+Rodrigo Bentancur,354362,2021,1365.0,Midfield,Midfield,gb1_starts,False,16,1.0,Defensive Midfield:16
+Romain Perraud,318523,2021,1625.0,Defender,Defender,gb1_starts,False,18,0.722,Left-Back:13; Left Midfield:5
+Ruben Loftus-Cheek,202886,2021,1387.0,Midfield,Midfield,gb1_starts,False,13,1.0,Defensive Midfield:11; Right Midfield:2
+Ryan Fraser,146795,2021,1470.0,Attack,Attack,gb1_starts,False,18,0.833,Right Winger:9; Left Winger:6; Central Midfield:2; Right Midfield:1
+Ryan Fredericks,140191,2021,303.0,Defender,Defender,gb1_starts,False,3,1.0,Right-Back:2; Left-Back:1
+Ryan Sessegnon,392775,2021,1052.0,Defender,Midfield,gb1_starts,True,13,0.846,Left Midfield:11; Left-Back:2
+Rúben Dias,258004,2021,2403.0,Defender,Defender,gb1_starts,False,27,1.0,Centre-Back:27
+Rúben Neves,225161,2021,2662.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:21; Central Midfield:10
+Salomón Rondón,80197,2021,783.0,Attack,Attack,gb1_starts,False,8,1.0,Centre-Forward:8
+Sam Greenwood,532178,2021,232.0,Midfield,Midfield,gb1_starts,False,1,1.0,Central Midfield:1
+Saman Ghoddos,204294,2021,528.0,Midfield,Midfield,all_comp_starts,False,4,0.5,Attacking Midfield:1; Centre-Forward:1; Left Winger:1; Right Midfield:1
+Saïd Benrahma,290532,2021,2184.0,Attack,Attack,gb1_starts,False,26,0.538,Attacking Midfield:12; Left Winger:11; Centre-Forward:3
+Scott McTominay,315969,2021,2392.0,Midfield,Midfield,gb1_starts,False,28,1.0,Defensive Midfield:21; Central Midfield:7
+Sean Longstaff,346707,2021,1461.0,Midfield,Midfield,gb1_starts,False,15,1.0,Central Midfield:9; Defensive Midfield:6
+Sergi Canós,251845,2021,2094.0,Attack,Midfield,gb1_starts,True,25,0.84,Right Midfield:18; Left Midfield:3; Centre-Forward:2; Left Winger:2
+Shandon Baptiste,533916,2021,905.0,Midfield,Midfield,gb1_starts,False,9,1.0,Central Midfield:8; Attacking Midfield:1
+Shane Duffy,119269,2021,1434.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Solly March,209212,2021,1739.0,Attack,Midfield,gb1_starts,True,17,1.0,Right Midfield:9; Left Midfield:7; Attacking Midfield:1
+Stuart Armstrong,130765,2021,1468.0,Midfield,Midfield,gb1_starts,False,15,1.0,Right Midfield:10; Attacking Midfield:2; Left Midfield:2; Central Midfield:1
+Séamus Coleman,68390,2021,2658.0,Defender,Defender,gb1_starts,False,30,0.9,Right-Back:21; Centre-Back:5; Right Midfield:3; Left-Back:1
+Takehiro Tomiyasu,331560,2021,1682.0,Defender,Defender,gb1_starts,False,20,1.0,Right-Back:18; Left-Back:2
+Tariq Lamptey,504148,2021,1556.0,Defender,Midfield,gb1_starts,True,16,0.75,Right Midfield:12; Right-Back:4
+Theo Walcott,33713,2021,379.0,Attack,Attack,gb1_starts,False,5,1.0,Right Winger:4; Left Winger:1
+Thiago Alcántara,60444,2021,1533.0,Midfield,Midfield,gb1_starts,False,17,1.0,Central Midfield:17
+Thiago Silva,29241,2021,2651.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Thomas Partey,230784,2021,2032.0,Midfield,Midfield,gb1_starts,False,23,1.0,Defensive Midfield:23
+Timothy Castagne,262226,2021,2126.0,Defender,Defender,gb1_starts,False,22,0.773,Right-Back:11; Left-Back:5; Left Midfield:3; Right Midfield:2; Centre-Back:1
+Tino Livramento,503981,2021,2203.0,Defender,Defender,gb1_starts,False,25,1.0,Right-Back:25
+Tom Davies,314210,2021,232.0,Midfield,Midfield,gb1_starts,False,2,1.0,Central Midfield:1; Defensive Midfield:1
+Tomáš Souček,283628,2021,3062.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:30; Central Midfield:4
+Toti,606718,2021,,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Trent Alexander-Arnold,314353,2021,2853.0,Defender,Defender,gb1_starts,False,32,1.0,Right-Back:32
+Trevoh Chalobah,346314,2021,1449.0,Defender,Defender,gb1_starts,False,17,0.941,Centre-Back:15; Defensive Midfield:1; Right-Back:1
+Tyrick Mitchell,730893,2021,3102.0,Defender,Defender,gb1_starts,False,35,0.943,Left-Back:33; Left Midfield:2
+Tyrone Mings,253677,2021,3188.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Vicente Guaita,64399,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,30,1.0,Goalkeeper:30
+Victor Lindelöf,184573,2021,2355.0,Defender,Defender,gb1_starts,False,26,1.0,Centre-Back:26
+Virgil van Dijk,139208,2021,3060.0,Defender,Defender,gb1_starts,False,34,1.0,Centre-Back:34
+Vitaliy Mykolenko,404842,2021,1056.0,Defender,Defender,all_comp_starts,False,12,0.5,Left Midfield:6; Left-Back:6
+Vitaly Janelt,270171,2021,2307.0,Midfield,Midfield,gb1_starts,False,27,0.963,Central Midfield:16; Defensive Midfield:9; Centre-Back:1; Left Midfield:1
+Vladimír Coufal,157672,2021,2211.0,Defender,Defender,gb1_starts,False,25,0.92,Right-Back:23; Right Midfield:2
+Wayne Hennessey,45494,2021,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Wesley Fofana,475411,2021,630.0,Defender,Defender,gb1_starts,False,7,1.0,Centre-Back:7
+Wilfred Ndidi,274839,2021,1619.0,Midfield,Midfield,gb1_starts,False,18,0.889,Defensive Midfield:16; Centre-Back:2
+Wilfried Zaha,145988,2021,2761.0,Attack,Attack,gb1_starts,False,31,0.935,Left Winger:24; Centre-Forward:4; Attacking Midfield:2; Right Winger:1
+Will Hughes,207014,2021,1058.0,Midfield,Midfield,gb1_starts,False,13,1.0,Defensive Midfield:9; Central Midfield:3; Attacking Midfield:1
+Willy Boly,142310,2021,900.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Wout Weghorst,228645,2021,1457.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:17
+Yerry Mina,289446,2021,847.0,Defender,Defender,gb1_starts,False,11,1.0,Centre-Back:11
+Yoane Wissa,388165,2021,1273.0,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:6; Left Winger:6
+Youri Tielemans,249565,2021,2633.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:21; Defensive Midfield:7; Attacking Midfield:1
+Yves Bissouma,410425,2021,2116.0,Midfield,Midfield,gb1_starts,False,25,1.0,Defensive Midfield:19; Central Midfield:6
+Zanka,52059,2021,517.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Çağlar Söyüncü,320141,2021,2498.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+İlkay Gündoğan,53622,2021,1856.0,Midfield,Midfield,gb1_starts,False,20,1.0,Central Midfield:20
+Aaron Cresswell,92571,2022,2235.0,Defender,Defender,gb1_starts,False,24,1.0,Left-Back:21; Centre-Back:3
+Aaron Hickey,591949,2022,1929.0,Defender,Defender,gb1_starts,False,23,0.913,Right-Back:21; Right Midfield:2
+Aaron Ramsdale,427568,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Aaron Wan-Bissaka,477758,2022,1436.0,Defender,Defender,gb1_starts,False,16,1.0,Right-Back:16
+Abdoulaye Doucouré,127187,2022,1528.0,Midfield,Midfield,gb1_starts,False,17,1.0,Central Midfield:10; Attacking Midfield:5; Defensive Midfield:2
+Adam Lallana,43530,2022,728.0,Midfield,Midfield,gb1_starts,False,12,0.917,Attacking Midfield:10; Central Midfield:1; Centre-Forward:1
+Adam Smith,61841,2022,2948.0,Defender,Defender,gb1_starts,False,34,0.912,Right-Back:24; Left-Back:5; Right Midfield:3; Centre-Back:2
+Adam Webster,212847,2022,1988.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Adama Traoré,204103,2022,1486.0,Attack,Attack,gb1_starts,False,12,1.0,Right Winger:11; Centre-Forward:1
+Albert Sambi Lokonga,381967,2022,732.0,Midfield,Midfield,gb1_starts,False,8,1.0,Defensive Midfield:5; Central Midfield:3
+Alejandro Garnacho,811779,2022,561.0,Attack,Attack,gb1_starts,False,5,1.0,Left Winger:5
+Alex Iwobi,242631,2022,3381.0,Attack,Midfield,gb1_starts,True,38,0.816,Central Midfield:13; Attacking Midfield:8; Right Winger:6; Left Midfield:5; Right Midfield:5; Left Winger:1
+Alexander Isak,349066,2022,1524.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:13; Left Winger:4
+Alexis Mac Allister,534033,2022,2886.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:16; Attacking Midfield:11; Central Midfield:4
+Alisson,105470,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Alphonse Areola,120629,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Amadou Onana,485706,2022,2496.0,Midfield,Midfield,gb1_starts,False,29,1.0,Central Midfield:15; Defensive Midfield:11; Attacking Midfield:3
+Andreas Pereira,203394,2022,2714.0,Midfield,Midfield,gb1_starts,False,33,1.0,Attacking Midfield:32; Central Midfield:1
+Andrew Robertson,234803,2022,2588.0,Defender,Defender,gb1_starts,False,29,1.0,Left-Back:29
+Angelo Ogbonna,48002,2022,1236.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:13
+Anthony Elanga,583189,2022,422.0,Attack,Attack,gb1_starts,False,5,1.0,Right Winger:4; Left Winger:1
+Anthony Gordon,503733,2022,1576.0,Attack,Attack,gb1_starts,False,16,0.938,Right Winger:6; Left Winger:6; Centre-Forward:3; Attacking Midfield:1
+Anthony Martial,182877,2022,979.0,Attack,Attack,gb1_starts,False,11,1.0,Centre-Forward:11
+Antoine Semenyo,583255,2022,251.0,Attack,Attack,all_comp_starts,False,2,0.5,Centre-Forward:1; Left Midfield:1
+Antonee Robinson,349701,2022,3089.0,Defender,Defender,gb1_starts,False,35,1.0,Left-Back:35
+Antony,602105,2022,1816.0,Attack,Attack,gb1_starts,False,23,0.913,Right Winger:21; Right Midfield:2
+Armando Broja,571743,2022,287.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Arnaut Danjuma,355861,2022,163.0,Attack,Midfield,gb1_starts,True,1,1.0,Right Midfield:1
+Ashley Young,14086,2022,2038.0,Defender,Defender,gb1_starts,False,23,1.0,Right-Back:18; Left-Back:5
+Ben Chilwell,316125,2022,1408.0,Defender,Midfield,gb1_starts,True,15,0.6,Left Midfield:9; Left-Back:6
+Ben Davies,192765,2022,2289.0,Defender,Defender,gb1_starts,False,26,0.808,Centre-Back:18; Left Midfield:5; Left-Back:3
+Ben Godfrey,343475,2022,801.0,Defender,Defender,gb1_starts,False,10,1.0,Left-Back:5; Centre-Back:3; Right-Back:2
+Ben Johnson,468002,2022,862.0,Defender,Defender,gb1_starts,False,9,1.0,Right-Back:5; Centre-Back:3; Left-Back:1
+Ben Mee,74810,2022,3272.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Ben White,335721,2022,3067.0,Defender,Defender,gb1_starts,False,36,1.0,Right-Back:34; Centre-Back:2
+Benoît Badiashile,463603,2022,904.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Bernardo Silva,241641,2022,2203.0,Midfield,Midfield,gb1_starts,False,24,0.792,Central Midfield:10; Attacking Midfield:5; Right Winger:5; Defensive Midfield:3; Right Midfield:1
+Bernd Leno,72476,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Bertrand Traoré,131996,2022,226.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Billy Gilmour,423744,2022,508.0,Midfield,Midfield,gb1_starts,False,7,1.0,Defensive Midfield:7
+Bobby De Cordova-Reid,186186,2022,2480.0,Midfield,Attack,gb1_starts,True,29,0.448,Right Winger:8; Right Midfield:7; Right-Back:6; Left Midfield:3; Left Winger:3; Centre-Forward:2
+Boubacar Kamara,394327,2022,1778.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:14; Central Midfield:7
+Boubacar Traoré,649020,2022,405.0,Midfield,Midfield,gb1_starts,False,4,1.0,Defensive Midfield:3; Central Midfield:1
+Brennan Johnson,470607,2022,2940.0,Attack,Attack,gb1_starts,False,33,0.758,Centre-Forward:16; Right Winger:9; Attacking Midfield:8
+Bruno Fernandes,240306,2022,3318.0,Midfield,Midfield,gb1_starts,False,37,0.865,Attacking Midfield:28; Central Midfield:4; Right Winger:4; Left Winger:1
+Bruno Guimarães,520624,2022,2733.0,Midfield,Midfield,gb1_starts,False,32,1.0,Defensive Midfield:31; Central Midfield:1
+Bryan Gil,537382,2022,148.0,Attack,Attack,gb1_starts,False,2,1.0,Right Winger:2
+Bryan Mbeumo,413039,2022,2929.0,Attack,Attack,gb1_starts,False,36,1.0,Right Winger:22; Centre-Forward:8; Second Striker:6
+Bukayo Saka,433177,2022,3191.0,Attack,Attack,gb1_starts,False,37,0.703,Right Winger:26; Right Midfield:11
+Callum Wilson,123682,2022,1885.0,Attack,Attack,gb1_starts,False,21,1.0,Centre-Forward:21
+Calum Chambers,215118,2022,345.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+Cameron Archer,533662,2022,44.0,Attack,Attack,all_comp_starts,False,0,,
+Caoimhín Kelleher,340918,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Carlos Vinícius,525287,2022,1101.0,Attack,Attack,gb1_starts,False,11,1.0,Centre-Forward:11
+Carney Chukwuemeka,659459,2022,344.0,Midfield,Midfield,gb1_starts,False,2,1.0,Central Midfield:1; Left Midfield:1
+Casemiro,16306,2022,2125.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:24
+Cheick Doucouré,543387,2022,2784.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:34
+Cheikhou Kouyaté,66934,2022,878.0,Midfield,Midfield,gb1_starts,False,10,0.9,Central Midfield:6; Defensive Midfield:3; Centre-Back:1
+Chris Mepham,480987,2022,2198.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:23; Right-Back:1
+Chris Richards,578539,2022,443.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:3; Right-Back:1
+Chris Wood,108725,2022,816.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+Christian Eriksen,69633,2022,2061.0,Midfield,Midfield,gb1_starts,False,25,0.96,Central Midfield:21; Defensive Midfield:2; Attacking Midfield:1; Centre-Forward:1
+Christian Nørgaard,148367,2022,1770.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:19; Attacking Midfield:1; Central Midfield:1
+Clément Lenglet,182904,2022,2026.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:24
+Cody Gakpo,434675,2022,1465.0,Attack,Attack,gb1_starts,False,17,0.941,Centre-Forward:15; Central Midfield:1; Left Winger:1
+Cole Palmer,568177,2022,358.0,Midfield,Midfield,gb1_bench,False,2,0.5,Attacking Midfield:1; Left Winger:1
+Conor Gallagher,488362,2022,1615.0,Midfield,Midfield,gb1_starts,False,18,0.944,Central Midfield:9; Attacking Midfield:7; Defensive Midfield:1; Right Winger:1
+Craig Dawson,121477,2022,2135.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Cristian Romero,355915,2022,2365.0,Defender,Defender,gb1_starts,False,26,1.0,Centre-Back:26
+Curtis Jones,433188,2022,1039.0,Midfield,Midfield,gb1_starts,False,12,1.0,Central Midfield:12
+Cédric Soares,112988,2022,224.0,Defender,Defender,gb1_starts,False,2,1.0,Right-Back:2
+Dan Burn,134270,2022,3115.0,Defender,Defender,gb1_starts,False,35,1.0,Left-Back:32; Centre-Back:3
+Dango Ouattara,823231,2022,1244.0,Attack,Attack,gb1_starts,False,15,0.533,Right Winger:5; Right Midfield:4; Left Winger:3; Left Midfield:3
+Daniel Bentley,136401,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Danilo,808509,2022,979.0,Midfield,Midfield,gb1_starts,False,12,1.0,Attacking Midfield:5; Defensive Midfield:3; Central Midfield:2; Right Midfield:2
+Danny Ings,134294,2022,1589.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Danny Welbeck,67063,2022,1856.0,Attack,Attack,gb1_starts,False,21,1.0,Centre-Forward:21
+Darwin Núñez,546543,2022,1699.0,Attack,Attack,gb1_starts,False,19,1.0,Left Winger:10; Centre-Forward:9
+David Brooks,277033,2022,171.0,Attack,Attack,gb1_starts,False,2,1.0,Right Winger:2
+David Datro Fofana,787232,2022,68.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+David Raya,262749,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Dean Henderson,258919,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,18,1.0,Goalkeeper:18
+Declan Rice,357662,2022,3272.0,Midfield,Midfield,gb1_starts,False,36,1.0,Defensive Midfield:34; Central Midfield:2
+Dejan Kulusevski,431755,2022,2076.0,Midfield,Attack,gb1_starts,True,23,0.565,Right Winger:11; Attacking Midfield:10; Centre-Forward:2
+Diego Carlos,329145,2022,204.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+Diogo Dalot,357147,2022,2155.0,Defender,Defender,gb1_starts,False,24,1.0,Right-Back:21; Left-Back:3
+Diogo Jota,340950,2022,1131.0,Attack,Attack,gb1_starts,False,12,1.0,Left Winger:8; Centre-Forward:2; Right Winger:1; Second Striker:1
+Dominic Calvert-Lewin,306024,2022,1172.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Dominic Solanke,258889,2022,2866.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:31; Left Winger:1
+Donny van de Beek,288255,2022,164.0,Midfield,Midfield,gb1_starts,False,2,1.0,Attacking Midfield:2
+Douglas Luiz,447661,2022,2933.0,Midfield,Midfield,gb1_starts,False,33,1.0,Central Midfield:19; Defensive Midfield:14
+Dwight McNeil,584769,2022,2501.0,Attack,Attack,gb1_starts,False,28,0.5,Left Midfield:8; Left Winger:7; Right Winger:7; Right Midfield:5; Left-Back:1
+Eberechi Eze,479999,2022,2642.0,Midfield,Midfield,gb1_starts,False,30,0.8,Attacking Midfield:11; Central Midfield:11; Left Winger:6; Left Midfield:2
+Eddie Nketiah,340324,2022,1070.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+Ederson,238223,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+Elliot Anderson,567576,2022,396.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:3
+Emerson,181778,2022,1321.0,Defender,Defender,gb1_starts,False,16,0.625,Left-Back:10; Left Midfield:6
+Emerson Royal,476344,2022,1736.0,Defender,Midfield,gb1_starts,True,20,0.8,Right Midfield:16; Right-Back:3; Centre-Back:1
+Emil Krafth,184528,2022,1.0,Defender,Defender,gb1_bench,False,0,,
+Emile Smith Rowe,392765,2022,163.0,Midfield,Midfield,gb1_bench,False,0,,
+Emiliano Martínez,111873,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Enzo Fernández,648195,2022,1551.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:14; Central Midfield:4
+Eric Dier,175722,2022,2817.0,Defender,Defender,gb1_starts,False,31,1.0,Centre-Back:31
+Erling Haaland,418560,2022,2776.0,Attack,Attack,gb1_starts,False,33,1.0,Centre-Forward:33
+Ethan Pinnock,442248,2022,2700.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Evan Ferguson,648046,2022,951.0,Attack,Attack,gb1_starts,False,10,1.0,Centre-Forward:10
+Ezri Konsa,413403,2022,3323.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:36; Right-Back:1
+Fabian Schär,135343,2022,3208.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Facundo Buonanotte,983989,2022,563.0,Midfield,Midfield,gb1_starts,False,6,1.0,Right Midfield:5; Attacking Midfield:1
+Facundo Pellistri,676318,2022,60.0,Attack,Attack,all_comp_starts,False,0,,
+Felipe,156501,2022,1419.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Frank Onyeka,421637,2022,843.0,Midfield,Midfield,gb1_starts,False,8,1.0,Central Midfield:5; Defensive Midfield:2; Attacking Midfield:1
+Fábio Vieira,537598,2022,499.0,Midfield,Midfield,gb1_starts,False,3,1.0,Attacking Midfield:2; Central Midfield:1
+Gabriel,435338,2022,,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Gabriel Jesus,363205,2022,2074.0,Attack,Attack,gb1_starts,False,24,1.0,Centre-Forward:24
+Gabriel Martinelli,655488,2022,2805.0,Attack,Attack,gb1_starts,False,34,1.0,Left Winger:33; Centre-Forward:1
+Hamed Traoré,391065,2022,429.0,Attack,Attack,gb1_starts,False,5,0.6,Second Striker:3; Attacking Midfield:1; Left Midfield:1
+Harrison Reed,226973,2022,2875.0,Midfield,Midfield,gb1_starts,False,35,1.0,Central Midfield:19; Defensive Midfield:16
+Harry Maguire,177907,2022,762.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:8
+Harry Toffolo,198516,2022,935.0,Defender,Defender,gb1_starts,False,9,0.667,Left-Back:6; Left Midfield:3
+Harry Wilson,279455,2022,1097.0,Attack,Midfield,gb1_starts,True,13,0.538,Right Midfield:7; Right Winger:6
+Harvey Barnes,398065,2022,2718.0,Attack,Attack,gb1_starts,False,32,0.625,Left Winger:20; Left Midfield:12
+Harvey Elliott,565822,2022,1612.0,Midfield,Midfield,gb1_starts,False,18,0.833,Attacking Midfield:10; Central Midfield:5; Right Winger:2; Left Winger:1
+Hee-chan Hwang,292246,2022,,Attack,Attack,gb1_starts,False,12,1.0,Right Winger:6; Centre-Forward:4; Left Winger:2
+Heung-min Son,91845,2022,,Attack,Attack,gb1_starts,False,33,0.636,Left Winger:16; Attacking Midfield:10; Centre-Forward:4; Left Midfield:2; Second Striker:1
+Hugo Bueno,698678,2022,1315.0,Defender,Defender,gb1_starts,False,16,1.0,Left-Back:16
+Ibrahima Konaté,357119,2022,1551.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:17
+Idrissa Gueye,126665,2022,2592.0,Midfield,Midfield,gb1_starts,False,32,1.0,Defensive Midfield:25; Central Midfield:7
+Ilya Zabarnyi,659089,2022,297.0,Defender,Defender,gb1_starts,False,3,1.0,Centre-Back:3
+Issa Diop,272622,2022,2009.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Ivan Perišić,42460,2022,2109.0,Attack,Midfield,gb1_starts,True,23,0.913,Left Midfield:20; Centre-Forward:1; Left-Back:1; Right Midfield:1
+Ivan Toney,251664,2022,2953.0,Attack,Attack,gb1_starts,False,33,1.0,Centre-Forward:33
+Jack Grealish,203460,2022,2063.0,Attack,Attack,gb1_starts,False,23,0.696,Left Winger:16; Left Midfield:7
+Jack Harrison,417346,2022,2725.0,Attack,Attack,gb1_starts,False,34,0.676,Left Winger:12; Right Winger:11; Attacking Midfield:6; Left Midfield:4; Central Midfield:1
+Jacob Murphy,199527,2022,1243.0,Attack,Attack,gb1_starts,False,14,1.0,Right Winger:9; Left Winger:5
+Jacob Ramsey,503749,2022,2644.0,Midfield,Midfield,gb1_starts,False,31,0.839,Left Midfield:14; Central Midfield:9; Left Winger:5; Right Midfield:2; Attacking Midfield:1
+Jadon Sancho,401173,2022,1698.0,Attack,Attack,gb1_starts,False,21,0.857,Left Winger:13; Right Winger:5; Left Midfield:2; Attacking Midfield:1
+Jaidon Anthony,684210,2022,1246.0,Attack,Attack,gb1_starts,False,11,0.727,Left Winger:5; Right Midfield:3; Right Winger:3
+Jakub Kiwior,425918,2022,427.0,Defender,Defender,gb1_starts,False,5,1.0,Centre-Back:3; Left-Back:2
+Jamaal Lascelles,183318,2022,215.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+James Garner,505219,2022,796.0,Midfield,Midfield,gb1_starts,False,7,1.0,Defensive Midfield:4; Right Midfield:2; Central Midfield:1
+James Maddison,294057,2022,2484.0,Midfield,Midfield,gb1_starts,False,28,0.643,Attacking Midfield:10; Right Midfield:7; Right Winger:7; Second Striker:2; Central Midfield:1; Left Winger:1
+James Milner,3333,2022,893.0,Midfield,Midfield,gb1_starts,False,7,0.571,Central Midfield:4; Right-Back:3
+James Tarkowski,173504,2022,3420.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+James Tomkins,61592,2022,337.0,Defender,Defender,gb1_starts,False,3,1.0,Centre-Back:3
+James Ward-Prowse,181579,2022,3372.0,Midfield,Midfield,gb1_starts,False,38,1.0,Central Midfield:25; Attacking Midfield:7; Defensive Midfield:6
+Jan Paul van Hecke,576314,2022,291.0,Defender,Defender,gb1_starts,False,3,1.0,Centre-Back:3
+Jarrod Bowen,314875,2022,3236.0,Attack,Attack,gb1_starts,False,36,0.75,Right Winger:25; Attacking Midfield:4; Right Midfield:4; Centre-Forward:1; Left Midfield:1; Second Striker:1
+Jason Steele,73564,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,15,1.0,Goalkeeper:15
+Jaïro Riedewald,241481,2022,60.0,Midfield,Midfield,all_comp_starts,False,0,,
+Jean-Philippe Mateta,420002,2022,754.0,Attack,Attack,gb1_starts,False,6,1.0,Centre-Forward:6
+Jefferson Lerma,262980,2022,3255.0,Midfield,Midfield,gb1_starts,False,37,0.946,Defensive Midfield:26; Central Midfield:9; Centre-Back:2
+Jeffrey Schlupp,157506,2022,2546.0,Midfield,Midfield,gb1_starts,False,30,0.967,Central Midfield:23; Left Midfield:4; Attacking Midfield:1; Defensive Midfield:1; Left-Back:1
+Jhon Durán,649317,2022,126.0,Attack,Attack,gb1_bench,False,0,,
+Joachim Andersen,260827,2022,2783.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Joe Gomez,256178,2022,1461.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:14; Right-Back:1
+Joe Rothwell,183293,2022,1018.0,Midfield,Midfield,gb1_starts,False,12,1.0,Defensive Midfield:7; Central Midfield:5
+Joe Willock,340329,2022,2577.0,Midfield,Midfield,gb1_starts,False,31,1.0,Central Midfield:31
+Joe Worrall,415970,2022,2216.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Joel Matip,82105,2022,1093.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:12
+Joel Ward,92572,2022,2255.0,Defender,Defender,gb1_starts,False,24,1.0,Right-Back:18; Centre-Back:3; Left-Back:3
+Joelinton,333241,2022,2662.0,Midfield,Midfield,gb1_starts,False,30,0.633,Left Winger:11; Attacking Midfield:10; Central Midfield:7; Defensive Midfield:2
+John McGinn,193116,2022,2695.0,Midfield,Midfield,gb1_starts,False,30,1.0,Central Midfield:15; Right Midfield:11; Attacking Midfield:2; Defensive Midfield:2
+John Stones,186590,2022,1848.0,Defender,Defender,gb1_starts,False,21,0.81,Centre-Back:12; Right-Back:5; Defensive Midfield:4
+Jonny Evans,42412,2022,1053.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:12
+Jonny Otto,175446,2022,,Defender,Defender,gb1_starts,False,14,1.0,Right-Back:7; Left-Back:6; Centre-Back:1
+Jordan Ayew,108354,2022,2720.0,Attack,Attack,gb1_starts,False,31,0.871,Right Winger:13; Centre-Forward:8; Left Winger:6; Attacking Midfield:4
+Jordan Pickford,130164,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Jorginho,102017,2022,2133.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:23; Central Midfield:1
+Josh Dasilva,340321,2022,1381.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:12; Defensive Midfield:2
+José Sá,249994,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+João Gomes,735570,2022,650.0,Midfield,Midfield,gb1_starts,False,7,1.0,Central Midfield:4; Defensive Midfield:2; Left Midfield:1
+João Palhinha,257455,2022,3113.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:35
+Joël Veltman,111195,2022,2194.0,Defender,Defender,gb1_starts,False,25,1.0,Right-Back:16; Centre-Back:9
+Julio Enciso,660867,2022,800.0,Midfield,Midfield,gb1_starts,False,7,0.714,Attacking Midfield:2; Left Midfield:2; Centre-Forward:1; Left Winger:1; Right Midfield:1
+Julián Alvarez,576024,2022,1453.0,Attack,Attack,gb1_starts,False,13,0.692,Centre-Forward:6; Attacking Midfield:4; Second Striker:2; Right Winger:1
+Kai Havertz,309400,2022,2578.0,Attack,Attack,gb1_starts,False,30,0.8,Centre-Forward:21; Attacking Midfield:6; Right Winger:3
+Kalvin Phillips,351749,2022,291.0,Midfield,Midfield,gb1_starts,False,2,1.0,Defensive Midfield:2
+Kaoru Mitoma,504849,2022,2315.0,Attack,Midfield,gb1_starts,True,24,0.875,Left Midfield:20; Left Winger:3; Right Midfield:1
+Keane Lewis-Potter,644401,2022,317.0,Midfield,Attack,gb1_starts,True,3,1.0,Left Winger:3
+Kenny Tete,206746,2022,2573.0,Defender,Defender,gb1_starts,False,29,1.0,Right-Back:29
+Kevin De Bruyne,88755,2022,2425.0,Midfield,Midfield,gb1_starts,False,28,0.964,Attacking Midfield:16; Central Midfield:11; Second Striker:1
+Kevin Schade,473050,2022,728.0,Attack,Attack,gb1_starts,False,7,1.0,Left Winger:6; Centre-Forward:1
+Kieffer Moore,275590,2022,1275.0,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:12
+Kieran Trippier,95810,2022,3347.0,Defender,Defender,gb1_starts,False,38,1.0,Right-Back:38
+Kobbie Mainoo,820374,2022,10.0,Midfield,Midfield,gb1_bench,False,0,,
+Konstantinos Tsimikas,338070,2022,768.0,Defender,Defender,gb1_starts,False,9,1.0,Left-Back:9
+Kristoffer Ajer,328658,2022,766.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:5; Right-Back:4
+Kurt Zouma,157509,2022,1990.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:24
+Kyle Walker,95424,2022,1956.0,Defender,Defender,gb1_starts,False,22,0.955,Right-Back:13; Centre-Back:8; Right Midfield:1
+Leander Dendoncker,168157,2022,901.0,Midfield,Midfield,gb1_starts,False,9,1.0,Defensive Midfield:7; Central Midfield:2
+Leandro Trossard,144028,2022,2254.0,Attack,Attack,gb1_starts,False,26,0.654,Centre-Forward:9; Left Winger:7; Left Midfield:7; Attacking Midfield:2; Right Winger:1
+Leon Bailey,387626,2022,1983.0,Attack,Attack,gb1_starts,False,26,0.923,Right Winger:13; Centre-Forward:9; Left Winger:2; Right Midfield:2
+Levi Colwill,614258,2022,1220.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:13
+Lewis Cook,249089,2022,1713.0,Midfield,Midfield,gb1_starts,False,18,1.0,Central Midfield:15; Defensive Midfield:3
+Lewis Dunk,148153,2022,3239.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Lisandro Martínez,480762,2022,2115.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:24
+Lloyd Kelly,480116,2022,2041.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:14; Left-Back:9
+Lucas Digne,126664,2022,1499.0,Defender,Defender,gb1_starts,False,18,1.0,Left-Back:18
+Lucas Paquetá,444523,2022,2168.0,Midfield,Midfield,gb1_starts,False,27,1.0,Attacking Midfield:16; Central Midfield:11
+Luis Díaz,480692,2022,997.0,Attack,Attack,gb1_starts,False,11,1.0,Left Winger:11
+Luis Sinisterra,512385,2022,875.0,Attack,Attack,gb1_starts,False,13,1.0,Left Winger:8; Right Winger:5
+Lukasz Fabianski,29692,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Luke Shaw,183288,2022,2555.0,Defender,Defender,gb1_starts,False,30,1.0,Left-Back:22; Centre-Back:8
+Luke Thomas,505194,2022,1071.0,Defender,Defender,gb1_starts,False,11,1.0,Left-Back:11
+Mads Roerslev,391005,2022,1102.0,Defender,Midfield,gb1_starts,True,12,0.667,Right Midfield:8; Right-Back:3; Centre-Back:1
+Manor Solomon,396638,2022,562.0,Attack,Midfield,gb1_starts,True,4,0.75,Left Midfield:3; Left Winger:1
+Manuel Akanji,284730,2022,2287.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:20; Left-Back:2; Right-Back:2
+Marc Cucurella,284857,2022,1676.0,Defender,Defender,gb1_starts,False,21,0.857,Left-Back:12; Centre-Back:6; Left Midfield:3
+Marc Guéhi,392757,2022,3329.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Marcos Senesi,469781,2022,2495.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Marcus Rashford,258923,2022,2888.0,Attack,Attack,gb1_starts,False,32,1.0,Left Winger:16; Centre-Forward:14; Right Winger:2
+Marcus Tavernier,399434,2022,1749.0,Midfield,Midfield,gb1_starts,False,19,0.895,Left Midfield:9; Right Midfield:7; Attacking Midfield:1; Right Winger:1; Second Striker:1
+Mario Lemina,170934,2022,1303.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:12; Central Midfield:5
+Mark Travers,357658,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,11,1.0,Goalkeeper:11
+Martin Dúbravka,74960,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Martin Ødegaard,316264,2022,3143.0,Midfield,Midfield,gb1_starts,False,37,1.0,Central Midfield:19; Attacking Midfield:18
+Mason Holgate,348623,2022,508.0,Defender,Defender,gb1_starts,False,5,1.0,Centre-Back:3; Left-Back:1; Right-Back:1
+Mason Mount,346483,2022,1656.0,Midfield,Midfield,gb1_starts,False,20,0.9,Attacking Midfield:10; Central Midfield:4; Left Midfield:4; Left Winger:2
+Mateo Kovacic,51471,2022,1705.0,Midfield,Midfield,gb1_starts,False,17,1.0,Central Midfield:10; Defensive Midfield:7
+Matheus Cunha,517894,2022,972.0,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:12
+Matheus Nunes,601883,2022,2475.0,Defender,Midfield,gb1_starts,True,30,1.0,Central Midfield:9; Left Midfield:7; Attacking Midfield:6; Right Midfield:5; Defensive Midfield:3
+Mathias Jensen,319859,2022,2829.0,Midfield,Midfield,gb1_starts,False,37,1.0,Central Midfield:32; Attacking Midfield:3; Defensive Midfield:2
+Matt Doherty,171679,2022,,Defender,Midfield,gb1_starts,True,7,1.0,Right Midfield:7
+Matt Ritchie,92469,2022,35.0,Midfield,Attack,all_comp_starts,True,0,,
+Matt Targett,250478,2022,603.0,Defender,Defender,gb1_starts,False,6,1.0,Left-Back:6
+Matty Cash,425334,2022,1820.0,Defender,Defender,gb1_starts,False,20,0.95,Right-Back:19; Right Midfield:1
+Maximilian Kilman,525247,2022,3308.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Maxwel Cornet,234781,2022,235.0,Attack,Attack,gb1_bench,False,2,0.5,Left Midfield:1; Left Winger:1
+Michael Keane,118534,2022,983.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:10
+Michael Olise,566723,2022,2756.0,Attack,Attack,gb1_starts,False,31,0.806,Right Winger:25; Attacking Midfield:5; Central Midfield:1
+Michail Antonio,104124,2022,1835.0,Attack,Attack,gb1_starts,False,21,1.0,Centre-Forward:21
+Miguel Almirón,272999,2022,2507.0,Attack,Attack,gb1_starts,False,29,1.0,Right Winger:29
+Mikkel Damsgaard,540941,2022,981.0,Midfield,Midfield,gb1_starts,False,9,0.667,Central Midfield:4; Left Winger:3; Attacking Midfield:1; Defensive Midfield:1
+Mohamed Elneny,160438,2022,111.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Mohamed Salah,148455,2022,3294.0,Attack,Attack,gb1_starts,False,37,1.0,Right Winger:34; Centre-Forward:3
+Moisés Caicedo,687626,2022,3140.0,Midfield,Midfield,gb1_starts,False,34,0.912,Defensive Midfield:27; Central Midfield:4; Right-Back:3
+Morgan Gibbs-White,429014,2022,3157.0,Midfield,Midfield,gb1_starts,False,36,0.667,Attacking Midfield:23; Centre-Forward:6; Left Winger:3; Right Winger:3; Central Midfield:1
+Moussa Niakhaté,291200,2022,1162.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:14
+Mykhaylo Mudryk,537860,2022,,Attack,Attack,gb1_starts,False,7,1.0,Left Winger:6; Centre-Forward:1
+Naouirou Ahamada,538971,2022,87.0,Midfield,Midfield,all_comp_starts,False,0,,
+Nathan Aké,177476,2022,1876.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:17; Left-Back:5
+Nathan Collins,469050,2022,1812.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+Nathan Patterson,424015,2022,1277.0,Defender,Defender,gb1_starts,False,14,1.0,Right-Back:14
+Nathaniel Clyne,85177,2022,1642.0,Defender,Defender,gb1_starts,False,19,1.0,Right-Back:19
+Nayef Aguerd,361914,2022,1595.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:17
+Neal Maupay,217115,2022,1115.0,Attack,Attack,gb1_starts,False,11,1.0,Centre-Forward:11
+Neco Williams,503680,2022,1874.0,Defender,Defender,gb1_starts,False,20,0.6,Right-Back:9; Right Midfield:8; Left-Back:3
+Neto,111819,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,27,1.0,Goalkeeper:27
+Nick Pope,192080,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Noni Madueke,503987,2022,646.0,Attack,Attack,gb1_starts,False,7,0.857,Right Winger:6; Right Midfield:1
+Nélson Semedo,231572,2022,2635.0,Defender,Defender,gb1_starts,False,31,0.968,Right-Back:30; Right Midfield:1
+Odsonne Édouard,344152,2022,1805.0,Attack,Attack,gb1_starts,False,20,0.95,Centre-Forward:19; Attacking Midfield:1
+Oleksandr Zinchenko,203853,2022,2132.0,Defender,Defender,gb1_starts,False,26,1.0,Left-Back:26
+Oliver Skipp,406638,2022,1494.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:13; Central Midfield:5
+Ollie Watkins,324358,2022,3134.0,Attack,Attack,gb1_starts,False,36,1.0,Centre-Forward:32; Left Winger:2; Right Winger:2
+Orel Mangala,289592,2022,1555.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:10; Central Midfield:7; Left Midfield:2; Right Midfield:1
+Pablo Fornals,357885,2022,1501.0,Midfield,Midfield,gb1_starts,False,17,0.706,Left Midfield:6; Left Winger:5; Attacking Midfield:3; Right Midfield:3
+Pablo Sarabia,74230,2022,770.0,Midfield,Attack,gb1_starts,True,9,0.889,Right Winger:4; Centre-Forward:2; Left Winger:2; Right Midfield:1
+Pape Matar Sarr,568693,2022,213.0,Midfield,Midfield,gb1_starts,False,2,1.0,Central Midfield:1; Defensive Midfield:1
+Pascal Groß,82873,2022,3245.0,Midfield,Midfield,gb1_starts,False,37,0.757,Defensive Midfield:14; Attacking Midfield:10; Right-Back:8; Central Midfield:3; Left-Back:1; Right Midfield:1
+Pedro Neto,487465,2022,968.0,Attack,Attack,gb1_starts,False,13,0.923,Left Winger:6; Right Winger:5; Centre-Forward:1; Attacking Midfield:1
+Pedro Porro,553875,2022,1135.0,Defender,Midfield,gb1_starts,True,13,0.923,Right Midfield:12; Right-Back:1
+Pervis Estupiñán,349599,2022,2682.0,Defender,Defender,gb1_starts,False,31,0.935,Left-Back:28; Left Midfield:2; Centre-Back:1
+Phil Foden,406635,2022,1843.0,Midfield,Attack,gb1_starts,True,22,0.591,Left Winger:9; Right Winger:4; Left Midfield:4; Right Midfield:3; Attacking Midfield:2
+Philip Billing,320411,2022,2783.0,Midfield,Midfield,gb1_starts,False,34,0.941,Attacking Midfield:16; Central Midfield:6; Defensive Midfield:6; Left Midfield:3; Second Striker:2; Right Midfield:1
+Pierre-Emile Højbjerg,167799,2022,3133.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:26; Central Midfield:9
+Raheem Sterling,134425,2022,1904.0,Attack,Attack,gb1_starts,False,23,0.87,Centre-Forward:10; Left Winger:4; Right Winger:4; Right Midfield:2; Second Striker:2; Left Midfield:1
+Raphaël Varane,164770,2022,1916.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Rayan Aït-Nouri,578391,2022,1067.0,Defender,Defender,gb1_starts,False,9,0.889,Left-Back:8; Left Midfield:1
+Raúl Jiménez,206040,2022,841.0,Attack,Attack,gb1_starts,False,8,1.0,Centre-Forward:8
+Reece James,472423,2022,1244.0,Defender,Defender,gb1_starts,False,14,0.714,Right-Back:8; Right Midfield:4; Centre-Back:2
+Reiss Nelson,340325,2022,202.0,Attack,Attack,all_comp_starts,False,0,,
+Richarlison,378710,2022,1006.0,Attack,Attack,gb1_starts,False,12,0.667,Attacking Midfield:4; Right Winger:4; Left Winger:2; Centre-Forward:1; Second Striker:1
+Rico Henry,339556,2022,3242.0,Defender,Defender,gb1_starts,False,37,0.73,Left-Back:27; Left Midfield:10
+Rico Lewis,701057,2022,903.0,Defender,Defender,gb1_bench,False,10,0.5,Defensive Midfield:4; Right-Back:3; Left-Back:2; Right Midfield:1
+Robert Sánchez,403151,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,23,1.0,Goalkeeper:23
+Robin Olsen,75458,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Rodri,357565,2022,2920.0,Midfield,Midfield,gb1_starts,False,34,0.971,Defensive Midfield:32; Central Midfield:1; Centre-Back:1
+Rodrigo Bentancur,354362,2022,1504.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:12; Central Midfield:5
+Roméo Lavia,628451,2022,2230.0,Midfield,Midfield,gb1_starts,False,26,1.0,Defensive Midfield:20; Central Midfield:6
+Ryan Christie,188077,2022,1841.0,Midfield,Midfield,gb1_starts,False,22,0.909,Attacking Midfield:8; Right Midfield:8; Left Midfield:4; Left Winger:2
+Ryan Yates,425902,2022,1839.0,Midfield,Midfield,gb1_starts,False,21,1.0,Central Midfield:13; Defensive Midfield:8
+Rúben Dias,258004,2022,1997.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Sam Johnstone,110864,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,9,1.0,Goalkeeper:9
+Saman Ghoddos,204294,2022,126.0,Midfield,Midfield,all_comp_starts,False,0,,
+Sasa Kalajdzic,369567,2022,45.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Saïd Benrahma,290532,2022,2070.0,Attack,Attack,gb1_starts,False,22,0.773,Left Winger:17; Attacking Midfield:4; Left Midfield:1
+Saša Lukić,245056,2022,409.0,Midfield,Midfield,gb1_starts,False,4,1.0,Defensive Midfield:4
+Scott McKenna,255906,2022,1573.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+Scott McTominay,315969,2022,1151.0,Midfield,Midfield,gb1_starts,False,10,1.0,Defensive Midfield:9; Central Midfield:1
+Sean Longstaff,346707,2022,2515.0,Midfield,Midfield,gb1_starts,False,28,1.0,Central Midfield:23; Defensive Midfield:5
+Serge Aurier,127032,2022,1949.0,Defender,Defender,gb1_starts,False,22,0.818,Right-Back:17; Right Midfield:4; Centre-Back:1
+Sergio Gómez,366930,2022,341.0,Defender,Midfield,gb1_starts,True,2,1.0,Left Midfield:2
+Shandon Baptiste,533916,2022,603.0,Midfield,Midfield,gb1_starts,False,4,1.0,Central Midfield:4
+Solly March,209212,2022,2724.0,Attack,Midfield,gb1_starts,True,31,0.839,Right Midfield:24; Right Winger:4; Attacking Midfield:2; Left Winger:1
+Stefan Bajcetic,864799,2022,526.0,Midfield,Midfield,gb1_starts,False,6,1.0,Central Midfield:4; Defensive Midfield:2
+Stefan Ortega,85941,2022,,Goalkeeper,Goalkeeper,gb1_starts,False,3,1.0,Goalkeeper:3
+Sven Botman,361093,2022,3129.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Séamus Coleman,68390,2022,1662.0,Defender,Defender,gb1_starts,False,20,0.9,Right-Back:18; Right Midfield:2
+Taiwo Awoniyi,295313,2022,1411.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:15; Left Winger:2
+Takehiro Tomiyasu,331560,2022,653.0,Defender,Defender,gb1_starts,False,6,1.0,Left-Back:4; Right-Back:2
+Tariq Lamptey,504148,2022,441.0,Defender,Defender,gb1_starts,False,3,0.667,Right-Back:2; Right Midfield:1
+Thiago Alcántara,60444,2022,1254.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:13; Defensive Midfield:1
+Thiago Silva,29241,2022,2352.0,Defender,Defender,gb1_starts,False,26,1.0,Centre-Back:26
+Thilo Kehrer,228948,2022,2230.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:15; Right-Back:9; Left-Back:1
+Thomas Partey,230784,2022,2485.0,Midfield,Midfield,gb1_starts,False,28,0.929,Defensive Midfield:26; Right-Back:2
+Tim Ream,145466,2022,2899.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:32; Left-Back:1
+Timothy Castagne,262226,2022,3256.0,Defender,Defender,gb1_starts,False,36,0.889,Right-Back:29; Left-Back:3; Right Midfield:3; Left Midfield:1
+Tino Livramento,503981,2022,26.0,Defender,Defender,gb1_bench,False,0,,
+Tom Cairney,123275,2022,971.0,Midfield,Midfield,gb1_starts,False,6,1.0,Attacking Midfield:5; Central Midfield:1
+Tom Cannon,669366,2022,23.0,Attack,Attack,all_comp_starts,False,0,,
+Tom Davies,314210,2022,529.0,Midfield,Midfield,gb1_starts,False,4,1.0,Central Midfield:4
+Tomáš Souček,283628,2022,2819.0,Midfield,Midfield,gb1_starts,False,32,1.0,Defensive Midfield:21; Central Midfield:11
+Tosin Adarabioyo,258878,2022,2084.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Toti,606718,2022,,Defender,Defender,gb1_starts,False,10,1.0,Left-Back:7; Centre-Back:3
+Trent Alexander-Arnold,314353,2022,2931.0,Defender,Defender,gb1_starts,False,34,1.0,Right-Back:34
+Trevoh Chalobah,346314,2022,1603.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:13; Right-Back:5
+Tyler Adams,332705,2022,2157.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:24
+Tyrick Mitchell,730893,2022,2896.0,Defender,Defender,gb1_starts,False,34,1.0,Left-Back:34
+Tyrone Mings,253677,2022,3150.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Victor Lindelöf,184573,2022,1360.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:14
+Virgil van Dijk,139208,2022,2835.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Vitaliy Mykolenko,404842,2022,2656.0,Defender,Defender,gb1_starts,False,30,0.967,Left-Back:28; Centre-Back:1; Left Midfield:1
+Vitaly Janelt,270171,2022,2207.0,Midfield,Midfield,gb1_starts,False,24,0.958,Defensive Midfield:16; Central Midfield:7; Left-Back:1
+Vladimír Coufal,157672,2022,2137.0,Defender,Defender,gb1_starts,False,24,0.792,Right-Back:19; Right Midfield:5
+Will Hughes,207014,2022,827.0,Midfield,Midfield,gb1_starts,False,7,1.0,Central Midfield:6; Defensive Midfield:1
+William Saliba,495666,2022,2416.0,Defender,Defender,gb1_starts,False,27,1.0,Centre-Back:27
+Willian,52769,2022,2142.0,Attack,Attack,gb1_starts,False,25,0.72,Left Winger:15; Left Midfield:7; Right Winger:3
+Willy Boly,142310,2022,687.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Yoane Wissa,388165,2022,1599.0,Attack,Attack,gb1_starts,False,16,1.0,Left Winger:10; Centre-Forward:6
+Youri Tielemans,249565,2022,2350.0,Midfield,Midfield,gb1_starts,False,27,1.0,Central Midfield:18; Defensive Midfield:5; Attacking Midfield:4
+Yves Bissouma,410425,2022,1004.0,Midfield,Midfield,gb1_starts,False,10,1.0,Defensive Midfield:6; Central Midfield:4
+Zanka,52059,2022,1098.0,Defender,Defender,gb1_starts,False,11,1.0,Centre-Back:11
+Álex Moreno,193098,2022,1335.0,Defender,Defender,gb1_starts,False,14,1.0,Left-Back:14
+Aaron Cresswell,92571,2023,432.0,Defender,Defender,gb1_starts,False,4,1.0,Left-Back:3; Centre-Back:1
+Aaron Ramsdale,427568,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,6,1.0,Goalkeeper:6
+Aaron Wan-Bissaka,477758,2023,1781.0,Defender,Defender,gb1_starts,False,20,1.0,Right-Back:15; Left-Back:5
+Abdoulaye Doucouré,127187,2023,2637.0,Midfield,Midfield,gb1_starts,False,32,0.75,Attacking Midfield:21; Second Striker:8; Central Midfield:3
+Adam Lallana,43530,2023,846.0,Midfield,Midfield,gb1_starts,False,13,1.0,Attacking Midfield:11; Central Midfield:1; Right Midfield:1
+Adam Smith,61841,2023,2156.0,Defender,Defender,gb1_starts,False,25,1.0,Right-Back:25
+Adam Webster,212847,2023,1143.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:12; Right-Back:1
+Adam Wharton,744149,2023,1305.0,Midfield,Midfield,gb1_starts,False,15,1.0,Central Midfield:9; Defensive Midfield:6
+Adama Traoré,204103,2023,364.0,Attack,Attack,gb1_starts,False,1,1.0,Left Winger:1
+Alejandro Garnacho,811779,2023,2573.0,Attack,Attack,gb1_starts,False,30,1.0,Left Winger:19; Right Winger:10; Centre-Forward:1
+Alex Iwobi,242631,2023,2341.0,Attack,Attack,gb1_starts,False,27,0.667,Left Winger:10; Right Winger:8; Central Midfield:4; Attacking Midfield:3; Left Midfield:1; Right Midfield:1
+Alex Scott,855256,2023,1011.0,Midfield,Midfield,gb1_starts,False,11,1.0,Attacking Midfield:5; Central Midfield:3; Defensive Midfield:3
+Alexander Isak,349066,2023,2266.0,Attack,Attack,gb1_starts,False,27,1.0,Centre-Forward:27
+Alexis Mac Allister,534033,2023,2609.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:17; Central Midfield:14
+Alisson,105470,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,28,1.0,Goalkeeper:28
+Alphonse Areola,120629,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,31,1.0,Goalkeeper:31
+Amad Diallo,536835,2023,388.0,Attack,Attack,gb1_starts,False,3,0.667,Right Winger:2; Right Midfield:1
+Amadou Onana,485706,2023,2090.0,Midfield,Midfield,gb1_starts,False,23,1.0,Central Midfield:13; Defensive Midfield:10
+Andreas Pereira,203394,2023,2637.0,Midfield,Midfield,gb1_starts,False,34,1.0,Attacking Midfield:29; Central Midfield:5
+Andrew Robertson,234803,2023,1691.0,Defender,Defender,gb1_starts,False,18,1.0,Left-Back:18
+André Onana,234509,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Anthony Elanga,583189,2023,2433.0,Attack,Attack,gb1_starts,False,25,0.96,Right Winger:13; Left Winger:7; Centre-Forward:4; Left Midfield:1
+Anthony Gordon,503733,2023,2898.0,Attack,Attack,gb1_starts,False,34,0.971,Left Winger:28; Right Winger:3; Centre-Forward:2; Attacking Midfield:1
+Antoine Semenyo,583255,2023,2110.0,Attack,Attack,gb1_starts,False,25,0.68,Right Winger:15; Right Midfield:8; Left Winger:2
+Antonee Robinson,349701,2023,3270.0,Defender,Defender,gb1_starts,False,37,1.0,Left-Back:37
+Antony,602105,2023,1323.0,Attack,Attack,gb1_starts,False,15,1.0,Right Winger:15
+Arijanet Murić,371021,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,10,1.0,Goalkeeper:10
+Armando Broja,571743,2023,535.0,Attack,Attack,gb1_starts,False,6,1.0,Centre-Forward:6
+Ashley Young,14086,2023,2288.0,Defender,Defender,gb1_starts,False,27,0.704,Right-Back:11; Left-Back:8; Right Midfield:7; Right Winger:1
+Axel Disasi,386047,2023,2581.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:24; Right-Back:5
+Bart Verbruggen,565093,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,21,1.0,Goalkeeper:21
+Ben Brereton Díaz,426192,2023,1110.0,Attack,Attack,gb1_starts,False,14,0.929,Centre-Forward:10; Left Winger:3; Left Midfield:1
+Ben Chilwell,316125,2023,756.0,Defender,Midfield,gb1_starts,True,9,0.556,Left Midfield:5; Left-Back:4
+Ben Davies,192765,2023,1085.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:9; Left-Back:3
+Ben Godfrey,343475,2023,1122.0,Defender,Defender,gb1_starts,False,13,1.0,Right-Back:11; Centre-Back:1; Left-Back:1
+Ben Johnson,468002,2023,538.0,Defender,Defender,all_comp_starts,False,4,0.5,Right-Back:2; Left Midfield:1; Right Midfield:1
+Ben White,335721,2023,2995.0,Defender,Defender,gb1_starts,False,35,1.0,Right-Back:32; Centre-Back:3
+Benoît Badiashile,463603,2023,1337.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Bernardo Silva,241641,2023,2581.0,Midfield,Midfield,gb1_starts,False,29,0.552,Right Winger:13; Attacking Midfield:10; Central Midfield:3; Right Midfield:2; Defensive Midfield:1
+Bernd Leno,72476,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Beto,595809,2023,939.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+Bobby De Cordova-Reid,186186,2023,1424.0,Midfield,Attack,gb1_starts,True,17,0.882,Right Winger:12; Left Winger:3; Left Midfield:1; Right Midfield:1
+Boubacar Kamara,394327,2023,1659.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:17; Central Midfield:3
+Boubacar Traoré,649020,2023,804.0,Midfield,Midfield,gb1_starts,False,7,1.0,Central Midfield:7
+Brennan Johnson,470607,2023,2330.0,Attack,Attack,gb1_starts,False,26,0.962,Right Winger:16; Left Winger:7; Centre-Forward:2; Attacking Midfield:1
+Bruno Fernandes,240306,2023,3119.0,Midfield,Midfield,gb1_starts,False,35,0.886,Attacking Midfield:29; Centre-Forward:2; Right Midfield:2; Right Winger:1; Second Striker:1
+Bruno Guimarães,520624,2023,3268.0,Midfield,Midfield,gb1_starts,False,37,1.0,Defensive Midfield:36; Central Midfield:1
+Bryan Mbeumo,413039,2023,1959.0,Attack,Attack,gb1_starts,False,22,1.0,Right Winger:14; Centre-Forward:8
+Bukayo Saka,433177,2023,2933.0,Attack,Attack,gb1_starts,False,35,1.0,Right Winger:35
+Callum Hudson-Odoi,392768,2023,1853.0,Attack,Attack,gb1_starts,False,20,1.0,Left Winger:19; Right Winger:1
+Callum Wilson,123682,2023,984.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+Calvin Bassey,461883,2023,2302.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Cameron Archer,533662,2023,1839.0,Attack,Attack,gb1_starts,False,21,0.952,Centre-Forward:16; Left Winger:2; Second Striker:2; Attacking Midfield:1
+Caoimhín Kelleher,340918,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,10,1.0,Goalkeeper:10
+Carlos Baleba,973085,2023,1323.0,Midfield,Midfield,gb1_starts,False,15,1.0,Defensive Midfield:15
+Carlos Vinícius,525287,2023,306.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Casemiro,16306,2023,1985.0,Midfield,Midfield,gb1_starts,False,24,0.75,Defensive Midfield:18; Centre-Back:6
+Charlie Taylor,195633,2023,2332.0,Defender,Defender,gb1_starts,False,25,1.0,Left-Back:25
+Cheick Doucouré,543387,2023,921.0,Midfield,Midfield,gb1_starts,False,11,1.0,Defensive Midfield:11
+Chiedozie Ogbene,392591,2023,1993.0,Attack,Midfield,gb1_starts,True,20,0.8,Right Midfield:8; Attacking Midfield:7; Left Winger:3; Central Midfield:1; Right Winger:1
+Chris Richards,578539,2023,2091.0,Defender,Defender,gb1_starts,False,23,0.696,Centre-Back:15; Defensive Midfield:7; Right-Back:1
+Chris Wood,108725,2023,1807.0,Attack,Attack,gb1_starts,False,20,1.0,Centre-Forward:20
+Christian Eriksen,69633,2023,1139.0,Midfield,Midfield,gb1_starts,False,12,1.0,Central Midfield:12
+Christian Nørgaard,148367,2023,2513.0,Midfield,Midfield,gb1_starts,False,30,1.0,Defensive Midfield:26; Central Midfield:4
+Christopher Nkunku,344381,2023,438.0,Attack,Attack,tie,False,2,0.5,Attacking Midfield:1; Centre-Forward:1
+Cody Gakpo,434675,2023,1645.0,Attack,Attack,gb1_starts,False,17,0.824,Centre-Forward:11; Attacking Midfield:2; Left Winger:2; Central Midfield:1; Right Winger:1
+Cole Palmer,568177,2023,2624.0,Midfield,Attack,gb1_starts,True,29,0.586,Right Winger:13; Attacking Midfield:12; Centre-Forward:4
+Conor Bradley,624258,2023,761.0,Defender,Defender,gb1_starts,False,10,1.0,Right-Back:10
+Craig Dawson,121477,2023,2211.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Cristian Romero,355915,2023,2792.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Curtis Jones,433188,2023,1168.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:14
+Dan Burn,134270,2023,2732.0,Defender,Defender,gb1_starts,False,32,1.0,Left-Back:23; Centre-Back:9
+Dane Scarlett,670883,2023,19.0,Attack,Attack,all_comp_starts,False,0,,
+Dango Ouattara,823231,2023,1220.0,Attack,Defender,gb1_starts,True,12,0.5,Left-Back:6; Left Winger:3; Left Midfield:1; Right Midfield:1; Right Winger:1
+Daniel Bentley,136401,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,3,1.0,Goalkeeper:3
+Daniel Jebbison,746740,2023,20.0,Attack,Attack,all_comp_starts,False,0,,
+Daniel Muñoz,493003,2023,1439.0,Defender,Midfield,gb1_starts,True,16,0.75,Right Midfield:12; Right-Back:3; Centre-Back:1
+Danilo,808509,2023,1797.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:13; Central Midfield:5; Attacking Midfield:2
+Danny Ings,134294,2023,390.0,Attack,Attack,gb1_starts,False,3,0.667,Attacking Midfield:1; Centre-Forward:1; Second Striker:1
+Danny Welbeck,67063,2023,1704.0,Attack,Attack,gb1_starts,False,21,0.857,Centre-Forward:16; Attacking Midfield:3; Second Striker:2
+Dara O'Shea,401320,2023,2894.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Darwin Núñez,546543,2023,2046.0,Attack,Attack,gb1_starts,False,22,1.0,Centre-Forward:21; Left Winger:1
+David Brooks,277033,2023,272.0,Attack,Attack,gb1_starts,False,2,1.0,Right Winger:2
+David Raya,262749,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,32,1.0,Goalkeeper:32
+Dean Henderson,258919,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,18,1.0,Goalkeeper:18
+Declan Rice,357662,2023,3230.0,Midfield,Midfield,gb1_starts,False,37,1.0,Defensive Midfield:23; Central Midfield:14
+Dejan Kulusevski,431755,2023,2763.0,Midfield,Attack,gb1_starts,True,31,0.774,Right Winger:22; Attacking Midfield:7; Centre-Forward:1; Left Winger:1
+Destiny Udogie,556385,2023,2398.0,Defender,Defender,gb1_starts,False,28,1.0,Left-Back:28
+Diego Carlos,329145,2023,1811.0,Defender,Defender,gb1_starts,False,20,1.0,Centre-Back:20
+Diogo Dalot,357147,2023,3173.0,Defender,Defender,gb1_starts,False,35,1.0,Right-Back:23; Left-Back:12
+Diogo Jota,340950,2023,1150.0,Attack,Attack,gb1_starts,False,14,1.0,Centre-Forward:6; Left Winger:5; Right Winger:3
+Dominic Calvert-Lewin,306024,2023,2185.0,Attack,Attack,gb1_starts,False,26,1.0,Centre-Forward:26
+Dominic Solanke,258889,2023,3330.0,Attack,Attack,gb1_starts,False,37,1.0,Centre-Forward:37
+Dominik Szoboszlai,451276,2023,2108.0,Midfield,Midfield,gb1_starts,False,25,1.0,Central Midfield:25
+Dwight McNeil,584769,2023,2897.0,Attack,Attack,gb1_starts,False,33,0.727,Left Winger:24; Left Midfield:7; Central Midfield:1; Left-Back:1
+Eberechi Eze,479999,2023,2064.0,Midfield,Midfield,gb1_starts,False,24,0.583,Attacking Midfield:14; Left Winger:9; Right Winger:1
+Eddie Nketiah,340324,2023,1073.0,Attack,Attack,gb1_starts,False,10,1.0,Centre-Forward:10
+Ederson,238223,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,33,1.0,Goalkeeper:33
+Edson Álvarez,401356,2023,2383.0,Midfield,Midfield,gb1_starts,False,28,1.0,Defensive Midfield:28
+Elliot Anderson,567576,2023,1023.0,Midfield,Midfield,gb1_starts,False,10,0.9,Central Midfield:8; Left Midfield:1; Left Winger:1
+Emerson,181778,2023,3142.0,Defender,Defender,gb1_starts,False,35,0.971,Left-Back:34; Left Midfield:1
+Emil Krafth,184528,2023,910.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:5; Right-Back:3
+Emile Smith Rowe,392765,2023,347.0,Midfield,Midfield,gb1_starts,False,3,1.0,Attacking Midfield:3
+Emiliano Martínez,111873,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,34,1.0,Goalkeeper:34
+Enes Ünal,251106,2023,321.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Enzo Fernández,648195,2023,2214.0,Midfield,Midfield,gb1_starts,False,26,1.0,Central Midfield:15; Defensive Midfield:6; Attacking Midfield:5
+Erling Haaland,418560,2023,2556.0,Attack,Attack,gb1_starts,False,29,1.0,Centre-Forward:29
+Ethan Pinnock,442248,2023,2521.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Evan Ferguson,648046,2023,1364.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Ezri Konsa,413403,2023,3073.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:18; Right-Back:17
+Fabian Schär,135343,2023,3054.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Facundo Buonanotte,983989,2023,1366.0,Midfield,Midfield,gb1_starts,False,17,0.588,Right Winger:7; Attacking Midfield:6; Right Midfield:4
+Gabriel,435338,2023,,Defender,Defender,gb1_starts,False,34,1.0,Centre-Back:34
+Gabriel Jesus,363205,2023,1482.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:12; Left Winger:4; Right Winger:1
+Gabriel Martinelli,655488,2023,2029.0,Attack,Attack,gb1_starts,False,24,1.0,Left Winger:23; Right Winger:1
+Guglielmo Vicario,286047,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Harrison Reed,226973,2023,1325.0,Midfield,Midfield,gb1_starts,False,15,1.0,Defensive Midfield:9; Central Midfield:6
+Harry Maguire,177907,2023,1650.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:18
+Harry Toffolo,198516,2023,1455.0,Defender,Defender,gb1_starts,False,15,0.867,Left-Back:13; Left Midfield:2
+Harry Wilson,279455,2023,1614.0,Attack,Attack,gb1_starts,False,16,1.0,Right Winger:16
+Harvey Barnes,398065,2023,794.0,Attack,Attack,gb1_starts,False,7,0.857,Left Winger:6; Attacking Midfield:1
+Harvey Elliott,565822,2023,1337.0,Midfield,Midfield,gb1_starts,False,11,0.636,Central Midfield:4; Right Winger:4; Attacking Midfield:3
+Hee-chan Hwang,292246,2023,,Attack,Attack,gb1_starts,False,25,1.0,Centre-Forward:15; Left Winger:6; Right Winger:4
+Heung-min Son,91845,2023,,Attack,Attack,gb1_starts,False,34,1.0,Centre-Forward:23; Left Winger:11
+Ian Maatsen,485585,2023,201.0,Defender,Attack,gb1_starts,True,1,1.0,Right Winger:1
+Ibrahim Sangaré,375885,2023,1037.0,Midfield,Midfield,gb1_starts,False,13,1.0,Defensive Midfield:7; Central Midfield:6
+Ibrahima Konaté,357119,2023,1571.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:17
+Idrissa Gueye,126665,2023,1892.0,Midfield,Midfield,gb1_starts,False,24,1.0,Central Midfield:17; Defensive Midfield:7
+Igor Julio,380350,2023,1636.0,Defender,Defender,gb1_starts,False,17,1.0,Centre-Back:9; Left-Back:8
+Ilya Zabarnyi,659089,2023,3330.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Issa Diop,272622,2023,1424.0,Defender,Defender,gb1_starts,False,16,1.0,Centre-Back:16
+Jack Grealish,203460,2023,1003.0,Attack,Attack,gb1_starts,False,10,0.9,Left Winger:9; Left Midfield:1
+Jack Harrison,417346,2023,2219.0,Attack,Attack,gb1_starts,False,25,0.8,Right Winger:18; Right Midfield:3; Attacking Midfield:2; Second Striker:2
+Jack Hinshelwood,867688,2023,870.0,Midfield,Defender,gb1_starts,True,8,0.75,Right-Back:5; Defensive Midfield:1; Left-Back:1; Right Midfield:1
+Jacob Murphy,199527,2023,1194.0,Attack,Attack,gb1_starts,False,14,0.786,Right Winger:11; Right Midfield:2; Right-Back:1
+Jacob Ramsey,503749,2023,850.0,Midfield,Midfield,gb1_starts,False,8,0.875,Left Midfield:6; Attacking Midfield:1; Left Winger:1
+Jaden Philogene,665390,2023,,Attack,Attack,gb1_bench,False,0,,
+Jadon Sancho,401173,2023,76.0,Attack,Attack,all_comp_starts,False,0,,
+Jakub Kiwior,425918,2023,945.0,Defender,Defender,gb1_starts,False,11,1.0,Left-Back:10; Centre-Back:1
+Jakub Moder,384461,2023,613.0,Midfield,Midfield,gb1_starts,False,6,0.833,Attacking Midfield:4; Defensive Midfield:1; Right-Back:1
+James Garner,505219,2023,3005.0,Midfield,Midfield,gb1_starts,False,34,1.0,Central Midfield:19; Right Midfield:8; Defensive Midfield:4; Attacking Midfield:2; Left Midfield:1
+James Hill,611793,2023,75.0,Defender,Defender,gb1_starts,False,1,1.0,Left-Back:1
+James Maddison,294057,2023,2152.0,Midfield,Midfield,gb1_starts,False,26,1.0,Attacking Midfield:25; Central Midfield:1
+James McAtee,583199,2023,1827.0,Midfield,Midfield,gb1_starts,False,20,0.65,Right Midfield:7; Attacking Midfield:4; Right Winger:4; Central Midfield:2; Centre-Forward:2; Second Striker:1
+James Milner,3333,2023,778.0,Midfield,Defender,gb1_starts,True,11,0.545,Right-Back:4; Central Midfield:3; Left-Back:2; Left Midfield:1; Right Midfield:1
+James Tarkowski,173504,2023,3419.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+James Ward-Prowse,181579,2023,3005.0,Midfield,Midfield,gb1_starts,False,34,1.0,Attacking Midfield:17; Central Midfield:15; Defensive Midfield:2
+Jan Paul van Hecke,576314,2023,2368.0,Defender,Defender,gb1_starts,False,26,0.962,Centre-Back:25; Defensive Midfield:1
+Jarell Quansah,632349,2023,1189.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:13
+Jarrad Branthwaite,661053,2023,3117.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Jarrod Bowen,314875,2023,3020.0,Attack,Attack,gb1_starts,False,34,0.971,Right Winger:17; Centre-Forward:16; Right Midfield:1
+Jason Steele,73564,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,17,1.0,Goalkeeper:17
+Jean-Philippe Mateta,420002,2023,2283.0,Attack,Attack,gb1_starts,False,25,1.0,Centre-Forward:25
+Jean-Ricner Bellegarde,450050,2023,959.0,Midfield,Midfield,gb1_starts,False,10,0.9,Attacking Midfield:4; Central Midfield:4; Centre-Forward:1; Left Midfield:1
+Jefferson Lerma,262980,2023,2403.0,Midfield,Midfield,gb1_starts,False,27,0.889,Defensive Midfield:13; Central Midfield:11; Centre-Back:3
+Jeffrey Schlupp,157506,2023,1356.0,Midfield,Midfield,gb1_starts,False,17,0.824,Left Midfield:11; Left Winger:2; Central Midfield:2; Attacking Midfield:1; Right Winger:1
+Jhon Durán,649317,2023,462.0,Attack,Attack,gb1_starts,False,3,1.0,Centre-Forward:3
+Joachim Andersen,260827,2023,3417.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Joe Gomez,256178,2023,1778.0,Defender,Defender,gb1_starts,False,17,0.941,Left-Back:12; Right-Back:3; Defensive Midfield:1; Centre-Back:1
+Joe Willock,340329,2023,418.0,Midfield,Midfield,gb1_starts,False,5,1.0,Central Midfield:5
+Joel Ward,92572,2023,1982.0,Defender,Defender,gb1_starts,False,23,1.0,Right-Back:15; Centre-Back:8
+Joelinton,333241,2023,1281.0,Midfield,Midfield,gb1_starts,False,15,0.867,Central Midfield:13; Centre-Forward:1; Left Winger:1
+John McGinn,193116,2023,3009.0,Midfield,Midfield,gb1_starts,False,35,0.971,Left Midfield:11; Right Midfield:7; Central Midfield:6; Attacking Midfield:6; Defensive Midfield:4; Second Striker:1
+John Stones,186590,2023,1064.0,Defender,Defender,gb1_starts,False,12,0.583,Centre-Back:6; Defensive Midfield:5; Right-Back:1
+Jordan Ayew,108354,2023,2549.0,Attack,Attack,gb1_starts,False,30,0.9,Right Winger:19; Left Winger:8; Attacking Midfield:3
+Jordan Pickford,130164,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Jorginho,102017,2023,919.0,Midfield,Midfield,gb1_starts,False,10,1.0,Defensive Midfield:9; Central Midfield:1
+Josko Gvardiol,475959,2023,2328.0,Defender,Defender,gb1_starts,False,26,1.0,Left-Back:21; Centre-Back:5
+José Sá,249994,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,35,1.0,Goalkeeper:35
+João Gomes,735570,2023,2657.0,Midfield,Midfield,gb1_starts,False,32,1.0,Central Midfield:26; Defensive Midfield:3; Attacking Midfield:2; Right Midfield:1
+João Pedro,626724,2023,2043.0,Attack,Attack,gb1_starts,False,19,0.737,Centre-Forward:7; Attacking Midfield:4; Left Winger:4; Second Striker:3; Left Midfield:1
+Joël Veltman,111195,2023,1582.0,Defender,Defender,gb1_starts,False,17,1.0,Right-Back:16; Centre-Back:1
+Julio Enciso,660867,2023,474.0,Midfield,Midfield,gb1_starts,False,5,0.6,Attacking Midfield:3; Left Winger:1; Second Striker:1
+Jurriën Timber,420243,2023,71.0,Defender,Defender,gb1_starts,False,1,1.0,Left-Back:1
+Justin Kluivert,330659,2023,1935.0,Midfield,Midfield,gb1_starts,False,26,0.846,Attacking Midfield:19; Left Winger:4; Left Midfield:3
+Jérémy Doku,486049,2023,1593.0,Attack,Attack,gb1_starts,False,18,0.889,Left Winger:13; Right Winger:3; Left Midfield:2
+Kai Havertz,309400,2023,2640.0,Attack,Midfield,gb1_starts,True,30,0.6,Attacking Midfield:18; Centre-Forward:12
+Kalvin Phillips,351749,2023,396.0,Midfield,Midfield,gb1_starts,False,3,1.0,Defensive Midfield:3
+Kaoru Mitoma,504849,2023,1488.0,Attack,Attack,gb1_starts,False,15,0.867,Left Winger:13; Left Midfield:2
+Keane Lewis-Potter,644401,2023,1441.0,Midfield,Attack,gb1_starts,True,15,0.6,Left Winger:6; Left Midfield:5; Centre-Forward:2; Right Midfield:1; Right Winger:1
+Kenny Tete,206746,2023,868.0,Defender,Defender,gb1_starts,False,10,1.0,Right-Back:10
+Kevin De Bruyne,88755,2023,1227.0,Midfield,Midfield,gb1_starts,False,15,1.0,Attacking Midfield:14; Central Midfield:1
+Kevin Schade,473050,2023,331.0,Attack,Attack,gb1_starts,False,3,1.0,Left Winger:3
+Kieran Trippier,95810,2023,2240.0,Defender,Defender,gb1_starts,False,26,1.0,Right-Back:26
+Kobbie Mainoo,820374,2023,1938.0,Midfield,Midfield,gb1_starts,False,24,1.0,Defensive Midfield:13; Central Midfield:11
+Konstantinos Mavropanos,415912,2023,1501.0,Defender,Defender,gb1_starts,False,16,1.0,Centre-Back:16
+Konstantinos Tsimikas,338070,2023,677.0,Defender,Defender,gb1_starts,False,8,1.0,Left-Back:8
+Kristoffer Ajer,328658,2023,1833.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:13; Right-Back:8
+Kyle Walker,95424,2023,2767.0,Defender,Defender,gb1_starts,False,30,0.967,Right-Back:22; Centre-Back:7; Right Midfield:1
+Leandro Trossard,144028,2023,1645.0,Attack,Attack,gb1_starts,False,18,0.833,Left Winger:11; Centre-Forward:4; Attacking Midfield:3
+Leon Bailey,387626,2023,2073.0,Attack,Attack,gb1_starts,False,22,0.727,Right Winger:14; Right Midfield:6; Left Winger:1; Centre-Forward:1
+Lesley Ugochukwu,711999,2023,298.0,Midfield,Midfield,gb1_starts,False,3,1.0,Defensive Midfield:3
+Levi Colwill,614258,2023,1798.0,Defender,Defender,gb1_starts,False,20,1.0,Left-Back:12; Centre-Back:8
+Lewis Cook,249089,2023,2792.0,Midfield,Midfield,gb1_starts,False,32,0.969,Defensive Midfield:24; Central Midfield:7; Centre-Back:1
+Lewis Dunk,148153,2023,2872.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Lewis Hall,670858,2023,774.0,Defender,Defender,gb1_starts,False,8,1.0,Left-Back:8
+Lewis Miley,922769,2023,1205.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:13; Defensive Midfield:1
+Lisandro Martínez,480762,2023,648.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:8
+Lloyd Kelly,480116,2023,1556.0,Defender,Defender,gb1_starts,False,17,1.0,Left-Back:10; Centre-Back:7
+Lucas Digne,126664,2023,2410.0,Defender,Defender,gb1_starts,False,27,0.926,Left-Back:25; Left Midfield:2
+Lucas Paquetá,444523,2023,2634.0,Midfield,Midfield,gb1_starts,False,31,0.613,Left Winger:11; Left Midfield:10; Attacking Midfield:7; Central Midfield:2; Right Winger:1
+Luis Díaz,480692,2023,2646.0,Attack,Attack,gb1_starts,False,32,1.0,Left Winger:30; Right Winger:2
+Luis Sinisterra,512385,2023,691.0,Attack,Attack,gb1_starts,False,7,0.857,Left Winger:6; Left Midfield:1
+Lukasz Fabianski,29692,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,7,1.0,Goalkeeper:7
+Luke Shaw,183288,2023,962.0,Defender,Defender,gb1_starts,False,12,1.0,Left-Back:10; Centre-Back:2
+Luke Thomas,505194,2023,,Defender,Midfield,gb1_starts,True,11,0.818,Left Midfield:9; Left-Back:2
+Mads Roerslev,391005,2023,1987.0,Defender,Midfield,gb1_starts,True,22,0.727,Right Midfield:16; Right-Back:5; Left-Back:1
+Malo Gusto,620322,2023,1755.0,Defender,Defender,gb1_starts,False,19,0.789,Right-Back:15; Right Midfield:4
+Manuel Akanji,284730,2023,2513.0,Defender,Defender,gb1_starts,False,28,0.857,Centre-Back:20; Defensive Midfield:4; Left-Back:2; Right-Back:2
+Marc Cucurella,284857,2023,1784.0,Defender,Defender,gb1_starts,False,20,1.0,Left-Back:17; Right-Back:3
+Marc Guéhi,392757,2023,2022.0,Defender,Defender,gb1_starts,False,23,0.957,Centre-Back:22; Defensive Midfield:1
+Marcos Senesi,469781,2023,2247.0,Defender,Defender,gb1_starts,False,26,1.0,Centre-Back:26
+Marcus Rashford,258923,2023,2278.0,Attack,Attack,gb1_starts,False,26,1.0,Left Winger:17; Centre-Forward:6; Right Winger:3
+Marcus Tavernier,399434,2023,2131.0,Midfield,Attack,gb1_starts,True,25,0.72,Left Winger:10; Right Winger:8; Left Midfield:5; Right Midfield:2
+Mario Lemina,170934,2023,2974.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:17; Central Midfield:16; Attacking Midfield:1
+Mark Flekken,125714,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Mark Travers,357658,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,4,1.0,Goalkeeper:4
+Martin Dúbravka,74960,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,22,1.0,Goalkeeper:22
+Martin Ødegaard,316264,2023,3098.0,Midfield,Midfield,gb1_starts,False,35,1.0,Attacking Midfield:23; Central Midfield:12
+Mason Holgate,348623,2023,713.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Mason Mount,346483,2023,513.0,Midfield,Midfield,gb1_starts,False,5,1.0,Attacking Midfield:3; Central Midfield:2
+Mateo Kovacic,51471,2023,1548.0,Midfield,Midfield,gb1_starts,False,16,1.0,Central Midfield:10; Defensive Midfield:5; Attacking Midfield:1
+Matheus Cunha,517894,2023,2453.0,Attack,Attack,gb1_starts,False,29,0.793,Centre-Forward:17; Attacking Midfield:6; Second Striker:5; Left Winger:1
+Matheus França,743597,2023,225.0,Midfield,Attack,gb1_starts,True,1,1.0,Left Winger:1
+Matheus Nunes,601883,2023,833.0,Defender,Midfield,gb1_starts,True,9,1.0,Central Midfield:4; Defensive Midfield:2; Left Midfield:2; Right Midfield:1
+Mathias Jensen,319859,2023,2218.0,Midfield,Midfield,gb1_starts,False,27,1.0,Central Midfield:26; Defensive Midfield:1
+Matt Doherty,171679,2023,1143.0,Defender,Midfield,gb1_starts,True,9,0.889,Left Midfield:4; Right Midfield:4; Right-Back:1
+Matt Targett,250478,2023,78.0,Defender,Defender,gb1_starts,False,1,1.0,Left-Back:1
+Matty Cash,425334,2023,2142.0,Defender,Defender,gb1_starts,False,23,0.783,Right-Back:18; Right Midfield:5
+Matz Sels,127202,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,16,1.0,Goalkeeper:16
+Max Aarons,471690,2023,1233.0,Defender,Defender,gb1_starts,False,13,1.0,Right-Back:13
+Maximilian Kilman,525247,2023,3420.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Maxwel Cornet,234781,2023,110.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Michael Keane,118534,2023,438.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Michail Antonio,104124,2023,1710.0,Attack,Attack,gb1_starts,False,21,1.0,Centre-Forward:21
+Micky van de Ven,557459,2023,2342.0,Defender,Defender,gb1_starts,False,27,1.0,Centre-Back:25; Left-Back:2
+Miguel Almirón,272999,2023,1945.0,Attack,Attack,gb1_starts,False,23,1.0,Right Winger:22; Left Winger:1
+Mikkel Damsgaard,540941,2023,834.0,Midfield,Midfield,gb1_starts,False,7,1.0,Central Midfield:7
+Milos Kerkez,730861,2023,1975.0,Defender,Defender,gb1_starts,False,22,0.955,Left-Back:21; Left Midfield:1
+Mohamed Salah,148455,2023,2535.0,Attack,Attack,gb1_starts,False,28,1.0,Right Winger:28
+Mohammed Kudus,543499,2023,2483.0,Attack,Attack,gb1_starts,False,27,0.889,Right Winger:15; Left Winger:8; Attacking Midfield:3; Centre-Forward:1
+Moisés Caicedo,687626,2023,2872.0,Midfield,Midfield,gb1_starts,False,33,1.0,Defensive Midfield:33
+Morgan Gibbs-White,429014,2023,3161.0,Midfield,Midfield,gb1_starts,False,35,0.686,Attacking Midfield:21; Right Winger:7; Left Winger:2; Centre-Forward:2; Right Midfield:2; Central Midfield:1
+Morgan Rogers,503743,2023,640.0,Midfield,Midfield,gb1_starts,False,8,0.625,Attacking Midfield:3; Left Winger:3; Left Midfield:2
+Murillo,1005649,2023,2792.0,Defender,Defender,gb1_starts,False,32,1.0,Centre-Back:32
+Mykhaylo Mudryk,537860,2023,,Attack,Attack,gb1_starts,False,18,0.889,Left Winger:16; Left Midfield:2
+Nathan Aké,177476,2023,2044.0,Defender,Defender,gb1_starts,False,24,1.0,Centre-Back:20; Left-Back:4
+Nathan Collins,469050,2023,2649.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:29
+Nathan Patterson,424015,2023,999.0,Defender,Defender,gb1_starts,False,9,1.0,Right-Back:9
+Nathaniel Clyne,85177,2023,1337.0,Defender,Defender,gb1_starts,False,14,0.857,Centre-Back:6; Right-Back:5; Right Midfield:2; Left-Back:1
+Neco Williams,503680,2023,1634.0,Defender,Defender,gb1_starts,False,18,0.778,Right-Back:14; Right Midfield:3; Left Midfield:1
+Neto,111819,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,32,1.0,Goalkeeper:32
+Nick Pope,192080,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,15,1.0,Goalkeeper:15
+Nicolas Jackson,776890,2023,2804.0,Attack,Attack,gb1_starts,False,31,1.0,Centre-Forward:28; Left Winger:2; Second Striker:1
+Nicolás Domínguez,497291,2023,1503.0,Midfield,Midfield,gb1_starts,False,19,1.0,Central Midfield:8; Defensive Midfield:5; Left Midfield:4; Attacking Midfield:1; Right Midfield:1
+Noni Madueke,503987,2023,1053.0,Attack,Attack,gb1_starts,False,13,0.769,Right Winger:10; Right Midfield:3
+Nélson Semedo,231572,2023,3091.0,Defender,Midfield,gb1_starts,True,36,0.611,Right Midfield:22; Right-Back:11; Centre-Back:3
+Odsonne Édouard,344152,2023,1552.0,Attack,Attack,gb1_starts,False,17,1.0,Centre-Forward:13; Left Winger:4
+Ola Aina,236490,2023,1700.0,Defender,Defender,gb1_starts,False,20,0.85,Left-Back:12; Right-Back:5; Left Midfield:3
+Oleksandr Zinchenko,203853,2023,1722.0,Defender,Defender,gb1_starts,False,20,1.0,Left-Back:20
+Oliver Skipp,406638,2023,694.0,Midfield,Midfield,gb1_starts,False,5,0.8,Defensive Midfield:3; Central Midfield:1; Left-Back:1
+Ollie Watkins,324358,2023,3221.0,Attack,Attack,gb1_starts,False,37,1.0,Centre-Forward:37
+Orel Mangala,289592,2023,1569.0,Midfield,Midfield,gb1_starts,False,19,1.0,Defensive Midfield:13; Central Midfield:6
+Oscar Bobb,661207,2023,295.0,Attack,Attack,all_comp_starts,False,2,0.5,Left Winger:1; Right Midfield:1
+Pablo Sarabia,74230,2023,1748.0,Midfield,Attack,gb1_bench,True,20,0.5,Attacking Midfield:9; Centre-Forward:3; Left Winger:3; Right Winger:3; Right Midfield:1; Second Striker:1
+Pape Matar Sarr,568693,2023,2085.0,Midfield,Midfield,gb1_starts,False,27,1.0,Central Midfield:16; Defensive Midfield:11
+Pau Torres,399776,2023,2463.0,Defender,Defender,gb1_starts,False,27,1.0,Centre-Back:27
+Pedro Neto,487465,2023,1518.0,Attack,Attack,gb1_starts,False,18,0.833,Right Winger:8; Centre-Forward:4; Attacking Midfield:3; Left Winger:3
+Pedro Porro,553875,2023,3092.0,Defender,Defender,gb1_starts,False,35,1.0,Right-Back:35
+Pervis Estupiñán,349599,2023,1244.0,Defender,Defender,gb1_starts,False,15,0.867,Left-Back:13; Left Midfield:2
+Phil Foden,406635,2023,2865.0,Midfield,Attack,gb1_starts,True,33,0.727,Right Winger:14; Left Winger:10; Attacking Midfield:7; Right Midfield:2
+Philip Billing,320411,2023,1393.0,Midfield,Midfield,gb1_starts,False,13,1.0,Central Midfield:7; Attacking Midfield:6
+Radu Drăgușin,568559,2023,424.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Raheem Sterling,134425,2023,1981.0,Attack,Attack,gb1_starts,False,22,0.864,Left Winger:11; Right Winger:6; Attacking Midfield:2; Second Striker:2; Left Midfield:1
+Rasmus Højlund,610442,2023,2169.0,Attack,Attack,gb1_starts,False,25,1.0,Centre-Forward:25
+Rayan Aït-Nouri,578391,2023,2344.0,Defender,Midfield,gb1_starts,True,29,0.793,Left Midfield:21; Left-Back:6; Attacking Midfield:1; Right Midfield:1
+Raúl Jiménez,206040,2023,1402.0,Attack,Attack,gb1_starts,False,18,1.0,Centre-Forward:18
+Reece James,472423,2023,421.0,Defender,Defender,gb1_starts,False,5,0.8,Right-Back:4; Right Midfield:1
+Reiss Nelson,340325,2023,257.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Richarlison,378710,2023,1492.0,Attack,Attack,gb1_starts,False,18,1.0,Centre-Forward:14; Left Winger:4
+Rico Henry,339556,2023,402.0,Defender,Defender,gb1_starts,False,5,1.0,Left-Back:5
+Rico Lewis,701057,2023,806.0,Defender,Midfield,all_comp_starts,True,8,0.5,Right-Back:3; Defensive Midfield:2; Attacking Midfield:1; Central Midfield:1; Left-Back:1
+Robert Sánchez,403151,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,16,1.0,Goalkeeper:16
+Robin Olsen,75458,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,4,1.0,Goalkeeper:4
+Rodri,357565,2023,2938.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:34
+Rodrigo Bentancur,354362,2023,1007.0,Midfield,Midfield,gb1_starts,False,13,1.0,Central Midfield:12; Defensive Midfield:1
+Rodrigo Muniz,735571,2023,1597.0,Attack,Attack,gb1_starts,False,18,1.0,Centre-Forward:18
+Roméo Lavia,628451,2023,32.0,Midfield,Midfield,gb1_bench,False,0,,
+Ross Barkley,131978,2023,2622.0,Midfield,Midfield,gb1_starts,False,30,1.0,Central Midfield:15; Defensive Midfield:15
+Ryan Christie,188077,2023,2918.0,Midfield,Midfield,gb1_starts,False,35,0.971,Central Midfield:20; Defensive Midfield:9; Attacking Midfield:5; Right Winger:1
+Ryan Gravenberch,478573,2023,1120.0,Midfield,Midfield,gb1_starts,False,12,1.0,Central Midfield:12
+Ryan Yates,425902,2023,1986.0,Midfield,Midfield,gb1_starts,False,21,1.0,Central Midfield:11; Defensive Midfield:9; Attacking Midfield:1
+Rúben Dias,258004,2023,2557.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Sam Johnstone,110864,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,20,1.0,Goalkeeper:20
+Sander Berge,333014,2023,3006.0,Midfield,Midfield,gb1_starts,False,34,1.0,Central Midfield:27; Defensive Midfield:7
+Sandro Tonali,397033,2023,438.0,Midfield,Midfield,gb1_starts,False,5,1.0,Central Midfield:5
+Santiago Bueno,438001,2023,820.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Saša Lukić,245056,2023,1119.0,Midfield,Midfield,gb1_starts,False,13,1.0,Defensive Midfield:10; Central Midfield:3
+Sean Longstaff,346707,2023,2747.0,Midfield,Midfield,gb1_starts,False,30,1.0,Central Midfield:29; Defensive Midfield:1
+Sergio Reguilón,282429,2023,1534.0,Defender,Defender,gb1_starts,False,18,0.556,Left-Back:10; Left Midfield:8
+Simon Adingra,658536,2023,2230.0,Attack,Attack,gb1_starts,False,25,0.72,Right Winger:12; Left Winger:6; Left Midfield:4; Right Midfield:3
+Solly March,209212,2023,558.0,Attack,Attack,gb1_starts,False,7,0.714,Right Winger:5; Left-Back:2
+Stefan Ortega,85941,2023,,Goalkeeper,Goalkeeper,gb1_starts,False,5,1.0,Goalkeeper:5
+Sven Botman,361093,2023,1378.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Séamus Coleman,68390,2023,662.0,Defender,Defender,gb1_starts,False,7,1.0,Right-Back:7
+Taiwo Awoniyi,295313,2023,1046.0,Attack,Attack,gb1_starts,False,12,1.0,Centre-Forward:12
+Takehiro Tomiyasu,331560,2023,1143.0,Defender,Defender,gb1_starts,False,10,1.0,Left-Back:7; Right-Back:3
+Tariq Lamptey,504148,2023,912.0,Defender,Defender,gb1_starts,False,10,0.7,Right-Back:4; Left-Back:3; Right Midfield:2; Left Midfield:1
+Thomas Partey,230784,2023,788.0,Midfield,Midfield,gb1_starts,False,9,0.667,Defensive Midfield:6; Right-Back:3
+Tim Iroegbunam,696589,2023,158.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Timo Werner,170527,2023,814.0,Attack,Attack,gb1_starts,False,10,1.0,Left Winger:10
+Timothy Castagne,262226,2023,2633.0,Defender,Defender,gb1_starts,False,29,1.0,Right-Back:28; Left-Back:1
+Tino Livramento,503981,2023,1305.0,Defender,Defender,gb1_starts,False,12,1.0,Right-Back:7; Left-Back:5
+Tom Cairney,123275,2023,1475.0,Midfield,Midfield,gb1_starts,False,14,1.0,Central Midfield:13; Defensive Midfield:1
+Tommy Doyle,433183,2023,1214.0,Midfield,Midfield,gb1_starts,False,11,1.0,Central Midfield:7; Attacking Midfield:2; Defensive Midfield:2
+Tomáš Souček,283628,2023,2874.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:18; Central Midfield:11; Attacking Midfield:5
+Tosin Adarabioyo,258878,2023,1617.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:18
+Toti,606718,2023,,Defender,Defender,gb1_starts,False,31,1.0,Centre-Back:27; Left-Back:4
+Trent Alexander-Arnold,314353,2023,2159.0,Defender,Defender,gb1_starts,False,25,1.0,Right-Back:25
+Trevoh Chalobah,346314,2023,950.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:6; Right-Back:4
+Tyler Adams,332705,2023,118.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Tyrick Mitchell,730893,2023,3208.0,Defender,Defender,gb1_starts,False,37,0.622,Left-Back:23; Left Midfield:14
+Tyrone Mings,253677,2023,31.0,Defender,Defender,gb1_starts,False,1,1.0,Centre-Back:1
+Victor Lindelöf,184573,2023,1332.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:8; Left-Back:6
+Virgil van Dijk,139208,2023,3178.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Vitaliy Mykolenko,404842,2023,2471.0,Defender,Defender,gb1_starts,False,28,1.0,Left-Back:28
+Vitaly Janelt,270171,2023,3069.0,Midfield,Midfield,gb1_starts,False,37,0.865,Central Midfield:21; Defensive Midfield:11; Left-Back:5
+Vladimír Coufal,157672,2023,3136.0,Defender,Defender,gb1_starts,False,36,0.972,Right-Back:35; Right Midfield:1
+Wataru Endo,146310,2023,1719.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:20
+Will Hughes,207014,2023,1898.0,Midfield,Midfield,gb1_starts,False,23,1.0,Central Midfield:17; Defensive Midfield:4; Attacking Midfield:2
+William Osula,609556,2023,782.0,Attack,Attack,gb1_starts,False,9,1.0,Centre-Forward:9
+William Saliba,495666,2023,3420.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Willian,52769,2023,2054.0,Attack,Attack,gb1_starts,False,24,1.0,Left Winger:24
+Willy Boly,142310,2023,1442.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:18
+Wilson Odobert,743498,2023,2107.0,Attack,Attack,gb1_starts,False,25,0.88,Left Winger:10; Centre-Forward:7; Right Winger:5; Left Midfield:3
+Yegor Yarmolyuk,717411,2023,674.0,Midfield,Midfield,gb1_starts,False,6,1.0,Central Midfield:4; Attacking Midfield:2
+Yoane Wissa,388165,2023,2508.0,Attack,Attack,gb1_starts,False,29,1.0,Centre-Forward:21; Left Winger:7; Right Winger:1
+Youri Tielemans,249565,2023,1620.0,Midfield,Midfield,gb1_starts,False,17,0.824,Central Midfield:6; Attacking Midfield:3; Centre-Forward:3; Defensive Midfield:3; Left Midfield:1; Right Midfield:1
+Youssef Chermiti,670688,2023,195.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Yves Bissouma,410425,2023,2080.0,Midfield,Midfield,gb1_starts,False,26,1.0,Defensive Midfield:25; Central Midfield:1
+Álex Moreno,193098,2023,1031.0,Defender,Defender,gb1_starts,False,11,0.909,Left-Back:10; Left Midfield:1
+Aaron Ramsdale,427568,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,30,1.0,Goalkeeper:30
+Aaron Wan-Bissaka,477758,2024,3154.0,Defender,Defender,gb1_starts,False,35,0.571,Right-Back:16; Right Midfield:13; Left-Back:4; Left Midfield:2
+Abdukodir Khusanov,763079,2024,504.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Adam Armstrong,250426,2024,1252.0,Attack,Attack,gb1_starts,False,15,0.933,Centre-Forward:10; Left Winger:2; Right Winger:2; Attacking Midfield:1
+Adam Smith,61841,2024,1596.0,Defender,Defender,gb1_starts,False,19,1.0,Right-Back:19
+Adam Wharton,744149,2024,1326.0,Midfield,Midfield,gb1_starts,False,16,1.0,Defensive Midfield:15; Central Midfield:1
+Adama Traoré,204103,2024,1769.0,Attack,Attack,gb1_starts,False,18,0.722,Right Winger:10; Left Winger:3; Right Midfield:3; Attacking Midfield:2
+Alejandro Garnacho,811779,2024,2195.0,Attack,Midfield,gb1_starts,True,23,0.609,Attacking Midfield:14; Right Winger:5; Left Winger:4
+Alex Iwobi,242631,2024,2994.0,Attack,Attack,gb1_starts,False,35,0.743,Left Winger:19; Right Winger:7; Left Midfield:5; Central Midfield:2; Attacking Midfield:1; Right Midfield:1
+Alex Scott,855256,2024,751.0,Midfield,Midfield,gb1_starts,False,8,1.0,Central Midfield:5; Attacking Midfield:2; Defensive Midfield:1
+Alexander Isak,349066,2024,2769.0,Attack,Attack,gb1_starts,False,34,1.0,Centre-Forward:34
+Alexis Mac Allister,534033,2024,2607.0,Midfield,Midfield,gb1_starts,False,30,1.0,Defensive Midfield:16; Central Midfield:14
+Alisson,105470,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,28,1.0,Goalkeeper:28
+Alphonse Areola,120629,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,25,1.0,Goalkeeper:25
+Altay Bayındır,336077,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,4,1.0,Goalkeeper:4
+Amad Diallo,536835,2024,1901.0,Attack,Midfield,gb1_starts,True,20,0.65,Attacking Midfield:8; Right Winger:7; Right Midfield:5
+Amadou Onana,485706,2024,1624.0,Midfield,Midfield,gb1_starts,False,20,1.0,Defensive Midfield:16; Central Midfield:4
+Andrew Irving,430310,2024,,Midfield,Midfield,gb1_starts,False,1,1.0,Central Midfield:1
+Andrew Robertson,234803,2024,2492.0,Defender,Defender,gb1_starts,False,29,1.0,Left-Back:29
+André,800176,2024,2484.0,Midfield,Midfield,gb1_starts,False,31,1.0,Defensive Midfield:30; Central Midfield:1
+Andrés García,1063329,2024,317.0,Defender,Defender,gb1_starts,False,5,0.6,Right-Back:3; Right Midfield:2
+Anthony Elanga,583189,2024,2507.0,Attack,Attack,gb1_starts,False,31,0.613,Right Winger:12; Right Midfield:9; Centre-Forward:6; Left Midfield:2; Attacking Midfield:1; Left Winger:1
+Anthony Gordon,503733,2024,2444.0,Attack,Attack,gb1_starts,False,28,0.929,Left Winger:18; Right Winger:5; Attacking Midfield:2; Centre-Forward:2; Second Striker:1
+Antoine Semenyo,583255,2024,3209.0,Attack,Attack,gb1_starts,False,36,0.833,Right Winger:16; Left Winger:13; Left Midfield:4; Right Midfield:2; Centre-Forward:1
+Antonee Robinson,349701,2024,3167.0,Defender,Defender,gb1_starts,False,35,0.829,Left-Back:29; Left Midfield:6
+Antonín Kinský,725912,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,6,1.0,Goalkeeper:6
+Archie Gray,922693,2024,1743.0,Midfield,Defender,gb1_starts,True,19,0.737,Centre-Back:10; Right-Back:3; Defensive Midfield:3; Central Midfield:2; Left-Back:1
+Armando Broja,571743,2024,331.0,Attack,Attack,gb1_starts,False,4,1.0,Centre-Forward:4
+Axel Disasi,386047,2024,853.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:5; Right-Back:4
+Axel Tuanzebe,342046,2024,1717.0,Defender,Defender,gb1_starts,False,20,1.0,Right-Back:19; Centre-Back:1
+Ayden Heaven,1078163,2024,171.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+Bart Verbruggen,565093,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,36,1.0,Goalkeeper:36
+Ben Davies,192765,2024,1330.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:14
+Ben White,335721,2024,1198.0,Defender,Defender,gb1_starts,False,13,1.0,Right-Back:12; Centre-Back:1
+Benoît Badiashile,463603,2024,333.0,Defender,Defender,gb1_starts,False,3,1.0,Centre-Back:3
+Bernardo Silva,241641,2024,2667.0,Midfield,Midfield,gb1_starts,False,29,0.724,Attacking Midfield:13; Right Winger:8; Central Midfield:6; Defensive Midfield:1; Right Midfield:1
+Bernd Leno,72476,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Beto,595809,2024,1528.0,Attack,Attack,gb1_starts,False,15,1.0,Centre-Forward:15
+Boubacar Kamara,394327,2024,1725.0,Midfield,Midfield,gb1_starts,False,20,0.9,Defensive Midfield:16; Central Midfield:2; Centre-Back:2
+Brajan Gruda,700106,2024,681.0,Midfield,Attack,gb1_starts,True,8,0.75,Right Winger:5; Attacking Midfield:2; Centre-Forward:1
+Brennan Johnson,470607,2024,2179.0,Attack,Attack,gb1_starts,False,24,1.0,Right Winger:23; Left Winger:1
+Bruno Fernandes,240306,2024,3024.0,Midfield,Midfield,gb1_starts,False,35,0.943,Attacking Midfield:22; Central Midfield:11; Centre-Forward:2
+Bruno Guimarães,520624,2024,3282.0,Midfield,Midfield,gb1_starts,False,38,1.0,Defensive Midfield:21; Central Midfield:17
+Bryan Mbeumo,413039,2024,3415.0,Attack,Attack,gb1_starts,False,38,0.974,Right Winger:31; Centre-Forward:5; Right Midfield:1; Second Striker:1
+Bukayo Saka,433177,2024,1735.0,Attack,Attack,gb1_starts,False,20,1.0,Right Winger:20
+Callum Hudson-Odoi,392768,2024,2201.0,Attack,Attack,gb1_starts,False,25,0.68,Left Winger:14; Left Midfield:7; Right Winger:2; Attacking Midfield:1; Second Striker:1
+Callum Wilson,123682,2024,357.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Calvin Bassey,461883,2024,3074.0,Defender,Defender,gb1_starts,False,34,1.0,Centre-Back:34
+Caoimhín Kelleher,340918,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,10,1.0,Goalkeeper:10
+Carlos Alcaraz,748319,2024,770.0,Midfield,Midfield,gb1_starts,False,7,1.0,Left Midfield:4; Attacking Midfield:3
+Carlos Baleba,973085,2024,2670.0,Midfield,Midfield,gb1_starts,False,31,0.935,Defensive Midfield:24; Central Midfield:5; Centre-Back:2
+Casemiro,16306,2024,1497.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:18
+Chadi Riad,689637,2024,90.0,Defender,Defender,gb1_starts,False,1,1.0,Centre-Back:1
+Chris Richards,578539,2024,1924.0,Defender,Defender,gb1_starts,False,22,1.0,Centre-Back:22
+Chris Wood,108725,2024,2976.0,Attack,Attack,gb1_starts,False,35,1.0,Centre-Forward:35
+Christian Nørgaard,148367,2024,2829.0,Midfield,Midfield,gb1_starts,False,34,1.0,Defensive Midfield:30; Central Midfield:4
+Cody Gakpo,434675,2024,1938.0,Attack,Attack,gb1_starts,False,23,1.0,Left Winger:23
+Cole Palmer,568177,2024,3195.0,Midfield,Midfield,gb1_starts,False,36,0.944,Attacking Midfield:34; Right Winger:2
+Conor Bradley,624258,2024,748.0,Defender,Defender,gb1_starts,False,7,1.0,Right-Back:7
+Cristian Romero,355915,2024,1420.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:18
+Crysencio Summerville,474701,2024,780.0,Attack,Attack,gb1_starts,False,7,0.857,Left Winger:6; Attacking Midfield:1
+Curtis Jones,433188,2024,1710.0,Midfield,Midfield,gb1_starts,False,19,0.842,Attacking Midfield:8; Central Midfield:6; Right-Back:2; Centre-Forward:1; Defensive Midfield:1; Left Midfield:1
+Daichi Kamada,356141,2024,1554.0,Midfield,Midfield,gb1_starts,False,15,1.0,Attacking Midfield:6; Central Midfield:5; Defensive Midfield:4
+Dan Burn,134270,2024,3330.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Dane Scarlett,670883,2024,31.0,Attack,Attack,all_comp_starts,False,0,,
+Dango Ouattara,823231,2024,2006.0,Attack,Attack,gb1_starts,False,21,0.857,Centre-Forward:7; Left Winger:7; Right Winger:4; Left Midfield:3
+Daniel Bentley,136401,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,2,1.0,Goalkeeper:2
+Daniel Muñoz,493003,2024,3233.0,Defender,Midfield,gb1_starts,True,37,1.0,Right Midfield:37
+Danny Welbeck,67063,2024,2122.0,Attack,Attack,gb1_starts,False,24,1.0,Centre-Forward:24
+David Brooks,277033,2024,949.0,Attack,Attack,gb1_starts,False,9,0.556,Right Winger:5; Right Midfield:4
+David Raya,262749,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Dean Henderson,258919,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Declan Rice,357662,2024,2833.0,Midfield,Midfield,gb1_starts,False,33,1.0,Central Midfield:25; Defensive Midfield:8
+Destiny Udogie,556385,2024,1931.0,Defender,Defender,gb1_starts,False,24,1.0,Left-Back:24
+Diego Gómez,996897,2024,512.0,Midfield,Midfield,gb1_starts,False,4,1.0,Central Midfield:3; Defensive Midfield:1
+Diogo Dalot,357147,2024,2813.0,Defender,Midfield,gb1_starts,True,31,0.645,Left Midfield:11; Right Midfield:9; Left-Back:7; Right-Back:4
+Djed Spence,483348,2024,1790.0,Defender,Defender,gb1_starts,False,19,0.947,Left-Back:11; Right-Back:7; Left Midfield:1
+Dominic Calvert-Lewin,306024,2024,1613.0,Attack,Attack,gb1_starts,False,19,1.0,Centre-Forward:19
+Dominic Solanke,258889,2024,2206.0,Attack,Attack,gb1_starts,False,25,1.0,Centre-Forward:25
+Dominik Szoboszlai,451276,2024,2496.0,Midfield,Midfield,gb1_starts,False,29,0.966,Attacking Midfield:26; Central Midfield:2; Centre-Forward:1
+Donyell Malen,326029,2024,298.0,Attack,Attack,gb1_starts,False,2,1.0,Right Winger:2
+Dwight McNeil,584769,2024,1371.0,Attack,Midfield,gb1_starts,True,15,0.733,Attacking Midfield:10; Left Winger:3; Right Midfield:1; Right Winger:1
+Eberechi Eze,479999,2024,2600.0,Midfield,Midfield,gb1_starts,False,31,0.903,Attacking Midfield:28; Left Winger:3
+Eddie Nketiah,340324,2024,1026.0,Attack,Attack,gb1_starts,False,9,0.889,Centre-Forward:5; Right Winger:2; Attacking Midfield:1; Second Striker:1
+Elliot Anderson,567576,2024,2742.0,Midfield,Midfield,gb1_starts,False,33,1.0,Central Midfield:15; Defensive Midfield:12; Left Midfield:4; Attacking Midfield:2
+Emil Krafth,184528,2024,334.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+Emile Smith Rowe,392765,2024,2061.0,Midfield,Midfield,gb1_starts,False,25,1.0,Attacking Midfield:24; Central Midfield:1
+Emiliano Buendía,321247,2024,,Attack,Midfield,all_comp_starts,True,0,,
+Emiliano Martínez,111873,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,37,1.0,Goalkeeper:37
+Emmanuel Agbadou,683895,2024,1411.0,Defender,Defender,gb1_starts,False,16,1.0,Centre-Back:16
+Enes Ünal,251106,2024,331.0,Attack,Attack,gb1_starts,False,2,1.0,Centre-Forward:2
+Enzo Fernández,648195,2024,2946.0,Midfield,Midfield,gb1_starts,False,32,1.0,Central Midfield:21; Defensive Midfield:8; Attacking Midfield:3
+Erling Haaland,418560,2024,2741.0,Attack,Attack,gb1_starts,False,31,1.0,Centre-Forward:31
+Ethan Nwaneri,890719,2024,889.0,Midfield,Attack,gb1_starts,True,11,0.818,Right Winger:9; Attacking Midfield:2
+Ethan Pinnock,442248,2024,1913.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Evanilson,711337,2024,2335.0,Attack,Attack,gb1_starts,False,28,1.0,Centre-Forward:28
+Ezri Konsa,413403,2024,2937.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:27; Right-Back:6
+Fabian Schär,135343,2024,2937.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Facundo Buonanotte,983989,2024,1513.0,Midfield,Midfield,gb1_starts,False,14,0.643,Attacking Midfield:6; Right Winger:5; Right Midfield:3
+Federico Chiesa,341092,2024,104.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Ferdi Kadıoğlu,369316,2024,,Defender,Defender,gb1_starts,False,5,0.6,Left-Back:2; Right Midfield:2; Right-Back:1
+Filip Jørgensen,585323,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,6,1.0,Goalkeeper:6
+Fábio Carvalho,559263,2024,446.0,Midfield,Midfield,gb1_starts,False,3,0.667,Attacking Midfield:2; Second Striker:1
+Gabriel,435338,2024,,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Gabriel Jesus,363205,2024,603.0,Attack,Attack,gb1_starts,False,6,1.0,Centre-Forward:6
+Gabriel Martinelli,655488,2024,2300.0,Attack,Attack,gb1_starts,False,25,1.0,Left Winger:20; Right Winger:5
+Georginio Rutter,538977,2024,1666.0,Attack,Attack,gb1_starts,False,19,0.947,Second Striker:7; Right Winger:6; Centre-Forward:5; Attacking Midfield:1
+Guglielmo Vicario,286047,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,24,1.0,Goalkeeper:24
+Guido Rodríguez,342385,2024,1155.0,Midfield,Midfield,gb1_starts,False,16,1.0,Defensive Midfield:14; Central Midfield:2
+Harrison Armstrong,1107733,2024,,Midfield,Attack,all_comp_starts,True,0,,
+Harrison Reed,226973,2024,92.0,Midfield,Midfield,all_comp_starts,False,0,,
+Harry Maguire,177907,2024,1757.0,Defender,Defender,gb1_starts,False,19,1.0,Centre-Back:19
+Harry Wilson,279455,2024,1157.0,Attack,Attack,gb1_starts,False,12,0.833,Right Winger:9; Attacking Midfield:1; Left Winger:1; Right Midfield:1
+Harvey Barnes,398065,2024,1755.0,Attack,Attack,gb1_starts,False,17,0.882,Left Winger:14; Attacking Midfield:2; Right Winger:1
+Harvey Elliott,565822,2024,360.0,Midfield,Midfield,gb1_starts,False,2,1.0,Attacking Midfield:2
+Hee-chan Hwang,292246,2024,,Attack,Attack,gb1_starts,False,5,0.8,Right Winger:3; Attacking Midfield:1; Centre-Forward:1
+Hákon Valdimarsson,488935,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,1,1.0,Goalkeeper:1
+Ian Maatsen,485585,2024,1128.0,Defender,Defender,gb1_starts,False,10,1.0,Left-Back:10
+Ibrahim Sangaré,375885,2024,590.0,Midfield,Midfield,gb1_starts,False,7,1.0,Defensive Midfield:7
+Ibrahima Konaté,357119,2024,2565.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Idrissa Gueye,126665,2024,3067.0,Midfield,Midfield,gb1_starts,False,35,1.0,Defensive Midfield:28; Central Midfield:7
+Igor Julio,380350,2024,960.0,Defender,Defender,gb1_starts,False,10,1.0,Centre-Back:8; Left-Back:2
+Igor Thiago,739443,2024,168.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Iliman Ndiaye,623570,2024,2440.0,Attack,Attack,gb1_starts,False,29,0.966,Left Winger:27; Attacking Midfield:1; Right Winger:1
+Ismaïla Sarr,410225,2024,2714.0,Attack,Midfield,gb1_starts,True,30,0.767,Attacking Midfield:23; Second Striker:6; Right Winger:1
+Issa Diop,272622,2024,1335.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Jack Grealish,203460,2024,715.0,Attack,Attack,gb1_starts,False,7,0.571,Left Winger:4; Attacking Midfield:1; Central Midfield:1; Left Midfield:1
+Jack Harrison,417346,2024,2083.0,Attack,Attack,gb1_starts,False,24,0.917,Right Winger:18; Left Winger:4; Right Midfield:2
+Jack Hinshelwood,867688,2024,1846.0,Midfield,Midfield,gb1_starts,False,22,0.5,Central Midfield:9; Right-Back:6; Left-Back:4; Defensive Midfield:2; Centre-Forward:1
+Jacob Murphy,199527,2024,2379.0,Attack,Attack,gb1_starts,False,31,0.903,Right Winger:28; Right Midfield:3
+Jacob Ramsey,503749,2024,1628.0,Midfield,Midfield,gb1_starts,False,19,0.737,Left Midfield:13; Left Winger:5; Attacking Midfield:1
+Jadon Sancho,401173,2024,1764.0,Attack,Attack,gb1_starts,False,19,1.0,Left Winger:16; Right Winger:3
+Jake O'Brien,711544,2024,1569.0,Defender,Defender,gb1_starts,False,17,1.0,Right-Back:13; Centre-Back:4
+James Garner,505219,2024,1594.0,Midfield,Midfield,gb1_starts,False,17,0.882,Defensive Midfield:14; Right-Back:2; Central Midfield:1
+James Hill,611793,2024,448.0,Defender,Defender,gb1_starts,False,6,1.0,Right-Back:4; Centre-Back:2
+James Justin,413220,2024,2920.0,Defender,Defender,gb1_starts,False,34,0.853,Right-Back:28; Right Midfield:5; Left-Back:1
+James Maddison,294057,2024,1816.0,Midfield,Midfield,gb1_starts,False,21,1.0,Attacking Midfield:14; Central Midfield:7
+James McAtee,583199,2024,342.0,Midfield,Attack,gb1_starts,True,3,1.0,Right Winger:3
+James Milner,3333,2024,173.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:3
+James Tarkowski,173504,2024,2924.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+James Ward-Prowse,181579,2024,1440.0,Midfield,Midfield,gb1_starts,False,17,1.0,Defensive Midfield:12; Central Midfield:4; Attacking Midfield:1
+Jan Paul van Hecke,576314,2024,2959.0,Defender,Defender,gb1_starts,False,33,1.0,Centre-Back:33
+Jarrad Branthwaite,661053,2024,2510.0,Defender,Defender,gb1_starts,False,28,1.0,Centre-Back:28
+Jarrod Bowen,314875,2024,2979.0,Attack,Attack,gb1_starts,False,34,0.882,Centre-Forward:15; Right Winger:14; Attacking Midfield:2; Right Midfield:2; Second Striker:1
+Jean-Clair Todibo,605184,2024,1831.0,Defender,Defender,gb1_starts,False,20,1.0,Centre-Back:20
+Jean-Philippe Mateta,420002,2024,2654.0,Attack,Attack,gb1_starts,False,33,1.0,Centre-Forward:33
+Jean-Ricner Bellegarde,450050,2024,1681.0,Midfield,Midfield,gb1_starts,False,20,1.0,Attacking Midfield:11; Right Midfield:3; Left Midfield:3; Defensive Midfield:2; Central Midfield:1
+Jefferson Lerma,262980,2024,2276.0,Midfield,Midfield,gb1_starts,False,26,0.808,Defensive Midfield:21; Centre-Back:5
+Joachim Andersen,260827,2024,2663.0,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:30
+Joe Gomez,256178,2024,519.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Joe Willock,340329,2024,1074.0,Midfield,Midfield,gb1_starts,False,11,0.909,Central Midfield:10; Left Winger:1
+Joelinton,333241,2024,2404.0,Midfield,Midfield,gb1_starts,False,29,0.862,Central Midfield:24; Left Winger:3; Attacking Midfield:1; Right Winger:1
+John McGinn,193116,2024,2230.0,Midfield,Midfield,gb1_starts,False,27,0.889,Left Midfield:8; Central Midfield:6; Right Midfield:6; Attacking Midfield:4; Right Winger:2; Left Winger:1
+John Stones,186590,2024,545.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Jordan Pickford,130164,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Jorge Cuenca,494880,2024,350.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Josh Acheampong,1004708,2024,169.0,Defender,Defender,gb1_starts,False,2,1.0,Centre-Back:2
+Josh King,1011131,2024,126.0,Midfield,Midfield,gb1_starts,False,1,1.0,Attacking Midfield:1
+Joshua Zirkzee,435648,2024,1392.0,Attack,Attack,gb1_starts,False,14,0.857,Centre-Forward:10; Attacking Midfield:2; Second Striker:2
+Josko Gvardiol,475959,2024,3279.0,Defender,Defender,gb1_starts,False,36,1.0,Left-Back:23; Centre-Back:13
+José Sá,249994,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,29,1.0,Goalkeeper:29
+João Gomes,735570,2024,2987.0,Midfield,Midfield,gb1_starts,False,35,1.0,Central Midfield:23; Defensive Midfield:8; Attacking Midfield:4
+João Pedro,626724,2024,1953.0,Attack,Attack,gb1_starts,False,23,0.913,Centre-Forward:14; Second Striker:6; Attacking Midfield:2; Left Winger:1
+Joël Veltman,111195,2024,1699.0,Defender,Defender,gb1_starts,False,19,1.0,Right-Back:18; Centre-Back:1
+Julio Soler,1009658,2024,9.0,Defender,Defender,all_comp_starts,False,0,,
+Jurriën Timber,420243,2024,2422.0,Defender,Defender,gb1_starts,False,27,1.0,Right-Back:19; Left-Back:7; Centre-Back:1
+Justin Devenny,747009,2024,496.0,Midfield,Midfield,gb1_starts,False,4,1.0,Attacking Midfield:3; Central Midfield:1
+Justin Kluivert,330659,2024,2356.0,Midfield,Midfield,gb1_starts,False,29,0.966,Attacking Midfield:28; Left Winger:1
+Jérémy Doku,486049,2024,1513.0,Attack,Attack,gb1_starts,False,16,0.812,Left Winger:13; Right Midfield:2; Left Midfield:1
+Jørgen Strand Larsen,429983,2024,2599.0,Attack,Attack,gb1_starts,False,30,1.0,Centre-Forward:30
+Kai Havertz,309400,2024,1874.0,Attack,Attack,gb1_starts,False,21,0.905,Centre-Forward:19; Attacking Midfield:2
+Kaoru Mitoma,504849,2024,2608.0,Attack,Attack,gb1_starts,False,28,0.929,Left Winger:26; Attacking Midfield:1; Left Midfield:1
+Keane Lewis-Potter,644401,2024,3101.0,Midfield,Defender,gb1_starts,True,36,0.722,Left-Back:26; Left Winger:6; Left Midfield:4
+Kenny Tete,206746,2024,1779.0,Defender,Defender,gb1_starts,False,21,1.0,Right-Back:20; Centre-Back:1
+Kepa Arrizabalaga,192279,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,31,1.0,Goalkeeper:31
+Kevin Danso,263236,2024,843.0,Defender,Defender,gb1_starts,False,9,1.0,Centre-Back:9
+Kevin Schade,473050,2024,2301.0,Attack,Attack,gb1_starts,False,26,1.0,Left Winger:22; Centre-Forward:3; Right Winger:1
+Kieran Trippier,95810,2024,1308.0,Defender,Defender,gb1_starts,False,14,1.0,Right-Back:14
+Kiernan Dewsbury-Hall,475188,2024,259.0,Midfield,Midfield,gb1_starts,False,2,1.0,Attacking Midfield:1; Central Midfield:1
+Kobbie Mainoo,820374,2024,1656.0,Midfield,Midfield,gb1_starts,False,19,0.947,Defensive Midfield:9; Central Midfield:7; Attacking Midfield:2; Centre-Forward:1
+Konstantinos Mavropanos,415912,2024,2037.0,Defender,Defender,gb1_starts,False,21,1.0,Centre-Back:21
+Kristoffer Ajer,328658,2024,1441.0,Defender,Defender,gb1_starts,False,17,0.882,Right-Back:10; Left-Back:5; Right Midfield:2
+Kyle Walker,95424,2024,,Defender,Defender,gb1_starts,False,9,1.0,Right-Back:9
+Kyle Walker-Peters,341051,2024,2922.0,Defender,Midfield,gb1_starts,True,33,0.545,Left Midfield:9; Right Midfield:9; Right-Back:7; Centre-Back:5; Left-Back:3
+Lamare Bogarde,645686,2024,475.0,Midfield,Defender,gb1_starts,True,5,1.0,Right-Back:4; Centre-Back:1
+Leandro Trossard,144028,2024,2550.0,Attack,Attack,gb1_starts,False,28,1.0,Left Winger:15; Centre-Forward:8; Second Striker:5
+Leny Yoro,923831,2024,1162.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:12
+Leon Bailey,387626,2024,1143.0,Attack,Attack,gb1_starts,False,14,0.786,Right Winger:11; Right Midfield:2; Left Midfield:1
+Lesley Ugochukwu,711999,2024,1664.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:16; Central Midfield:2
+Levi Colwill,614258,2024,3149.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Lewis Cook,249089,2024,2978.0,Midfield,Midfield,gb1_starts,False,32,0.781,Defensive Midfield:13; Central Midfield:11; Right-Back:7; Attacking Midfield:1
+Lewis Dunk,148153,2024,2083.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Lewis Hall,670858,2024,2192.0,Defender,Defender,gb1_starts,False,24,1.0,Left-Back:24
+Lewis Miley,922769,2024,304.0,Midfield,Midfield,gb1_starts,False,1,1.0,Central Midfield:1
+Liam Delap,610849,2024,2612.0,Attack,Attack,gb1_starts,False,32,1.0,Centre-Forward:32
+Lisandro Martínez,480762,2024,1754.0,Defender,Defender,gb1_starts,False,20,1.0,Centre-Back:19; Left-Back:1
+Lucas Bergvall,866246,2024,1206.0,Midfield,Midfield,gb1_starts,False,11,1.0,Central Midfield:9; Defensive Midfield:2
+Lucas Digne,126664,2024,2358.0,Defender,Defender,gb1_starts,False,28,0.964,Left-Back:27; Left Midfield:1
+Lucas Paquetá,444523,2024,2384.0,Midfield,Midfield,gb1_starts,False,27,0.889,Attacking Midfield:13; Central Midfield:6; Centre-Forward:3; Defensive Midfield:2; Left Midfield:2; Right Midfield:1
+Luke Shaw,183288,2024,348.0,Defender,Defender,gb1_starts,False,4,1.0,Centre-Back:4
+Luís Guilherme,991800,2024,139.0,Attack,Midfield,gb1_starts,True,1,1.0,Attacking Midfield:1
+Mads Hermansen,400536,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,27,1.0,Goalkeeper:27
+Malo Gusto,620322,2024,1858.0,Defender,Defender,gb1_starts,False,19,1.0,Right-Back:17; Left-Back:2
+Manuel Ugarte,476701,2024,1789.0,Midfield,Midfield,gb1_starts,False,22,1.0,Defensive Midfield:21; Central Midfield:1
+Marc Cucurella,284857,2024,2989.0,Defender,Defender,gb1_starts,False,33,1.0,Left-Back:32; Centre-Back:1
+Marc Guiu,938158,2024,71.0,Attack,Attack,all_comp_starts,False,0,,
+Marc Guéhi,392757,2024,3059.0,Defender,Defender,gb1_starts,False,34,0.971,Centre-Back:33; Defensive Midfield:1
+Marcos Senesi,469781,2024,1108.0,Defender,Defender,gb1_starts,False,13,1.0,Centre-Back:13
+Marcus Tavernier,399434,2024,1938.0,Midfield,Attack,gb1_starts,True,20,0.8,Left Winger:9; Right Winger:7; Attacking Midfield:3; Central Midfield:1
+Marshall Munetsi,414908,2024,1079.0,Midfield,Midfield,gb1_starts,False,12,0.833,Attacking Midfield:10; Centre-Forward:2
+Martin Dúbravka,74960,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,10,1.0,Goalkeeper:10
+Martin Ødegaard,316264,2024,2328.0,Midfield,Midfield,gb1_starts,False,26,1.0,Attacking Midfield:19; Central Midfield:7
+Mason Mount,346483,2024,621.0,Midfield,Midfield,gb1_starts,False,8,0.875,Attacking Midfield:7; Left Winger:1
+Mateo Kovacic,51471,2024,2202.0,Midfield,Midfield,gb1_starts,False,25,1.0,Defensive Midfield:21; Central Midfield:4
+Mateus Fernandes,880245,2024,2919.0,Midfield,Midfield,gb1_starts,False,34,0.912,Attacking Midfield:17; Central Midfield:9; Defensive Midfield:3; Left Winger:2; Centre-Forward:1; Left Midfield:1; Right Midfield:1
+Matheus Cunha,517894,2024,2600.0,Attack,Attack,gb1_starts,False,29,0.517,Attacking Midfield:14; Second Striker:10; Centre-Forward:2; Left Winger:2; Right Winger:1
+Matheus Nunes,601883,2024,1673.0,Defender,Defender,gb1_starts,False,19,0.684,Right-Back:12; Left Midfield:4; Left Winger:1; Left-Back:1; Right Midfield:1
+Mathias Jensen,319859,2024,852.0,Midfield,Midfield,gb1_starts,False,8,1.0,Central Midfield:7; Defensive Midfield:1
+Mathys Tel,801734,2024,913.0,Attack,Attack,gb1_starts,False,11,1.0,Left Winger:7; Centre-Forward:4
+Mats Wieffer,415381,2024,1008.0,Defender,Defender,gb1_starts,False,10,0.6,Right-Back:6; Defensive Midfield:4
+Matt Doherty,171679,2024,2113.0,Defender,Defender,gb1_starts,False,25,0.88,Centre-Back:20; Right Midfield:3; Right-Back:2
+Matt O'Riley,406634,2024,937.0,Midfield,Midfield,gb1_starts,False,11,1.0,Attacking Midfield:8; Central Midfield:3
+Matthijs de Ligt,326031,2024,2128.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Matty Cash,425334,2024,2077.0,Defender,Defender,gb1_starts,False,24,0.958,Right-Back:23; Right Midfield:1
+Matz Sels,127202,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,38,1.0,Goalkeeper:38
+Maxence Lacroix,434224,2024,3118.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Maximilian Kilman,525247,2024,3349.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Michael Kayode,823486,2024,528.0,Defender,Defender,gb1_starts,False,6,1.0,Right-Back:6
+Michael Keane,118534,2024,1046.0,Defender,Defender,gb1_starts,False,11,1.0,Centre-Back:11
+Micky van de Ven,557459,2024,1018.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:12
+Mikel Merino,338424,2024,1581.0,Midfield,Midfield,gb1_starts,False,17,0.647,Central Midfield:10; Centre-Forward:6; Attacking Midfield:1
+Mikkel Damsgaard,540941,2024,2926.0,Midfield,Midfield,gb1_starts,False,34,0.853,Attacking Midfield:26; Left Winger:4; Central Midfield:3; Right Winger:1
+Milos Kerkez,730861,2024,3342.0,Defender,Defender,gb1_starts,False,38,1.0,Left-Back:38
+Mohamed Salah,148455,2024,3377.0,Attack,Attack,gb1_starts,False,38,1.0,Right Winger:38
+Mohammed Kudus,543499,2024,2601.0,Attack,Attack,gb1_starts,False,31,0.839,Left Winger:11; Centre-Forward:9; Right Winger:6; Attacking Midfield:5
+Moisés Caicedo,687626,2024,3356.0,Midfield,Midfield,gb1_starts,False,38,0.868,Defensive Midfield:32; Right-Back:5; Central Midfield:1
+Morato,673492,2024,893.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Morgan Gibbs-White,429014,2024,2822.0,Midfield,Midfield,gb1_starts,False,34,1.0,Attacking Midfield:31; Central Midfield:2; Right Midfield:1
+Morgan Rogers,503743,2024,3129.0,Midfield,Attack,gb1_starts,True,37,0.541,Attacking Midfield:17; Right Winger:11; Left Winger:7; Centre-Forward:2
+Murillo,1005649,2024,3191.0,Defender,Defender,gb1_starts,False,36,1.0,Centre-Back:36
+Myles Lewis-Skelly,890721,2024,1370.0,Defender,Defender,gb1_starts,False,15,1.0,Left-Back:15
+Nathan Aké,177476,2024,682.0,Defender,Defender,gb1_starts,False,8,1.0,Centre-Back:7; Left-Back:1
+Nathan Collins,469050,2024,3420.0,Defender,Defender,gb1_starts,False,38,1.0,Centre-Back:38
+Nathan Patterson,424015,2024,345.0,Defender,Defender,gb1_starts,False,3,1.0,Right-Back:2; Left-Back:1
+Nathaniel Clyne,85177,2024,481.0,Defender,Defender,gb1_starts,False,5,0.8,Centre-Back:4; Right Midfield:1
+Neco Williams,503680,2024,2590.0,Defender,Defender,gb1_starts,False,28,0.857,Left-Back:19; Right-Back:5; Left Midfield:4
+Nick Pope,192080,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,28,1.0,Goalkeeper:28
+Niclas Füllkrug,75489,2024,788.0,Attack,Attack,gb1_starts,False,6,1.0,Centre-Forward:6
+Nico González,466805,2024,763.0,Midfield,Midfield,gb1_starts,False,9,1.0,Defensive Midfield:6; Central Midfield:3
+Nico O'Reilly,743413,2024,527.0,Defender,Defender,gb1_starts,False,6,1.0,Left-Back:6
+Nicolás Domínguez,497291,2024,1970.0,Midfield,Midfield,gb1_starts,False,23,1.0,Defensive Midfield:13; Right Midfield:5; Central Midfield:4; Left Midfield:1
+Nikola Milenković,413507,2024,3330.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Noni Madueke,503987,2024,2046.0,Attack,Attack,gb1_starts,False,27,1.0,Right Winger:23; Left Winger:4
+Noussair Mazraoui,340456,2024,2848.0,Defender,Defender,gb1_starts,False,34,0.618,Centre-Back:11; Right Midfield:11; Right-Back:7; Left-Back:3; Left Midfield:2
+Ola Aina,236490,2024,3003.0,Defender,Defender,gb1_starts,False,35,0.914,Right-Back:29; Left-Back:3; Right Midfield:3
+Oleksandr Zinchenko,203853,2024,522.0,Defender,Defender,gb1_starts,False,5,0.8,Left-Back:4; Central Midfield:1
+Oliver Scarles,922563,2024,662.0,Defender,Midfield,gb1_starts,True,7,0.714,Left Midfield:5; Left-Back:2
+Ollie Watkins,324358,2024,2610.0,Attack,Attack,gb1_starts,False,31,1.0,Centre-Forward:31
+Omar Marmoush,445939,2024,1182.0,Attack,Attack,gb1_starts,False,14,0.929,Left Winger:5; Second Striker:4; Centre-Forward:3; Attacking Midfield:1; Right Winger:1
+Omari Hutchinson,741238,2024,2590.0,Midfield,Midfield,gb1_starts,False,30,0.6,Attacking Midfield:17; Right Winger:9; Left Winger:3; Right Midfield:1
+Oscar Bobb,661207,2024,14.0,Attack,Attack,all_comp_starts,False,0,,
+Pape Matar Sarr,568693,2024,1913.0,Midfield,Midfield,gb1_starts,False,22,1.0,Central Midfield:19; Defensive Midfield:3
+Patrick Dorgu,926952,2024,842.0,Attack,Midfield,gb1_starts,True,10,1.0,Left Midfield:8; Right Midfield:2
+Pau Torres,399776,2024,2020.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:23
+Pedro Lima,1193867,2024,70.0,Defender,Midfield,gb1_starts,True,1,1.0,Right Midfield:1
+Pedro Neto,487465,2024,2268.0,Attack,Attack,gb1_starts,False,24,1.0,Right Winger:10; Left Winger:9; Centre-Forward:5
+Pedro Porro,553875,2024,2608.0,Defender,Defender,gb1_starts,False,28,0.964,Right-Back:27; Right Midfield:1
+Phil Foden,406635,2024,1779.0,Midfield,Attack,all_comp_starts,True,20,0.5,Attacking Midfield:10; Right Winger:7; Centre-Forward:2; Left Winger:1
+Radu Drăgușin,568559,2024,1251.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:14
+Rayan Aït-Nouri,578391,2024,3127.0,Defender,Midfield,gb1_starts,True,37,0.757,Left Midfield:28; Left-Back:7; Centre-Back:2
+Raúl Jiménez,206040,2024,2505.0,Attack,Attack,gb1_starts,False,30,1.0,Centre-Forward:30
+Reece James,472423,2024,1064.0,Defender,Defender,gb1_starts,False,12,0.833,Right-Back:7; Left-Back:3; Defensive Midfield:1; Central Midfield:1
+Reiss Nelson,340325,2024,488.0,Attack,Attack,gb1_starts,False,5,1.0,Left Winger:5
+Riccardo Calafiori,502821,2024,984.0,Defender,Defender,gb1_starts,False,11,1.0,Left-Back:11
+Richarlison,378710,2024,500.0,Attack,Attack,gb1_starts,False,4,1.0,Centre-Forward:4
+Rico Henry,339556,2024,94.0,Defender,Defender,all_comp_starts,False,0,,
+Rico Lewis,701057,2024,1891.0,Defender,Defender,gb1_starts,False,21,0.714,Right-Back:12; Defensive Midfield:4; Left-Back:3; Central Midfield:1; Right Midfield:1
+Robert Sánchez,403151,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,32,1.0,Goalkeeper:32
+Rodri,357565,2024,73.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Rodrigo Bentancur,354362,2024,1653.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:18; Central Midfield:3
+Rodrigo Gomes,667121,2024,797.0,Midfield,Midfield,gb1_starts,False,7,0.857,Left Midfield:4; Right Midfield:2; Left Winger:1
+Rodrigo Muniz,735571,2024,951.0,Attack,Attack,gb1_starts,False,8,1.0,Centre-Forward:8
+Romain Esse,967319,2024,135.0,Attack,Midfield,gb1_starts,True,1,1.0,Attacking Midfield:1
+Roméo Lavia,628451,2024,801.0,Midfield,Midfield,gb1_starts,False,11,1.0,Defensive Midfield:11
+Ross Barkley,131978,2024,569.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:2; Defensive Midfield:1
+Ryan Christie,188077,2024,2131.0,Midfield,Midfield,gb1_starts,False,27,1.0,Central Midfield:13; Defensive Midfield:12; Attacking Midfield:2
+Ryan Gravenberch,478573,2024,3168.0,Midfield,Midfield,gb1_starts,False,37,1.0,Defensive Midfield:37
+Ryan Sessegnon,392775,2024,580.0,Defender,Attack,gb1_starts,True,7,0.571,Right Winger:4; Left-Back:2; Left Midfield:1
+Ryan Yates,425902,2024,1904.0,Midfield,Midfield,gb1_starts,False,18,1.0,Defensive Midfield:15; Central Midfield:2; Attacking Midfield:1
+Rúben Dias,258004,2024,2269.0,Defender,Defender,gb1_starts,False,25,1.0,Centre-Back:25
+Sam Johnstone,110864,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,7,1.0,Goalkeeper:7
+Sander Berge,333014,2024,2227.0,Midfield,Midfield,gb1_starts,False,26,1.0,Defensive Midfield:26
+Sandro Tonali,397033,2024,2631.0,Midfield,Midfield,gb1_starts,False,28,1.0,Defensive Midfield:20; Central Midfield:8
+Santiago Bueno,438001,2024,1682.0,Defender,Defender,gb1_starts,False,18,1.0,Centre-Back:18
+Savinho,743591,2024,1770.0,Attack,Attack,gb1_starts,False,21,0.857,Right Winger:13; Left Winger:5; Left Midfield:2; Right Midfield:1
+Saša Lukić,245056,2024,2355.0,Midfield,Midfield,gb1_starts,False,28,1.0,Defensive Midfield:18; Central Midfield:10
+Sean Longstaff,346707,2024,786.0,Midfield,Midfield,gb1_starts,False,8,1.0,Central Midfield:8
+Sepp van den Berg,541231,2024,2588.0,Defender,Defender,gb1_starts,False,29,1.0,Centre-Back:19; Right-Back:8; Left-Back:2
+Simon Adingra,658536,2024,1092.0,Attack,Attack,gb1_starts,False,12,1.0,Left Winger:7; Right Winger:5
+Solly March,209212,2024,162.0,Attack,Attack,gb1_starts,False,1,1.0,Right Winger:1
+Stefan Ortega,85941,2024,,Goalkeeper,Goalkeeper,gb1_starts,False,12,1.0,Goalkeeper:12
+Sven Botman,361093,2024,414.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Séamus Coleman,68390,2024,215.0,Defender,Defender,gb1_starts,False,3,1.0,Right-Back:3
+Taiwo Awoniyi,295313,2024,400.0,Attack,Attack,gb1_starts,False,3,1.0,Centre-Forward:3
+Tim Iroegbunam,696589,2024,564.0,Midfield,Midfield,gb1_starts,False,5,1.0,Defensive Midfield:3; Central Midfield:2
+Timothy Castagne,262226,2024,1643.0,Defender,Defender,gb1_starts,False,17,0.647,Right-Back:11; Right Midfield:6
+Tino Livramento,503981,2024,2842.0,Defender,Defender,gb1_starts,False,32,0.906,Right-Back:21; Left-Back:8; Left Midfield:3
+Tom Cairney,123275,2024,615.0,Midfield,Midfield,gb1_starts,False,3,1.0,Central Midfield:3
+Tomáš Souček,283628,2024,2570.0,Midfield,Midfield,gb1_starts,False,30,1.0,Attacking Midfield:13; Central Midfield:9; Defensive Midfield:8
+Tosin Adarabioyo,258878,2024,1404.0,Defender,Defender,gb1_starts,False,15,1.0,Centre-Back:15
+Toti,606718,2024,,Defender,Defender,gb1_starts,False,30,1.0,Centre-Back:29; Left-Back:1
+Trevoh Chalobah,346314,2024,1974.0,Defender,Defender,gb1_starts,False,23,1.0,Centre-Back:22; Right-Back:1
+Tyler Adams,332705,2024,1965.0,Midfield,Midfield,gb1_starts,False,21,1.0,Defensive Midfield:21
+Tyler Dibling,866655,2024,1874.0,Attack,Attack,gb1_starts,False,20,0.75,Right Winger:12; Attacking Midfield:4; Centre-Forward:3; Right Midfield:1
+Tyrell Malacia,339340,2024,,Defender,Midfield,gb1_starts,True,2,1.0,Left Midfield:2
+Tyrick Mitchell,730893,2024,3102.0,Defender,Midfield,gb1_starts,True,37,1.0,Left Midfield:37
+Tyrique George,936874,2024,178.0,Attack,Attack,gb1_starts,False,1,1.0,Centre-Forward:1
+Tyrone Mings,253677,2024,1121.0,Defender,Defender,gb1_starts,False,12,1.0,Centre-Back:12
+Victor Lindelöf,184573,2024,697.0,Defender,Defender,gb1_starts,False,6,1.0,Centre-Back:6
+Virgil van Dijk,139208,2024,3330.0,Defender,Defender,gb1_starts,False,37,1.0,Centre-Back:37
+Vitaliy Mykolenko,404842,2024,3084.0,Defender,Defender,gb1_starts,False,35,1.0,Left-Back:35
+Vitaly Janelt,270171,2024,2266.0,Midfield,Midfield,gb1_starts,False,27,0.963,Defensive Midfield:18; Central Midfield:8; Left-Back:1
+Wataru Endo,146310,2024,261.0,Midfield,Midfield,gb1_starts,False,1,1.0,Defensive Midfield:1
+Wesley Fofana,475411,2024,1176.0,Defender,Defender,gb1_starts,False,14,1.0,Centre-Back:10; Right-Back:4
+Will Hughes,207014,2024,2118.0,Midfield,Midfield,gb1_starts,False,24,1.0,Central Midfield:12; Defensive Midfield:12
+William Osula,609556,2024,124.0,Attack,Attack,all_comp_starts,False,0,,
+William Saliba,495666,2024,3041.0,Defender,Defender,gb1_starts,False,35,1.0,Centre-Back:35
+Wilson Odobert,743498,2024,849.0,Attack,Attack,gb1_starts,False,9,0.889,Right Winger:5; Left Winger:3; Attacking Midfield:1
+Yankuba Minteh,1012534,2024,1840.0,Attack,Attack,gb1_starts,False,20,0.95,Right Winger:18; Left Winger:1; Right-Back:1
+Yasin Ayari,667287,2024,1966.0,Midfield,Midfield,gb1_starts,False,22,1.0,Central Midfield:13; Defensive Midfield:7; Attacking Midfield:1; Left Midfield:1
+Yegor Yarmolyuk,717411,2024,1442.0,Midfield,Midfield,gb1_starts,False,15,0.933,Central Midfield:12; Attacking Midfield:2; Left Winger:1
+Yerson Mosquera,716276,2024,442.0,Defender,Defender,gb1_starts,False,5,1.0,Centre-Back:5
+Yoane Wissa,388165,2024,2927.0,Attack,Attack,gb1_starts,False,34,0.971,Centre-Forward:33; Attacking Midfield:1
+Youri Tielemans,249565,2024,3032.0,Midfield,Midfield,gb1_starts,False,35,1.0,Central Midfield:16; Defensive Midfield:13; Attacking Midfield:6
+Yves Bissouma,410425,2024,1405.0,Midfield,Midfield,gb1_starts,False,16,1.0,Defensive Midfield:15; Central Midfield:1

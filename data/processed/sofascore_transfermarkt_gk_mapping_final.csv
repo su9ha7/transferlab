@@ -1,0 +1,247 @@
+sofascore_player_id,sofascore_name,season,sofascore_team,transfermarkt_player_id,transfermarkt_name_tm,match_status,match_score,match_reason,name_similarity,appearances,minutes,id_exists,pl_season_evidence,final_validation
+827362,Caoimhin Kelleher,2020,Liverpool FC,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+158263,Emiliano Martínez,2020,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+18184,Kiko Casilla,2020,Leeds United,27486.0,Kiko Casilla,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+906076,Illan Meslier,2020,Leeds United,542586.0,Illan Meslier,NAME_EXACT,100.0,,100.0,35,3150.0,True,True,VALIDATED
+930666,João Virgínia,2020,Everton,329813.0,João Virgínia,NAME_EXACT,100.0,,100.0,1,47.0,True,True,VALIDATED
+162653,Nick Pope,2020,Burnley,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+98427,Sam Johnstone,2020,West Bromwich Albion,110864.0,Sam Johnstone,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+42209,Martin Dúbravka,2020,Newcastle United,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,13,1170.0,True,True,VALIDATED
+138530,Jordan Pickford,2020,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,31,2743.0,True,True,VALIDATED
+96531,Alphonse Aréola,2020,Fulham,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+788134,Dean Henderson,2020,Manchester United,258919.0,Dean Henderson,NAME_EXACT,100.0,,100.0,13,1125.0,True,True,VALIDATED
+243609,Alisson,2020,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,33,2970.0,True,True,VALIDATED
+9048,Hugo Lloris,2020,Tottenham Hotspur,17965.0,Hugo Lloris,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+123689,Karl Darlow,2020,Newcastle United,99397.0,Karl Darlow,NAME_EXACT,100.0,,100.0,25,2250.0,True,True,VALIDATED
+254491,Ederson,2020,Manchester City,238223.0,Ederson,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+187023,Rúnar Alex Rúnarsson,2020,Arsenal,205657.0,Rúnar Alex Rúnarsson,NAME_EXACT,100.0,,100.0,1,15.0,True,True,VALIDATED
+920546,Robert Sánchez,2020,Brighton & Hove Albion,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,27,2430.0,True,True,VALIDATED
+19314,Fraser Forster,2020,Southampton,52570.0,Fraser Forster,NAME_EXACT,100.0,,100.0,8,720.0,True,True,VALIDATED
+845074,Edouard Mendy,2020,Chelsea,442531.0,Edouard Mendy,NAME_EXACT,100.0,,100.0,31,2745.0,True,True,VALIDATED
+26025,Robin Olsen,2020,Everton,75458.0,Robin Olsen,NAME_EXACT,100.0,,100.0,7,630.0,True,True,VALIDATED
+839410,Aaron Ramsdale,2020,Sheffield United,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+103335,Bernd Leno,2020,Arsenal,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,35,3132.0,True,True,VALIDATED
+15479,Łukasz Fabiański,2020,West Ham United,29692.0,Lukasz Fabianski,CONFIRMED_MANUAL,100.0,Verified Transfermarkt player ID,96.55172413793103,35,3150.0,True,True,VALIDATED_MANUAL
+13060,Darren Randolph,2020,West Ham United,51321.0,Darren Randolph,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+1131,John Ruddy,2020,Wolverhampton,29712.0,John Ruddy,NAME_EXACT,100.0,,100.0,2,91.0,True,True,VALIDATED
+1076,Kasper Schmeichel,2020,Leicester City,16911.0,Kasper Schmeichel,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+69378,David De Gea,2020,Manchester United,59377.0,David de Gea,NAME_EXACT,100.0,,100.0,26,2295.0,True,True,VALIDATED
+17737,Rui Patrício,2020,Wolverhampton,45026.0,Rui Patrício,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+45502,Alex McCarthy,2020,Southampton,95976.0,Alex McCarthy,NAME_EXACT,100.0,,100.0,30,2700.0,True,True,VALIDATED
+32023,Vicente Guaita,2020,Crystal Palace,64399.0,Vicente Guaita,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+32673,David Button,2020,West Bromwich Albion,61814.0,David Button,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+134029,Mathew Ryan,2020,Arsenal,128969.0,Mathew Ryan,NAME_EXACT,100.0,,100.0,14,1260.0,True,True,VALIDATED
+232422,Kepa Arrizabalaga,2020,Chelsea,192279.0,Kepa Arrizabalaga,NAME_EXACT,100.0,,100.0,7,585.0,True,True,VALIDATED
+716,Scott Carson,2020,Manchester City,14555.0,Scott Carson,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+332995,Zack Steffen,2020,Manchester City,221624.0,Zack Steffen,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+50539,Adrián,2020,Liverpool FC,71271.0,Adrián San Miguel,CONFIRMED_MANUAL,100.0,Cross-provider ID verification,57.14285714285714,3,270.0,True,True,VALIDATED_MANUAL
+98448,Jack Butland,2020,Crystal Palace,128899.0,Jack Butland,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+358694,Marek Rodák,2020,Fulham,186901.0,Marek Rodák,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+365296,Will Norris,2020,Burnley,285033.0,Will Norris,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+826259,Bailey Peacock-Farrell,2020,Burnley,410436.0,Bailey Peacock-Farrell,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+52741,Willy Caballero,2020,Chelsea,19948.0,Willy Caballero,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+858254,Kristoffer Klaesson,2021,Leeds United,418561.0,Kristoffer Klaesson,NAME_EXACT,100.0,,100.0,1,35.0,True,True,VALIDATED
+332995,Zack Steffen,2021,Manchester City,221624.0,Zack Steffen,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+232422,Kepa Arrizabalaga,2021,Chelsea,192279.0,Kepa Arrizabalaga,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+197428,Danny Ward,2021,Leicester City,203026.0,Danny Ward,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+243609,Alisson,2021,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+827362,Caoimhin Kelleher,2021,Liverpool FC,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+252669,José Sá,2021,Wolverhampton,249994.0,José Sá,NAME_EXACT,100.0,,100.0,37,3285.0,True,True,VALIDATED
+581310,David Raya,2021,Brentford,262749.0,David Raya,NAME_EXACT,100.0,,100.0,24,2160.0,True,True,VALIDATED
+162653,Nick Pope,2021,Burnley,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+9048,Hugo Lloris,2021,Tottenham Hotspur,17965.0,Hugo Lloris,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+32023,Vicente Guaita,2021,Crystal Palace,64399.0,Vicente Guaita,NAME_EXACT,100.0,,100.0,30,2655.0,True,True,VALIDATED
+1076,Kasper Schmeichel,2021,Leicester City,16911.0,Kasper Schmeichel,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+839410,Aaron Ramsdale,2021,Arsenal,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,34,3060.0,True,True,VALIDATED
+920546,Robert Sánchez,2021,Brighton & Hove Albion,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+15479,Łukasz Fabiański,2021,West Ham United,29692.0,Lukasz Fabianski,CONFIRMED_MANUAL,100.0,Verified Transfermarkt player ID,96.55172413793103,37,3330.0,True,True,VALIDATED_MANUAL
+254491,Ederson,2021,Manchester City,238223.0,Ederson,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+13918,Asmir Begović,2021,Everton,33873.0,Asmir Begovic,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+19314,Fraser Forster,2021,Southampton,52570.0,Fraser Forster,NAME_EXACT,100.0,,100.0,19,1710.0,True,True,VALIDATED
+845074,Edouard Mendy,2021,Chelsea,442531.0,Edouard Mendy,NAME_EXACT,100.0,,100.0,34,3060.0,True,True,VALIDATED
+69378,David De Gea,2021,Manchester United,59377.0,David de Gea,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+42209,Martin Dúbravka,2021,Newcastle United,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,26,2340.0,True,True,VALIDATED
+138530,Jordan Pickford,2021,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,35,3150.0,True,True,VALIDATED
+906076,Illan Meslier,2021,Leeds United,542586.0,Illan Meslier,NAME_EXACT,100.0,,100.0,38,3385.0,True,True,VALIDATED
+158263,Emiliano Martínez,2021,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+852412,Álvaro Ferllo,2021,Brentford,453704.0,Álvaro Fernández,CONFIRMED_MANUAL,100.0,Name/club/season verification,66.66666666666667,12,1080.0,True,True,VALIDATED_MANUAL
+227946,Angus Gunn,2021,Norwich City,201574.0,Angus Gunn,NAME_EXACT,100.0,,100.0,9,810.0,True,True,VALIDATED
+288019,Daniel Bachmann,2021,Watford,120186.0,Daniel Bachmann,NAME_EXACT,100.0,,100.0,12,1080.0,True,True,VALIDATED
+45502,Alex McCarthy,2021,Southampton,95976.0,Alex McCarthy,NAME_EXACT,100.0,,100.0,17,1530.0,True,True,VALIDATED
+18154,Tim Krul,2021,Norwich City,33027.0,Tim Krul,NAME_EXACT,100.0,,100.0,29,2610.0,True,True,VALIDATED
+96531,Alphonse Aréola,2021,West Ham United,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+31867,Jason Steele,2021,Brighton & Hove Albion,73564.0,Jason Steele,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+98448,Jack Butland,2021,Crystal Palace,128899.0,Jack Butland,NAME_EXACT,100.0,,100.0,9,765.0,True,True,VALIDATED
+103335,Bernd Leno,2021,Arsenal,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+16620,Wayne Hennessey,2021,Burnley,45494.0,Wayne Hennessey,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+10599,Ben Foster,2021,Watford,13572.0,Ben Foster,NAME_EXACT,100.0,,100.0,26,2340.0,True,True,VALIDATED
+123689,Karl Darlow,2021,Newcastle United,99397.0,Karl Darlow,NAME_EXACT,100.0,,100.0,8,720.0,True,True,VALIDATED
+1131,John Ruddy,2021,Wolverhampton,29712.0,John Ruddy,NAME_EXACT,100.0,,100.0,2,135.0,True,True,VALIDATED
+52741,Willy Caballero,2021,Southampton,19948.0,Willy Caballero,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+26025,Robin Olsen,2021,Aston Villa,75458.0,Robin Olsen,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+284417,Freddie Woodman,2021,Newcastle United,226049.0,Freddie Woodman,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+37514,Jonas Lössl,2021,Brentford,48870.0,Jonas Lössl,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+101999,Jed Steer,2021,Aston Villa,110867.0,Jed Steer,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+13918,Asmir Begović,2022,Everton,33873.0,Asmir Begovic,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+125274,Stefan Ortega,2022,Manchester City,85941.0,Stefan Ortega,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+42209,Martin Dúbravka,2022,Newcastle United,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,2,156.0,True,True,VALIDATED
+101367,Daniel Bentley,2022,Wolverhampton,136401.0,Daniel Bentley,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+581310,David Raya,2022,Brentford,262749.0,David Raya,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+103335,Bernd Leno,2022,Fulham,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+243609,Alisson,2022,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+232422,Kepa Arrizabalaga,2022,Chelsea,192279.0,Kepa Arrizabalaga,NAME_EXACT,100.0,,100.0,29,2565.0,True,True,VALIDATED
+84844,Neto,2022,Bournemouth,111819.0,Neto,NAME_EXACT,100.0,,100.0,27,2385.0,True,True,VALIDATED
+158263,Emiliano Martínez,2022,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,36,3140.0,True,True,VALIDATED
+98427,Sam Johnstone,2022,Crystal Palace,110864.0,Sam Johnstone,NAME_EXACT,100.0,,100.0,9,810.0,True,True,VALIDATED
+32023,Vicente Guaita,2022,Crystal Palace,64399.0,Vicente Guaita,NAME_EXACT,100.0,,100.0,27,2430.0,True,True,VALIDATED
+69378,David De Gea,2022,Manchester United,59377.0,David de Gea,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+162653,Nick Pope,2022,Newcastle United,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,37,3262.0,True,True,VALIDATED
+138530,Jordan Pickford,2022,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+16620,Wayne Hennessey,2022,Nottingham Forest,45494.0,Wayne Hennessey,NAME_EXACT,100.0,,100.0,4,271.0,True,True,VALIDATED
+788134,Dean Henderson,2022,Nottingham Forest,258919.0,Dean Henderson,NAME_EXACT,100.0,,100.0,18,1620.0,True,True,VALIDATED
+15479,Łukasz Fabiański,2022,West Ham United,29692.0,Lukasz Fabianski,CONFIRMED_MANUAL,100.0,Verified Transfermarkt player ID,96.55172413793103,36,3113.0,True,True,VALIDATED_MANUAL
+839410,Aaron Ramsdale,2022,Arsenal,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+31867,Jason Steele,2022,Brighton & Hove Albion,73564.0,Jason Steele,NAME_EXACT,100.0,,100.0,15,1350.0,True,True,VALIDATED
+252669,José Sá,2022,Wolverhampton,249994.0,José Sá,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+9048,Hugo Lloris,2022,Tottenham Hotspur,17965.0,Hugo Lloris,NAME_EXACT,100.0,,100.0,25,2205.0,True,True,VALIDATED
+197428,Danny Ward,2022,Leicester City,203026.0,Danny Ward,NAME_EXACT,100.0,,100.0,26,2340.0,True,True,VALIDATED
+254491,Ederson,2022,Manchester City,238223.0,Ederson,NAME_EXACT,100.0,,100.0,35,3150.0,True,True,VALIDATED
+827362,Caoimhin Kelleher,2022,Liverpool FC,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+920546,Robert Sánchez,2022,Brighton & Hove Albion,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,23,2070.0,True,True,VALIDATED
+19314,Fraser Forster,2022,Tottenham Hotspur,52570.0,Fraser Forster,NAME_EXACT,100.0,,100.0,14,1215.0,True,True,VALIDATED
+56113,Keylor Navas,2022,Nottingham Forest,79422.0,Keylor Navas,NAME_EXACT,100.0,,100.0,17,1530.0,True,True,VALIDATED
+796986,Daniel Iversen,2022,Leicester City,260841.0,Daniel Iversen,NAME_EXACT,100.0,,100.0,12,1080.0,True,True,VALIDATED
+906076,Illan Meslier,2022,Leeds United,542586.0,Illan Meslier,NAME_EXACT,100.0,,100.0,34,3060.0,True,True,VALIDATED
+358694,Marek Rodák,2022,Fulham,186901.0,Marek Rodák,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+936719,Gavin Bazunu,2022,Southampton,585550.0,Gavin Bazunu,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+845074,Edouard Mendy,2022,Chelsea,442531.0,Edouard Mendy,NAME_EXACT,100.0,,100.0,10,855.0,True,True,VALIDATED
+856720,Mark Travers,2022,Bournemouth,357658.0,Mark Travers,NAME_EXACT,100.0,,100.0,12,1035.0,True,True,VALIDATED
+26025,Robin Olsen,2022,Aston Villa,75458.0,Robin Olsen,NAME_EXACT,100.0,,100.0,4,280.0,True,True,VALIDATED
+93796,Joel Robles,2022,Leeds United,101118.0,Joel Robles,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+96531,Alphonse Aréola,2022,West Ham United,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,5,307.0,True,True,VALIDATED
+1134718,Joe Whitworth,2022,Crystal Palace,670840.0,Joe Whitworth,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+45502,Alex McCarthy,2022,Southampton,95976.0,Alex McCarthy,NAME_EXACT,100.0,,100.0,6,540.0,True,True,VALIDATED
+888971,Arijanet Murić,2023,Burnley,371021.0,Arijanet Murić,NAME_EXACT,100.0,,100.0,10,900.0,True,True,VALIDATED
+227212,Thomas Strakosha,2023,Brentford,222209.0,Thomas Strakosha,NAME_EXACT,100.0,,100.0,2,135.0,True,True,VALIDATED
+96531,Alphonse Aréola,2023,West Ham United,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,31,2700.0,True,True,VALIDATED
+787498,André Onana,2023,Manchester United,234509.0,André Onana,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+138530,Jordan Pickford,2023,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+42209,Martin Dúbravka,2023,Newcastle United,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,23,1984.0,True,True,VALIDATED
+856720,Mark Travers,2023,Bournemouth,357658.0,Mark Travers,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+994363,Bart Verbruggen,2023,Brighton & Hove Albion,565093.0,Bart Verbruggen,NAME_EXACT,100.0,,100.0,21,1890.0,True,True,VALIDATED
+252669,José Sá,2023,Wolverhampton,249994.0,José Sá,NAME_EXACT,100.0,,100.0,35,3038.0,True,True,VALIDATED
+920546,Robert Sánchez,2023,Chelsea,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,16,1434.0,True,True,VALIDATED
+84844,Neto,2023,Bournemouth,111819.0,Neto,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+158263,Emiliano Martínez,2023,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,34,3015.0,True,True,VALIDATED
+26025,Robin Olsen,2023,Aston Villa,75458.0,Robin Olsen,NAME_EXACT,100.0,,100.0,5,405.0,True,True,VALIDATED
+103335,Bernd Leno,2023,Fulham,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+171919,Mark Flekken,2023,Brentford,125714.0,Mark Flekken,NAME_EXACT,100.0,,100.0,37,3285.0,True,True,VALIDATED
+553606,Guglielmo Vicario,2023,Tottenham Hotspur,286047.0,Guglielmo Vicario,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+15479,Łukasz Fabiański,2023,West Ham United,29692.0,Lukasz Fabianski,CONFIRMED_MANUAL,100.0,Verified Transfermarkt player ID,96.55172413793103,10,721.0,True,True,VALIDATED_MANUAL
+243609,Alisson,2023,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,28,2520.0,True,True,VALIDATED
+137789,James Shea,2023,Luton Town,91340.0,James Shea,NAME_EXACT,100.0,,100.0,1,14.0,True,True,VALIDATED
+254491,Ederson,2023,Manchester City,238223.0,Ederson,NAME_EXACT,100.0,,100.0,33,2788.0,True,True,VALIDATED
+162653,Nick Pope,2023,Newcastle United,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,15,1346.0,True,True,VALIDATED
+980643,James Trafford,2023,Burnley,566799.0,James Trafford,NAME_EXACT,100.0,,100.0,28,2520.0,True,True,VALIDATED
+187861,Wes Foderingham,2023,Sheffield United,61697.0,Wes Foderingham,NAME_EXACT,100.0,,100.0,30,2648.0,True,True,VALIDATED
+833943,Matt Turner,2023,Nottingham Forest,425306.0,Matt Turner,NAME_EXACT,100.0,,100.0,17,1530.0,True,True,VALIDATED
+827362,Caoimhin Kelleher,2023,Liverpool FC,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,10,900.0,True,True,VALIDATED
+125274,Stefan Ortega,2023,Manchester City,85941.0,Stefan Ortega,NAME_EXACT,100.0,,100.0,9,632.0,True,True,VALIDATED
+882604,Đorđe Petrović,2023,Chelsea,465555.0,Djordje Petrovic,CONFIRMED_MANUAL,100.0,Cross-provider player verification,84.61538461538461,23,1986.0,True,True,VALIDATED_MANUAL
+45959,Thomas Kaminski,2023,Luton Town,77757.0,Thomas Kaminski,NAME_EXACT,100.0,,100.0,38,3406.0,True,True,VALIDATED
+581310,David Raya,2023,Arsenal,262749.0,David Raya,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+788134,Dean Henderson,2023,Crystal Palace,258919.0,Dean Henderson,NAME_EXACT,100.0,,100.0,18,1620.0,True,True,VALIDATED
+98427,Sam Johnstone,2023,Crystal Palace,110864.0,Sam Johnstone,NAME_EXACT,100.0,,100.0,20,1797.0,True,True,VALIDATED
+283847,Ivo Grbić,2023,Sheffield United,226073.0,Ivo Grbic,NAME_EXACT,100.0,,100.0,9,772.0,True,True,VALIDATED
+31867,Jason Steele,2023,Brighton & Hove Albion,73564.0,Jason Steele,NAME_EXACT,100.0,,100.0,17,1530.0,True,True,VALIDATED
+138149,Odysseas Vlachodimos,2023,Nottingham Forest,124419.0,Odysseas Vlachodimos,NAME_EXACT,100.0,,100.0,5,450.0,True,True,VALIDATED
+78152,Matz Sels,2023,Nottingham Forest,127202.0,Matz Sels,NAME_EXACT,100.0,,100.0,16,1440.0,True,True,VALIDATED
+839410,Aaron Ramsdale,2023,Arsenal,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,6,540.0,True,True,VALIDATED
+101367,Daniel Bentley,2023,Wolverhampton,136401.0,Daniel Bentley,NAME_EXACT,100.0,,100.0,5,382.0,True,True,VALIDATED
+174135,Loris Karius,2023,Newcastle United,85864.0,Loris Karius,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+581610,Remi Matthews,2023,Crystal Palace,196722.0,Remi Matthews,NAME_EXACT,100.0,,100.0,1,3.0,True,True,VALIDATED
+815202,Ionuț Radu,2023,Bournemouth,303657.0,Ionuț Radu,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+84844,Neto,2024,Arsenal,111819.0,Neto,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+856720,Mark Travers,2024,Bournemouth,357658.0,Mark Travers,NAME_EXACT,100.0,,100.0,5,450.0,True,True,VALIDATED
+1031251,Antonín Kinský,2024,Tottenham Hotspur,725912.0,Antonín Kinský,NAME_EXACT,100.0,,100.0,6,540.0,True,True,VALIDATED
+171919,Mark Flekken,2024,Brentford,125714.0,Mark Flekken,NAME_EXACT,100.0,,100.0,37,3276.0,True,True,VALIDATED
+859896,Brandon Austin,2024,Tottenham Hotspur,428016.0,Brandon Austin,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+138530,Jordan Pickford,2024,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+31867,Jason Steele,2024,Brighton & Hove Albion,73564.0,Jason Steele,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+45502,Alex McCarthy,2024,Southampton,95976.0,Alex McCarthy,NAME_EXACT,100.0,,100.0,5,450.0,True,True,VALIDATED
+232422,Kepa Arrizabalaga,2024,Bournemouth,192279.0,Kepa Arrizabalaga,NAME_EXACT,100.0,,100.0,31,2790.0,True,True,VALIDATED
+78152,Matz Sels,2024,Nottingham Forest,127202.0,Matz Sels,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+839410,Aaron Ramsdale,2024,Southampton,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,30,2700.0,True,True,VALIDATED
+42209,Martin Dúbravka,2024,Newcastle United,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,10,900.0,True,True,VALIDATED
+927359,Vítězslav Jaroš,2024,Liverpool FC,486604.0,Vitezslav Jaros,NAME_EXACT,100.0,,100.0,1,11.0,True,True,VALIDATED
+162653,Nick Pope,2024,Newcastle United,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,28,2520.0,True,True,VALIDATED
+888971,Arijanet Murić,2024,Ipswich Town,371021.0,Arijanet Murić,NAME_EXACT,100.0,,100.0,18,1620.0,True,True,VALIDATED
+19314,Fraser Forster,2024,Tottenham Hotspur,52570.0,Fraser Forster,NAME_EXACT,100.0,,100.0,7,630.0,True,True,VALIDATED
+243609,Alisson,2024,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,28,2509.0,True,True,VALIDATED
+15479,Łukasz Fabiański,2024,West Ham United,29692.0,Lukasz Fabianski,CONFIRMED_MANUAL,100.0,Verified Transfermarkt player ID,96.55172413793103,14,1161.0,True,True,VALIDATED_MANUAL
+553606,Guglielmo Vicario,2024,Tottenham Hotspur,286047.0,Guglielmo Vicario,NAME_EXACT,100.0,,100.0,24,2160.0,True,True,VALIDATED
+158263,Emiliano Martínez,2024,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,37,3195.0,True,True,VALIDATED
+796143,Alex Palmer,2024,Ipswich Town,245625.0,Alex Palmer,NAME_EXACT,100.0,,100.0,13,1170.0,True,True,VALIDATED
+254491,Ederson,2024,Manchester City,238223.0,Ederson,NAME_EXACT,100.0,,100.0,26,2321.0,True,True,VALIDATED
+581310,David Raya,2024,Arsenal,262749.0,David Raya,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+920546,Robert Sánchez,2024,Chelsea,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+103335,Bernd Leno,2024,Fulham,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+856640,Mads Hermansen,2024,Leicester City,400536.0,Mads Hermansen,NAME_EXACT,100.0,,100.0,27,2385.0,True,True,VALIDATED
+101367,Daniel Bentley,2024,Wolverhampton,136401.0,Daniel Bentley,NAME_EXACT,100.0,,100.0,2,180.0,True,True,VALIDATED
+787498,André Onana,2024,Manchester United,234509.0,André Onana,NAME_EXACT,100.0,,100.0,34,3060.0,True,True,VALIDATED
+788134,Dean Henderson,2024,Crystal Palace,258919.0,Dean Henderson,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+827362,Caoimhin Kelleher,2024,Liverpool FC,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,10,900.0,True,True,VALIDATED
+997830,Jakub Stolarczyk,2024,Leicester City,486144.0,Jakub Stolarczyk,NAME_EXACT,100.0,,100.0,10,900.0,True,True,VALIDATED
+125274,Stefan Ortega,2024,Manchester City,85941.0,Stefan Ortega,NAME_EXACT,100.0,,100.0,13,1099.0,True,True,VALIDATED
+994363,Bart Verbruggen,2024,Brighton & Hove Albion,565093.0,Bart Verbruggen,NAME_EXACT,100.0,,100.0,36,3240.0,True,True,VALIDATED
+96531,Alphonse Aréola,2024,West Ham United,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,26,2259.0,True,True,VALIDATED
+98427,Sam Johnstone,2024,Wolverhampton,110864.0,Sam Johnstone,NAME_EXACT,100.0,,100.0,7,630.0,True,True,VALIDATED
+591620,Joe Lumley,2024,Southampton,336367.0,Joe Lumley,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+252669,José Sá,2024,Wolverhampton,249994.0,José Sá,NAME_EXACT,100.0,,100.0,29,2610.0,True,True,VALIDATED
+198038,Christian Walton,2024,Ipswich Town,208379.0,Christian Walton,NAME_EXACT,100.0,,100.0,7,630.0,True,True,VALIDATED
+26025,Robin Olsen,2024,Aston Villa,75458.0,Robin Olsen,NAME_EXACT,100.0,,100.0,4,225.0,True,True,VALIDATED
+962053,Filip Jørgensen,2024,Chelsea,585323.0,Filip Jørgensen,NAME_EXACT,100.0,,100.0,6,540.0,True,True,VALIDATED
+1005959,Hákon Rafn Valdimarsson,2024,Brentford,488935.0,Hákon Valdimarsson,CONFIRMED_MANUAL,100.0,Cross-provider ID verification,89.47368421052632,2,144.0,True,True,VALIDATED_MANUAL
+815890,Altay Bayındır,2024,Manchester United,336077.0,Altay Bayındır,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+197428,Danny Ward,2024,Leicester City,203026.0,Danny Ward,NAME_EXACT,100.0,,100.0,2,135.0,True,True,VALIDATED
+603922,Tom King,2024,Wolverhampton,215810.0,Tom King,NAME_EXACT,100.0,,100.0,1,1.0,True,True,VALIDATED
+1128801,Max Weiss,2025,Burnley,829299.0,Max Weiß,CONFIRMED_MANUAL,100.0,Name/club/season verification,85.71428571428572,3,270.0,True,True,VALIDATED_MANUAL
+980643,James Trafford,2025,Manchester City,566799.0,James Trafford,NAME_EXACT,100.0,,100.0,4,360.0,True,True,VALIDATED
+249859,Walter Benítez,2025,Crystal Palace,296802.0,Walter Benítez,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+125274,Stefan Ortega,2025,Nottingham Forest,85941.0,Stefan Ortega,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+101367,Daniel Bentley,2025,Wolverhampton,136401.0,Daniel Bentley,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+827362,Caoimhin Kelleher,2025,Brentford,340918.0,Caoimhín Kelleher,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+994363,Bart Verbruggen,2025,Brighton & Hove Albion,565093.0,Bart Verbruggen,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+123689,Karl Darlow,2025,Leeds United,99397.0,Karl Darlow,NAME_EXACT,100.0,,100.0,22,1980.0,True,True,VALIDATED
+824509,Gianluigi Donnarumma,2025,Manchester City,315858.0,Gianluigi Donnarumma,NAME_EXACT,100.0,,100.0,34,3060.0,True,True,VALIDATED
+964753,Senne Lammens,2025,Manchester United,503883.0,Senne Lammens,NAME_EXACT,100.0,,100.0,32,2880.0,True,True,VALIDATED
+138530,Jordan Pickford,2025,Everton,130164.0,Jordan Pickford,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+232422,Kepa Arrizabalaga,2025,Arsenal,192279.0,Kepa Arrizabalaga,NAME_EXACT,100.0,,100.0,1,90.0,True,True,VALIDATED
+1099795,Melker Ellborg,2025,Sunderland,605426.0,Melker Ellborg,NAME_EXACT,100.0,,100.0,3,270.0,True,True,VALIDATED
+42209,Martin Dúbravka,2025,Burnley,74960.0,Martin Dúbravka,NAME_EXACT,100.0,,100.0,35,3150.0,True,True,VALIDATED
+1012928,Robin Roefs,2025,Sunderland,646991.0,Robin Roefs,NAME_EXACT,100.0,,100.0,35,3150.0,True,True,VALIDATED
+158263,Emiliano Martínez,2025,Aston Villa,111873.0,Emiliano Martínez,NAME_EXACT,100.0,,100.0,32,2835.0,True,True,VALIDATED
+284417,Freddie Woodman,2025,Liverpool FC,226049.0,Freddie Woodman,NAME_EXACT,100.0,,100.0,3,212.0,True,True,VALIDATED
+788134,Dean Henderson,2025,Crystal Palace,258919.0,Dean Henderson,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+103335,Bernd Leno,2025,Fulham,72476.0,Bernd Leno,NAME_EXACT,100.0,,100.0,38,3420.0,True,True,VALIDATED
+920546,Robert Sánchez,2025,Chelsea,403151.0,Robert Sánchez,NAME_EXACT,100.0,,100.0,35,3041.0,True,True,VALIDATED
+581310,David Raya,2025,Arsenal,262749.0,David Raya,NAME_EXACT,100.0,,100.0,37,3330.0,True,True,VALIDATED
+162653,Nick Pope,2025,Newcastle United,192080.0,Nick Pope,NAME_EXACT,100.0,,100.0,27,2417.0,True,True,VALIDATED
+98427,Sam Johnstone,2025,Wolverhampton,110864.0,Sam Johnstone,NAME_EXACT,100.0,,100.0,12,1080.0,True,True,VALIDATED
+882604,Đorđe Petrović,2025,Bournemouth,465555.0,Djordje Petrovic,CONFIRMED_MANUAL,100.0,Cross-provider player verification,84.61538461538461,38,3420.0,True,True,VALIDATED_MANUAL
+1031251,Antonín Kinský,2025,Tottenham Hotspur,725912.0,Antonín Kinský,NAME_EXACT,100.0,,100.0,7,630.0,True,True,VALIDATED
+553606,Guglielmo Vicario,2025,Tottenham Hotspur,286047.0,Guglielmo Vicario,NAME_EXACT,100.0,,100.0,31,2790.0,True,True,VALIDATED
+252669,José Sá,2025,Wolverhampton,249994.0,José Sá,NAME_EXACT,100.0,,100.0,23,2070.0,True,True,VALIDATED
+243609,Alisson,2025,Liverpool FC,105470.0,Alisson,NAME_EXACT,100.0,,100.0,26,2340.0,True,True,VALIDATED
+96531,Alphonse Aréola,2025,West Ham United,120629.0,Alphonse Areola,NAME_EXACT,100.0,,100.0,20,1800.0,True,True,VALIDATED
+78152,Matz Sels,2025,Nottingham Forest,127202.0,Matz Sels,NAME_EXACT,100.0,,100.0,31,2667.0,True,True,VALIDATED
+856640,Mads Hermansen,2025,West Ham United,400536.0,Mads Hermansen,NAME_EXACT,100.0,,100.0,18,1620.0,True,True,VALIDATED
+962053,Filip Jørgensen,2025,Chelsea,585323.0,Filip Jørgensen,NAME_EXACT,100.0,,100.0,5,378.0,True,True,VALIDATED
+930997,Giorgi Mamardashvili,2025,Liverpool FC,502676.0,Giorgi Mamardashvili,NAME_EXACT,100.0,,100.0,10,868.0,True,True,VALIDATED
+839410,Aaron Ramsdale,2025,Newcastle United,427568.0,Aaron Ramsdale,NAME_EXACT,100.0,,100.0,12,1003.0,True,True,VALIDATED
+815890,Altay Bayındır,2025,Manchester United,336077.0,Altay Bayındır,NAME_EXACT,100.0,,100.0,6,540.0,True,True,VALIDATED
+871290,Lucas Perri,2025,Leeds United,352041.0,Lucas Perri,NAME_EXACT,100.0,,100.0,16,1440.0,True,True,VALIDATED
+100390,Marco Bizot,2025,Aston Villa,124884.0,Marco Bizot,NAME_EXACT,100.0,,100.0,7,585.0,True,True,VALIDATED
+227946,Angus Gunn,2025,Nottingham Forest,201574.0,Angus Gunn,NAME_EXACT,100.0,,100.0,1,45.0,True,True,VALIDATED
+840103,John Victor,2025,Nottingham Forest,432914.0,John Victor,NAME_EXACT,100.0,,100.0,5,438.0,True,True,VALIDATED
+1005959,Hákon Rafn Valdimarsson,2025,Brentford,488935.0,Hákon Valdimarsson,CONFIRMED_MANUAL,100.0,Cross-provider ID verification,89.47368421052632,1,90.0,True,True,VALIDATED_MANUAL

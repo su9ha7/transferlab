@@ -1,0 +1,23 @@
+# --- Raw data (large, third-party; rebuild locally - see README "Data") ---
+data/raw/
+*.duckdb
+*.zip
+
+# Large derived identity-mapping files (27 MB each, rebuilt from data/raw/reep)
+mappings/*.csv
+
+# Local clutter
+_to_delete/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit local secrets
+.streamlit/secrets.toml

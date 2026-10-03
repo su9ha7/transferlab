@@ -1,0 +1,14 @@
+FINAL TRANSFER VALUE MODEL
+==========================
+
+Features: 46
+Model: Random Forest
+Target: log(next/current market value)
+Training: 2020-2023
+Test: 2024
+Model MAE: €7,032,514.18
+Baseline MAE: €8,590,746.27
+MAE improvement: 18.14%
+Model RMSE: €10,808,897.99
+Baseline RMSE: €12,436,115.56
+RMSE improvement: 13.08%
