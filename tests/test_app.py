@@ -85,7 +85,7 @@ def test_ranges_never_called_confidence_intervals():
             assert "not" in text[max(0, m.start() - 25):m.start()], f"{f.name}: '{text[m.start()-40:m.end()]}'"
 
 
-@pytest.mark.parametrize("page", ["price_tags", "live", "forecast", "performance", "errors", "method"])
+@pytest.mark.parametrize("page", ["price_tags", "live", "how", "forecast", "performance", "errors", "method"])
 def test_pages_render_without_errors(page, tmp_path):
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest

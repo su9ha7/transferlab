@@ -1,10 +1,16 @@
-# TransferLab: Football Player Market-Value Forecasting
+# TransferLab: Which Premier League Players Are Worth Their Price Tag?
+
+TransferLab prices every current Premier League player twice: once as the market would, and once from his performances alone. The gap shows what his stats cannot explain. It re-prices everyone weekly and keeps a dated record, so the gaps can be checked against later Transfermarkt updates.
+
+![Worth the price tag?](docs/screenshots/price_tags.png)
+
+The live model is described in [section 12](#12-live-prices-and-europe-percentiles-202627). Sections 1 to 11 describe the original season-ahead model it grew from.
+
+## The original model
 
 TransferLab forecasts a Premier League player's **next-season Transfermarkt market value** from their current value, age, playing time, position-specific per-90 statistics and recent market-value history. It uses a Random Forest trained on chronologically ordered player-seasons.
 
 **Final held-out result (2024 season, evaluated once):** MAE **€7.05M** vs **€8.59M** for a no-change baseline, a **17.9%** improvement over 335 players. Rolling validation 2021–2023: MAE €6.26M, **11.8%** better than the baseline. An earlier model had also been scored on 2024 before the final feature set was chosen; see [Evaluation integrity](#7-evaluation-integrity).
-
-An interactive Streamlit dashboard (`app.py`) shows every out-of-sample forecast next to what actually happened.
 
 ---
 
@@ -227,10 +233,11 @@ The dashboard reads only the committed files in `data/app/` (built from the fina
 
 | Page | Shows |
 |---|---|
-| Player forecast | any player-season 2021–2024: the forecast, its 80%/90% empirical range, the actual outcome, the valuation history, per-90 percentiles and market momentum |
-| Model performance | final-test and validation metrics, MAE by season vs the naive baseline, forecast vs actual, range coverage on 2024 |
-| Error analysis | error and range coverage by age, value and position; distribution of actual ÷ forecast; largest misses |
-| Methodology | target, temporal validation, leakage prevention, evaluation integrity, limitations |
+| Worth the price tag? | stats price against market value for every regular player, the biggest gaps both ways, and the record of past gaps |
+| Players now | any current player: predicted price, forecast, stats price, availability and Europe percentiles |
+| How it works | data, method, accuracy, limits and how the project started |
+
+The pages of the original season-ahead model (`forecast.py`, `performance.py`, `errors.py`, `method.py` in `transferlab_app/views/`) are kept and tested but no longer in the menu. To show one, add it to `pages` in `app.py`.
 
 **Deploy to Streamlit Community Cloud**
 
@@ -242,11 +249,9 @@ The dashboard reads only the committed files in `data/app/` (built from the fina
 
 ## 15. Screenshots
 
-| Player forecast | Model performance |
+| Worth the price tag? | Players now |
 |---|---|
-| ![Player forecast](docs/screenshots/forecast.png) | ![Model performance](docs/screenshots/performance.png) |
-| **Error analysis** | **Methodology** |
-| ![Error analysis](docs/screenshots/errors.png) | ![Methodology](docs/screenshots/methodology.png) |
+| ![Worth the price tag?](docs/screenshots/price_tags.png) | ![Players now](docs/screenshots/players.png) |
 
 ## Repository layout
 
