@@ -1,0 +1,229 @@
+"""Shared data loading, formatting and visual theme for the TransferLab dashboard.
+
+The app only READS finalized outputs in data/app/ (built by scripts/build_app_data.py).
+It never trains or runs the model.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+import plotly.io as pio
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parents[1]
+APP_DATA = ROOT / "data" / "app"
+
+# ------------------------------------------------------------------ palette (validated: blue/orange pass CVD checks)
+INK = "#16213A"
+INK_2 = "#4A5468"
+MUTED = "#7B8394"
+GRID = "#E3E6EC"
+SURFACE = "#FFFFFF"
+PAGE = "#F6F7F9"
+FORECAST = "#2A78D6"      # model forecast
+BAND_80 = "#86B6EF"       # 80% empirical range
+BAND_90 = "#CDE2FB"       # 90% empirical range
+ACTUAL = "#EB6834"        # what actually happened
+NAIVE = "#9AA1AD"         # naive baseline (next = current)
+GOOD = "#0CA30C"          # status: better than naive (always with icon + label)
+CRITICAL = "#D03B3B"      # status: worse than naive (always with icon + label)
+
+POSITIONS = ["Attack", "Midfield", "Defender", "Goalkeeper"]
+AGE_BANDS = ["<20", "20-22", "23-25", "26-29", "30+"]
+VALUE_BANDS = ["<€1M", "€1-5M", "€5-10M", "€10-25M", "€25-50M", "€50M+"]
+
+STAT_LABELS = {
+    "expected_goals_per_90": "Expected goals",
+    "expected_assists_per_90": "Expected assists",
+    "attack_shots_per_90": "Shots",
+    "attack_shots_on_target_per_90": "Shots on target",
+    "attack_touches_box_per_90": "Touches in opposition box",
+    "attack_successful_dribbles_per_90": "Successful dribbles",
+    "midfield_key_passes_per_90": "Key passes",
+    "midfield_through_balls_per_90": "Through balls",
+    "midfield_passes_per_90": "Successful short passes",
+    "midfield_recoveries_per_90": "Ball recoveries",
+    "midfield_tackles_won_per_90": "Tackles won",
+    "midfield_ground_duels_won_per_90": "Ground duels won",
+    "defender_tackles_won_per_90": "Tackles won",
+    "defender_interceptions_per_90": "Interceptions",
+    "defender_clearances_per_90": "Clearances",
+    "defender_aerial_duels_won_per_90": "Aerial duels won",
+    "defender_ground_duels_won_per_90": "Ground duels won",
+    "defender_passes_per_90": "Successful short passes",
+    "goalkeeper_saves_per_90": "Saves",
+    "goalkeeper_goals_prevented_per_90": "Goals prevented",
+    "goalkeeper_clean_sheet_pct": "Clean-sheet rate (%)",
+    "goalkeeper_high_claims_per_90": "High claims",
+    "goalkeeper_long_ball_accuracy": "Long-ball accuracy (%)",
+}
+POSITION_STATS = {
+    "Attack": ["expected_goals_per_90", "expected_assists_per_90", "attack_shots_per_90",
+               "attack_shots_on_target_per_90", "attack_touches_box_per_90", "attack_successful_dribbles_per_90"],
+    "Midfield": ["expected_goals_per_90", "expected_assists_per_90", "midfield_key_passes_per_90",
+                 "midfield_through_balls_per_90", "midfield_passes_per_90", "midfield_recoveries_per_90",
+                 "midfield_tackles_won_per_90", "midfield_ground_duels_won_per_90"],
+    "Defender": ["defender_tackles_won_per_90", "defender_interceptions_per_90", "defender_clearances_per_90",
+                 "defender_aerial_duels_won_per_90", "defender_ground_duels_won_per_90", "defender_passes_per_90",
+                 "expected_assists_per_90"],
+    "Goalkeeper": ["goalkeeper_saves_per_90", "goalkeeper_goals_prevented_per_90", "goalkeeper_clean_sheet_pct",
+                   "goalkeeper_high_claims_per_90", "goalkeeper_long_ball_accuracy"],
+}
+
+
+# ------------------------------------------------------------------ data
+@st.cache_data(show_spinner=False)
+def load_forecasts() -> pd.DataFrame:
+    df = pd.read_csv(APP_DATA / "forecasts.csv")
+    df["age_band"] = pd.cut(df["age"], [0, 20, 23, 26, 30, 99], right=False, labels=AGE_BANDS)
+    df["value_band"] = pd.cut(df["current_market_value_eur"], [0, 1e6, 5e6, 10e6, 25e6, 50e6, 1e13],
+                              right=False, labels=VALUE_BANDS)
+    df["log_ratio"] = np.log(df["actual_next_market_value_eur"] / df["predicted_next_market_value_eur"])
+    df["beats_naive"] = df["abs_error"] < df["naive_abs_error"]
+    return df
+
+
+@st.cache_data(show_spinner=False)
+def load_history() -> pd.DataFrame:
+    h = pd.read_csv(APP_DATA / "valuation_history.csv", parse_dates=["date"])
+    return h
+
+
+@st.cache_data(show_spinner=False)
+def load_metrics() -> dict:
+    return json.loads((APP_DATA / "metrics.json").read_text(encoding="utf-8"))
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live():
+    return pd.read_csv(APP_DATA / "live_players.csv")
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live_percentiles():
+    return pd.read_csv(APP_DATA / "live_percentiles.csv")
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live_metrics():
+    return json.loads((APP_DATA / "live_metrics.json").read_text(encoding="utf-8"))
+
+
+# ------------------------------------------------------------------ season language
+def season_label(season: int) -> str:
+    return f"{season}/{str(season + 1)[-2:]}"
+
+
+def target_label(season: int) -> str:
+    """The forecast target: last valuation in the season after `season`."""
+    return f"end of {season + 1}/{str(season + 2)[-2:]}"
+
+
+def snapshot_date(season: int) -> pd.Timestamp:
+    return pd.Timestamp(year=season + 1, month=7, day=31)
+
+
+def target_date(season: int) -> pd.Timestamp:
+    return pd.Timestamp(year=season + 2, month=7, day=31)
+
+
+# ------------------------------------------------------------------ formatting
+def eur(x: float, digits: int = 1) -> str:
+    if x is None or (isinstance(x, float) and np.isnan(x)):
+        return "–"
+    a = abs(x)
+    if a >= 1e6:
+        s = f"€{a / 1e6:.{digits}f}M"
+    elif a >= 1e3:
+        s = f"€{a / 1e3:.0f}K"
+    else:
+        s = f"€{a:,.0f}"
+    return ("−" if x < 0 else "") + s
+
+
+def pct(x: float, digits: int = 1, signed: bool = False) -> str:
+    if x is None or (isinstance(x, float) and np.isnan(x)):
+        return "–"
+    return f"{x:+.{digits}f}%" if signed else f"{x:.{digits}f}%"
+
+
+# ------------------------------------------------------------------ theme
+_CSS = f"""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap');
+html, body, [class*="css"], .stMarkdown, p, li, label, input, textarea, select, button {{
+  font-family: 'Public Sans', system-ui, sans-serif;
+}}
+h1, h2, h3, h4, .tl-display {{
+  font-family: 'Barlow Semi Condensed', 'Public Sans', sans-serif !important;
+  color: {INK}; letter-spacing: 0.005em;
+}}
+h1 {{ font-weight: 700 !important; }}
+h2, h3 {{ font-weight: 600 !important; }}
+.block-container {{ padding-top: 2.2rem; max-width: 1240px; }}
+[data-testid="stMetricValue"] {{
+  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; color: {INK};
+  font-variant-numeric: tabular-nums;
+}}
+[data-testid="stMetricLabel"] p {{ color: {INK_2}; font-size: 0.86rem; }}
+.tl-sub {{ color: {INK_2}; font-size: 1.02rem; max-width: 72ch; margin-top: -0.4rem; }}
+.tl-muted {{ color: {MUTED}; font-size: 0.86rem; }}
+.tl-hero-label {{ color: {INK_2}; font-size: 0.95rem; margin-bottom: 0.1rem; }}
+.tl-hero-number {{
+  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 4.6rem; line-height: 1.02;
+  margin: 0.15rem 0 0.35rem !important;
+  color: {FORECAST}; font-variant-numeric: tabular-nums; margin: 0;
+}}
+.tl-hero-range {{
+  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 1.3rem; color: {INK};
+  font-variant-numeric: tabular-nums;
+}}
+.tl-chip {{
+  display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.18rem 0.6rem; border-radius: 999px;
+  font-size: 0.84rem; font-weight: 600; border: 1px solid {GRID}; background: {SURFACE}; color: {INK};
+}}
+.tl-chip .dot {{ width: 0.55rem; height: 0.55rem; border-radius: 50%; display: inline-block; }}
+.tl-note {{
+  border-left: 3px solid {BAND_80}; padding: 0.55rem 0.9rem; background: {SURFACE}; color: {INK_2};
+  font-size: 0.97rem; line-height: 1.55; border-radius: 0 6px 6px 0;
+}}
+.tl-step {{ display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.6rem; margin-bottom: 0.9rem; }}
+.tl-step .n {{
+  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 1.6rem; color: {FORECAST};
+  line-height: 1.1;
+}}
+.tl-step .t {{ font-weight: 600; color: {INK}; }}
+.tl-step .d {{ color: {INK_2}; font-size: 0.92rem; }}
+@media (prefers-reduced-motion: reduce) {{ * {{ transition: none !important; animation: none !important; }} }}
+</style>
+"""
+
+
+def apply_theme() -> None:
+    st.markdown(_CSS, unsafe_allow_html=True)
+    tmpl = go.layout.Template()
+    tmpl.layout = go.Layout(
+        font=dict(family="Public Sans, system-ui, sans-serif", size=13, color=INK_2),
+        title=dict(font=dict(family="Barlow Semi Condensed, sans-serif", size=18, color=INK)),
+        paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+        colorway=[FORECAST, ACTUAL, NAIVE],
+        xaxis=dict(gridcolor=GRID, zeroline=False, linecolor=GRID, ticks="", tickfont=dict(color=MUTED)),
+        yaxis=dict(gridcolor=GRID, zeroline=False, linecolor=GRID, ticks="", tickfont=dict(color=MUTED)),
+        hoverlabel=dict(bgcolor=SURFACE, bordercolor=GRID, font=dict(color=INK, family="Public Sans")),
+        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0, font=dict(color=INK_2)),
+        margin=dict(l=10, r=10, t=40, b=10),
+        bargap=0.28, bargroupgap=0.08,
+    )
+    pio.templates["transferlab"] = tmpl
+    pio.templates.default = "transferlab"
+
+
+def chip(text: str, color: str) -> str:
+    return f'<span class="tl-chip"><span class="dot" style="background:{color}"></span>{text}</span>'
+
+
+PLOT_CONFIG = {"displaylogo": False, "modeBarButtonsToRemove": ["lasso2d", "select2d", "autoScale2d"]}
