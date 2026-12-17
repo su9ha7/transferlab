@@ -25,6 +25,51 @@ def test_app_data_matches_final_results():
     assert (fc.range90_low <= fc.range80_low + 1e-6).all() and (fc.range80_high <= fc.range90_high + 1e-6).all()
 
 
+def test_live_prices_are_complete_and_sane():
+    d = pd.read_csv(APP / "live_players.csv")
+    p = pd.read_csv(APP / "live_percentiles.csv")
+    m = json.loads((APP / "live_metrics.json").read_text(encoding="utf-8"))
+    assert len(d) == m["players"] and d.team.nunique() == 20 and d.groupby("team").size().min() >= 15
+    assert not d.player_id.duplicated().any() and d[["name", "role", "price_now", "price_end"]].notna().all().all()
+    assert (d.price_low <= d.price_now).all() and (d.price_now <= d.price_high).all()
+    assert p.percentile.between(0, 100).all() and set(p.player_id) <= set(d.player_id)
+    # Catch broken data only. A bad week for the model must still be published, so it is not a test failure.
+    assert m["test_price"]["mae"] < 3 * m["test_old_value"]["mae"]
+    v = d[d.tm_value.notna()]
+    assert 0.85 < v.price_now.sum() / v.tm_value.sum() < 1.15
+
+
+def test_missed_games_are_explained():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import update_live as u
+    gw = pd.DataFrame([(p, f"2026-11-{d:02d}T15:00:00Z", m) for p, mins in [(1, [90, 0, 0]), (2, [90, 0, 0]), (3, [0, 0, 90])]
+                       for d, m in zip((1, 8, 15), mins)], columns=["element", "kickoff_time", "minutes"])
+    log = pd.DataFrame({"taken_at": [f"2026-{d}T08:00:00Z" for d in ("10-31", "11-07", "11-14")],
+                        "unavailable": ["3:s", "1:i", "1:i"]})
+    m = u.missed_games(gw, log, "2026-11-30T00:00:00Z")
+    assert m.loc[1, ["games_played", "games_out", "games_unused"]].tolist() == [1, 2, 0]      # injured
+    assert m.loc[2, ["games_played", "games_out", "games_unused"]].tolist() == [1, 0, 2]      # benched
+    assert m.loc[3, ["games_played", "games_out", "games_unused"]].tolist() == [1, 1, 1]      # suspended, then benched
+    assert m["out_now"].to_dict() == {1: 1, 2: 0, 3: 0}
+
+
+def test_track_record_compares_saved_gaps_with_the_next_update():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import update_live as u
+    row = {"name": "x", "team": "y", "minutes": 900, "price_now": 12e6, "tm_value": 10e6}
+    h = pd.DataFrame([{**row, "saved_on": day, "update_date": "2026-10-14", "player_id": p, "price_stats": s}
+                      for day, flip in (("2026-12-16", 1), ("2026-12-23", -1))
+                      for p, s in ((1, 10e6 + flip * 5e6), (2, 10e6 - flip * 5e6), (3, 10e6))])
+    new = pd.Series({1: 14e6, 2: 8e6, 3: 10e6})
+    assert u.track_record(h, new, "2026-10-14") == []                       # no new update yet
+    r = u.track_record(h, new, "2026-12-30")[0]
+    assert r["saved_on"] == "2026-12-16"                                    # the earliest list is the one judged
+    assert r["groups"]["stats_above"] == {"players": 1, "rose_pct": 100.0, "fell_pct": 0.0, "average_change_pct": 40.0}
+    assert r["groups"]["stats_below"]["fell_pct"] == 100 and r["groups"]["in_line"]["average_change_pct"] == 0
+
+
 def test_app_uses_season_positions():
     fc = pd.read_csv(APP / "forecasts.csv")
     ds = pd.read_csv(ROOT / "data" / "processed" / "market_acceleration_features_2020_2024_season_position.csv")
@@ -40,7 +85,7 @@ def test_ranges_never_called_confidence_intervals():
             assert "not" in text[max(0, m.start() - 25):m.start()], f"{f.name}: '{text[m.start()-40:m.end()]}'"
 
 
-@pytest.mark.parametrize("page", ["forecast", "performance", "errors", "method"])
+@pytest.mark.parametrize("page", ["price_tags", "live", "forecast", "performance", "errors", "method"])
 def test_pages_render_without_errors(page, tmp_path):
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest

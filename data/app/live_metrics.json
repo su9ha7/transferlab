@@ -1,0 +1,99 @@
+{
+  "value_date": "2026-10-14",
+  "update_date": "2026-10-14",
+  "last_match": "2026-12-14",
+  "players": 577,
+  "test_price": {
+    "players": 529,
+    "mae": 2424401.319471446,
+    "median_miss_pct": 6.94606572228557,
+    "within_10_pct": 62.948960302457465,
+    "within_20_pct": 85.63327032136105,
+    "within_30_pct": 94.1398865784499
+  },
+  "test_old_value": {
+    "players": 529,
+    "mae": 2862570.888468809,
+    "median_miss_pct": 0.0,
+    "within_10_pct": 56.52173913043478,
+    "within_20_pct": 78.0718336483932,
+    "within_30_pct": 88.09073724007561
+  },
+  "test_price_moved": {
+    "players": 254,
+    "mae": 3234281.144212379,
+    "median_miss_pct": 10.485539743825436,
+    "within_10_pct": 48.818897637795274,
+    "within_20_pct": 76.77165354330708,
+    "within_30_pct": 90.15748031496062
+  },
+  "test_old_value_moved": {
+    "players": 254,
+    "mae": 5961811.023622047,
+    "median_miss_pct": 20.0,
+    "within_10_pct": 9.448818897637794,
+    "within_20_pct": 54.330708661417326,
+    "within_30_pct": 75.19685039370079
+  },
+  "test_no_earlier_value": {
+    "players": 531,
+    "mae": 6584581.113934248,
+    "median_miss_pct": 23.578662771868807,
+    "within_10_pct": 26.17702448210923,
+    "within_20_pct": 45.38606403013183,
+    "within_30_pct": 60.8286252354049
+  },
+  "test_stats_only": {
+    "players": 531,
+    "mae": 7071787.076688196,
+    "median_miss_pct": 25.18861796431457,
+    "within_10_pct": 20.527306967984934,
+    "within_20_pct": 42.749529190207156,
+    "within_30_pct": 56.873822975517896
+  },
+  "test_stats_only_stars": {
+    "share_of_real_value_pct": 85.17215715850726,
+    "players": 57,
+    "mae": 20115177.901261974,
+    "median_miss_pct": 20.738670436067768,
+    "within_10_pct": 22.807017543859647,
+    "within_20_pct": 47.368421052631575,
+    "within_30_pct": 61.40350877192983
+  },
+  "test_end_of_season": {
+    "rows": 1459,
+    "by_season": {
+      "2023": {
+        "mae": 4294871.909021654,
+        "no_change_mae": 4624182.242990654
+      },
+      "2024": {
+        "mae": 5090174.913001904,
+        "no_change_mae": 6119780.793319415
+      },
+      "2025": {
+        "mae": 4349167.513306738,
+        "no_change_mae": 5568478.260869565
+      }
+    },
+    "mae": 4576517.770894105,
+    "no_change_mae": 5472464.016449623,
+    "median_miss_pct": 18.119008935916106
+  },
+  "rated_players": 276,
+  "test_stats_only_injured": {
+    "share_of_real_value_pct": 89.83804003878006,
+    "players": 83,
+    "mae": 6965870.721110207,
+    "median_miss_pct": 26.460030097318267,
+    "within_10_pct": 19.27710843373494,
+    "within_20_pct": 40.963855421686745,
+    "within_30_pct": 56.62650602409639
+  },
+  "track_record": [],
+  "saved_lists": {
+    "count": 1,
+    "first": "2026-12-16",
+    "latest": "2026-12-16"
+  }
+}

@@ -1,0 +1,2099 @@
+player_id,metric,label,value,percentile,peers,compared_with
+1,saves_pct,Save rate (%),72.73,77.3,110,this season
+1,goals_prevented,Goals prevented,0.05,65.5,113,2025/26
+1,conceded,Goals conceded,0.812,92.7,110,this season
+1,clean_sheets,Clean-sheet rate (%),46.667,95.0,110,this season
+8,xa,Expected assists,0.097,52.6,251,2025/26
+8,chances,Chances created,0.954,46.2,251,2025/26
+8,final_third,Final-third passes completed,10.405,75.3,251,2025/26
+8,passes,Passes completed,27.052,32.3,251,2025/26
+8,tackles,Tackles,1.301,12.4,251,2025/26
+8,interceptions,Interceptions,0.867,40.2,251,2025/26
+8,ground_duels,Ground duels won,1.734,2.4,251,2025/26
+8,aerials,Aerial duels won,2.775,98.8,251,2025/26
+4,aerials,Aerial duels won,2.067,48.9,313,2025/26
+4,clearances,Clearances,5.267,48.2,313,2025/26
+4,blocks,Blocks,1.067,88.8,313,2025/26
+4,interceptions,Interceptions,0.8,17.6,313,2025/26
+4,tackles,Tackles,1.067,18.5,313,2025/26
+4,recoveries,Ball recoveries,3.067,29.7,313,2025/26
+4,passes,Passes completed,52.2,65.5,313,2025/26
+4,final_third,Final-third passes completed,7.4,80.8,313,2025/26
+5,xa,Expected assists,0.104,57.0,251,2025/26
+5,chances,Chances created,0.992,51.4,251,2025/26
+5,final_third,Final-third passes completed,11.906,83.7,251,2025/26
+5,passes,Passes completed,32.173,52.6,251,2025/26
+5,tackles,Tackles,1.559,24.7,251,2025/26
+5,interceptions,Interceptions,1.134,67.3,251,2025/26
+5,ground_duels,Ground duels won,3.26,45.8,251,2025/26
+5,aerials,Aerial duels won,1.701,91.6,251,2025/26
+31,aerials,Aerial duels won,2.428,64.9,313,2025/26
+31,clearances,Clearances,4.136,24.3,313,2025/26
+31,blocks,Blocks,0.719,50.5,313,2025/26
+31,interceptions,Interceptions,1.259,66.8,313,2025/26
+31,tackles,Tackles,1.888,79.6,313,2025/26
+31,recoveries,Ball recoveries,4.046,71.9,313,2025/26
+31,passes,Passes completed,50.979,63.3,313,2025/26
+31,final_third,Final-third passes completed,2.787,15.3,313,2025/26
+10,xa,Expected assists,0.178,87.6,251,2025/26
+10,chances,Chances created,1.051,54.2,251,2025/26
+10,final_third,Final-third passes completed,17.08,97.6,251,2025/26
+10,passes,Passes completed,40.861,81.3,251,2025/26
+10,tackles,Tackles,1.839,48.6,251,2025/26
+10,interceptions,Interceptions,0.788,35.1,251,2025/26
+10,ground_duels,Ground duels won,3.153,42.2,251,2025/26
+10,aerials,Aerial duels won,1.577,88.4,251,2025/26
+452,passes,Passes completed,52.202,86.4,345,2025/26
+452,final_third,Final-third passes completed,14.289,86.4,345,2025/26
+452,chances,Chances created,0.922,46.1,345,2025/26
+452,xa,Expected assists,0.086,56.2,345,2025/26
+452,tackles,Tackles,1.844,45.5,345,2025/26
+452,interceptions,Interceptions,0.576,16.5,345,2025/26
+452,recoveries,Ball recoveries,5.416,79.4,345,2025/26
+452,ground_duels,Ground duels won,5.531,92.8,345,2025/26
+14,goals,Goals,0.345,74.8,268,this season
+14,xg,Expected goals,0.282,74.0,296,2025/26
+14,shots_on_target,Shots on target,0.864,60.4,268,this season
+14,assists,Assists,0.0,12.5,268,this season
+14,xa,Expected assists,0.111,24.7,296,2025/26
+14,chances,Chances created,1.036,14.5,296,2025/26
+14,final_third,Final-third passes completed,12.61,71.3,296,2025/26
+14,ground_duels,Ground duels won,5.182,79.4,296,2025/26
+7,passes,Passes completed,62.376,93.9,345,2025/26
+7,final_third,Final-third passes completed,16.752,91.9,345,2025/26
+7,chances,Chances created,0.713,31.3,345,2025/26
+7,xa,Expected assists,0.122,72.2,345,2025/26
+7,tackles,Tackles,1.604,29.3,345,2025/26
+7,interceptions,Interceptions,0.535,12.8,345,2025/26
+7,recoveries,Ball recoveries,3.208,8.1,345,2025/26
+7,ground_duels,Ground duels won,4.99,89.0,345,2025/26
+16,goals,Goals,0.22,53.7,268,this season
+16,xg,Expected goals,0.184,45.9,296,2025/26
+16,shots_on_target,Shots on target,0.769,50.7,268,this season
+16,assists,Assists,0.0,12.5,268,this season
+16,xa,Expected assists,0.234,85.1,296,2025/26
+16,chances,Chances created,2.418,87.2,296,2025/26
+16,final_third,Final-third passes completed,16.484,90.2,296,2025/26
+16,ground_duels,Ground duels won,5.385,81.4,296,2025/26
+13,passes,Passes completed,64.663,94.2,345,2025/26
+13,final_third,Final-third passes completed,20.302,96.8,345,2025/26
+13,chances,Chances created,1.838,88.1,345,2025/26
+13,xa,Expected assists,0.257,98.8,345,2025/26
+13,tackles,Tackles,1.279,14.5,345,2025/26
+13,interceptions,Interceptions,0.959,55.1,345,2025/26
+13,recoveries,Ball recoveries,4.396,42.6,345,2025/26
+13,ground_duels,Ground duels won,2.478,9.9,345,2025/26
+12,goals,Goals,0.452,90.3,268,this season
+12,xg,Expected goals,0.545,98.6,296,2025/26
+12,shots_on_target,Shots on target,1.505,93.7,268,this season
+12,assists,Assists,0.0,12.5,268,this season
+12,xa,Expected assists,0.18,63.9,296,2025/26
+12,chances,Chances created,1.505,44.6,296,2025/26
+12,final_third,Final-third passes completed,15.351,87.2,296,2025/26
+12,ground_duels,Ground duels won,6.02,90.9,296,2025/26
+557,goals,Goals,0.0,9.9,268,this season
+557,xg,Expected goals,0.141,30.4,296,2025/26
+557,shots_on_target,Shots on target,0.784,52.2,268,this season
+557,assists,Assists,0.261,66.8,268,this season
+557,xa,Expected assists,0.214,77.0,296,2025/26
+557,chances,Chances created,1.959,69.9,296,2025/26
+557,final_third,Final-third passes completed,13.324,75.7,296,2025/26
+557,ground_duels,Ground duels won,3.396,28.9,296,2025/26
+15,goals,Goals,0.369,81.0,268,this season
+15,xg,Expected goals,0.272,72.6,296,2025/26
+15,shots_on_target,Shots on target,0.739,47.8,268,this season
+15,assists,Assists,0.074,25.4,268,this season
+15,xa,Expected assists,0.269,90.9,296,2025/26
+15,chances,Chances created,2.291,81.8,296,2025/26
+15,final_third,Final-third passes completed,23.35,99.3,296,2025/26
+15,ground_duels,Ground duels won,2.512,9.5,296,2025/26
+26,goals,Goals,0.423,51.0,147,this season
+26,xg,Expected goals,0.365,47.8,186,2025/26
+26,shots_on_target,Shots on target,0.847,29.3,147,this season
+26,assists,Assists,0.085,36.1,147,this season
+26,xa,Expected assists,0.071,47.3,186,2025/26
+26,chances,Chances created,0.508,9.1,186,2025/26
+26,aerials,Aerial duels won,2.709,72.0,186,2025/26
+597,saves_pct,Save rate (%),68.33,53.6,110,this season
+597,goals_prevented,Goals prevented,0.116,77.9,113,2025/26
+597,conceded,Goals conceded,1.357,64.5,110,this season
+597,clean_sheets,Clean-sheet rate (%),28.571,57.7,110,this season
+32,xa,Expected assists,0.079,42.2,251,2025/26
+32,chances,Chances created,0.531,13.9,251,2025/26
+32,final_third,Final-third passes completed,9.976,72.5,251,2025/26
+32,passes,Passes completed,34.281,63.3,251,2025/26
+32,tackles,Tackles,3.608,98.0,251,2025/26
+32,interceptions,Interceptions,0.425,7.6,251,2025/26
+32,ground_duels,Ground duels won,5.2,93.2,251,2025/26
+32,aerials,Aerial duels won,0.425,12.0,251,2025/26
+630,aerials,Aerial duels won,2.474,67.7,313,2025/26
+630,clearances,Clearances,2.854,2.6,313,2025/26
+630,blocks,Blocks,0.19,0.6,313,2025/26
+630,interceptions,Interceptions,0.951,35.5,313,2025/26
+630,tackles,Tackles,1.142,23.3,313,2025/26
+630,recoveries,Ball recoveries,5.137,93.9,313,2025/26
+630,passes,Passes completed,59.175,80.8,313,2025/26
+630,final_third,Final-third passes completed,11.036,93.6,313,2025/26
+37,aerials,Aerial duels won,1.32,14.4,313,2025/26
+37,clearances,Clearances,5.648,60.1,313,2025/26
+37,blocks,Blocks,0.587,31.0,313,2025/26
+37,interceptions,Interceptions,0.733,14.4,313,2025/26
+37,tackles,Tackles,0.367,0.3,313,2025/26
+37,recoveries,Ball recoveries,2.494,7.0,313,2025/26
+37,passes,Passes completed,54.792,71.2,313,2025/26
+37,final_third,Final-third passes completed,4.694,50.5,313,2025/26
+36,xa,Expected assists,0.07,32.3,251,2025/26
+36,chances,Chances created,0.771,31.1,251,2025/26
+36,final_third,Final-third passes completed,11.914,83.7,251,2025/26
+36,passes,Passes completed,32.4,52.6,251,2025/26
+36,tackles,Tackles,3.0,95.6,251,2025/26
+36,interceptions,Interceptions,1.2,73.3,251,2025/26
+36,ground_duels,Ground duels won,4.029,73.3,251,2025/26
+36,aerials,Aerial duels won,0.429,12.0,251,2025/26
+33,aerials,Aerial duels won,2.442,65.5,313,2025/26
+33,clearances,Clearances,6.453,81.5,313,2025/26
+33,blocks,Blocks,0.872,71.6,313,2025/26
+33,interceptions,Interceptions,0.349,1.0,313,2025/26
+33,tackles,Tackles,0.698,3.5,313,2025/26
+33,recoveries,Ball recoveries,3.488,50.8,313,2025/26
+33,passes,Passes completed,43.953,39.9,313,2025/26
+33,final_third,Final-third passes completed,4.535,49.2,313,2025/26
+34,aerials,Aerial duels won,0.319,0.0,313,2025/26
+34,clearances,Clearances,4.144,24.3,313,2025/26
+34,blocks,Blocks,0.531,24.0,313,2025/26
+34,interceptions,Interceptions,0.85,23.3,313,2025/26
+34,tackles,Tackles,0.213,0.0,313,2025/26
+34,recoveries,Ball recoveries,3.719,60.7,313,2025/26
+34,passes,Passes completed,61.842,86.3,313,2025/26
+34,final_third,Final-third passes completed,8.713,86.9,313,2025/26
+52,goals,Goals,0.908,98.5,268,this season
+52,xg,Expected goals,0.256,67.2,296,2025/26
+52,shots_on_target,Shots on target,1.21,83.2,268,this season
+52,assists,Assists,0.0,12.5,268,this season
+52,xa,Expected assists,0.032,0.7,296,2025/26
+52,chances,Chances created,1.361,34.5,296,2025/26
+52,final_third,Final-third passes completed,8.773,35.1,296,2025/26
+52,ground_duels,Ground duels won,4.084,55.7,296,2025/26
+41,goals,Goals,0.11,26.9,268,this season
+41,xg,Expected goals,0.238,63.2,296,2025/26
+41,shots_on_target,Shots on target,0.441,25.4,268,this season
+41,assists,Assists,0.22,62.7,268,this season
+41,xa,Expected assists,0.196,70.9,296,2025/26
+41,chances,Chances created,1.652,54.1,296,2025/26
+41,final_third,Final-third passes completed,11.457,62.8,296,2025/26
+41,ground_duels,Ground duels won,5.288,80.1,296,2025/26
+54,passes,Passes completed,39.03,57.7,345,2025/26
+54,final_third,Final-third passes completed,9.244,51.9,345,2025/26
+54,chances,Chances created,0.642,25.2,345,2025/26
+54,xa,Expected assists,0.053,25.8,345,2025/26
+54,tackles,Tackles,3.466,96.8,345,2025/26
+54,interceptions,Interceptions,0.77,34.8,345,2025/26
+54,recoveries,Ball recoveries,5.007,67.8,345,2025/26
+54,ground_duels,Ground duels won,5.906,95.9,345,2025/26
+47,passes,Passes completed,40.718,62.9,345,2025/26
+47,final_third,Final-third passes completed,10.292,63.8,345,2025/26
+47,chances,Chances created,0.601,21.4,345,2025/26
+47,xa,Expected assists,0.033,12.5,345,2025/26
+47,tackles,Tackles,2.479,81.2,345,2025/26
+47,interceptions,Interceptions,0.902,48.1,345,2025/26
+47,recoveries,Ball recoveries,4.057,31.9,345,2025/26
+47,ground_duels,Ground duels won,5.184,90.4,345,2025/26
+53,goals,Goals,0.336,73.5,268,this season
+53,xg,Expected goals,0.299,77.0,296,2025/26
+53,shots_on_target,Shots on target,1.009,72.4,268,this season
+53,assists,Assists,0.56,95.1,268,this season
+53,xa,Expected assists,0.222,78.0,296,2025/26
+53,chances,Chances created,1.569,48.0,296,2025/26
+53,final_third,Final-third passes completed,10.648,57.4,296,2025/26
+53,ground_duels,Ground duels won,7.621,99.0,296,2025/26
+45,goals,Goals,0.155,38.4,268,this season
+45,xg,Expected goals,0.268,72.0,296,2025/26
+45,shots_on_target,Shots on target,0.465,28.0,268,this season
+45,assists,Assists,0.388,85.8,268,this season
+45,xa,Expected assists,0.184,64.9,296,2025/26
+45,chances,Chances created,2.946,95.6,296,2025/26
+45,final_third,Final-third passes completed,11.008,59.8,296,2025/26
+45,ground_duels,Ground duels won,4.806,72.0,296,2025/26
+166,goals,Goals,0.732,82.3,147,this season
+166,xg,Expected goals,0.536,84.4,186,2025/26
+166,shots_on_target,Shots on target,1.22,57.8,147,this season
+166,assists,Assists,0.081,34.7,147,this season
+166,xa,Expected assists,0.098,69.9,186,2025/26
+166,chances,Chances created,1.22,64.5,186,2025/26
+166,aerials,Aerial duels won,1.138,28.0,186,2025/26
+57,saves_pct,Save rate (%),58.0,7.7,110,this season
+57,goals_prevented,Goals prevented,-0.065,30.1,113,2025/26
+57,conceded,Goals conceded,1.4,61.8,110,this season
+57,clean_sheets,Clean-sheet rate (%),33.333,68.2,110,this season
+60,aerials,Aerial duels won,4.133,95.5,313,2025/26
+60,clearances,Clearances,7.267,93.0,313,2025/26
+60,blocks,Blocks,0.667,43.1,313,2025/26
+60,interceptions,Interceptions,1.733,94.9,313,2025/26
+60,tackles,Tackles,2.467,95.8,313,2025/26
+60,recoveries,Ball recoveries,3.067,29.7,313,2025/26
+60,passes,Passes completed,42.267,34.5,313,2025/26
+60,final_third,Final-third passes completed,6.067,68.7,313,2025/26
+566,aerials,Aerial duels won,3.933,94.6,313,2025/26
+566,clearances,Clearances,7.667,96.2,313,2025/26
+566,blocks,Blocks,0.733,51.8,313,2025/26
+566,interceptions,Interceptions,1.0,40.4,313,2025/26
+566,tackles,Tackles,1.8,75.1,313,2025/26
+566,recoveries,Ball recoveries,3.733,61.3,313,2025/26
+566,passes,Passes completed,51.4,63.6,313,2025/26
+566,final_third,Final-third passes completed,9.467,90.1,313,2025/26
+64,xa,Expected assists,0.039,9.6,251,2025/26
+64,chances,Chances created,0.726,27.9,251,2025/26
+64,final_third,Final-third passes completed,6.387,30.7,251,2025/26
+64,passes,Passes completed,24.75,21.5,251,2025/26
+64,tackles,Tackles,0.653,0.0,251,2025/26
+64,interceptions,Interceptions,0.798,37.5,251,2025/26
+64,ground_duels,Ground duels won,2.25,8.8,251,2025/26
+64,aerials,Aerial duels won,0.798,46.2,251,2025/26
+61,xa,Expected assists,0.088,47.8,251,2025/26
+61,chances,Chances created,0.67,24.7,251,2025/26
+61,final_third,Final-third passes completed,9.777,69.7,251,2025/26
+61,passes,Passes completed,35.826,67.7,251,2025/26
+61,tackles,Tackles,2.277,72.9,251,2025/26
+61,interceptions,Interceptions,1.138,67.7,251,2025/26
+61,ground_duels,Ground duels won,3.884,65.3,251,2025/26
+61,aerials,Aerial duels won,1.071,65.7,251,2025/26
+73,passes,Passes completed,47.105,78.0,345,2025/26
+73,final_third,Final-third passes completed,9.85,59.1,345,2025/26
+73,chances,Chances created,0.397,4.9,345,2025/26
+73,xa,Expected assists,0.049,23.2,345,2025/26
+73,tackles,Tackles,1.748,39.7,345,2025/26
+73,interceptions,Interceptions,2.383,99.4,345,2025/26
+73,recoveries,Ball recoveries,6.037,93.3,345,2025/26
+73,ground_duels,Ground duels won,2.224,4.9,345,2025/26
+75,passes,Passes completed,40.21,62.0,345,2025/26
+75,final_third,Final-third passes completed,10.887,66.4,345,2025/26
+75,chances,Chances created,1.306,72.2,345,2025/26
+75,xa,Expected assists,0.143,79.7,345,2025/26
+75,tackles,Tackles,1.452,20.9,345,2025/26
+75,interceptions,Interceptions,1.742,95.7,345,2025/26
+75,recoveries,Ball recoveries,7.694,99.1,345,2025/26
+75,ground_duels,Ground duels won,4.355,73.0,345,2025/26
+70,goals,Goals,0.347,75.7,268,this season
+70,xg,Expected goals,0.333,85.8,296,2025/26
+70,shots_on_target,Shots on target,1.272,85.1,268,this season
+70,assists,Assists,0.347,81.3,268,this season
+70,xa,Expected assists,0.162,55.1,296,2025/26
+70,chances,Chances created,2.429,87.2,296,2025/26
+70,final_third,Final-third passes completed,8.213,30.7,296,2025/26
+70,ground_duels,Ground duels won,3.123,21.6,296,2025/26
+67,goals,Goals,0.071,20.1,268,this season
+67,xg,Expected goals,0.256,67.2,296,2025/26
+67,shots_on_target,Shots on target,0.992,70.9,268,this season
+67,assists,Assists,0.0,12.5,268,this season
+67,xa,Expected assists,0.087,12.5,296,2025/26
+67,chances,Chances created,0.992,11.8,296,2025/26
+67,final_third,Final-third passes completed,6.591,15.9,296,2025/26
+67,ground_duels,Ground duels won,3.189,23.5,296,2025/26
+69,passes,Passes completed,41.866,64.9,345,2025/26
+69,final_third,Final-third passes completed,11.031,67.5,345,2025/26
+69,chances,Chances created,2.006,93.0,345,2025/26
+69,xa,Expected assists,0.178,90.1,345,2025/26
+69,tackles,Tackles,1.63,32.5,345,2025/26
+69,interceptions,Interceptions,1.253,77.4,345,2025/26
+69,recoveries,Ball recoveries,6.518,96.2,345,2025/26
+69,ground_duels,Ground duels won,6.518,98.8,345,2025/26
+68,goals,Goals,0.45,90.3,268,this season
+68,xg,Expected goals,0.361,87.8,296,2025/26
+68,shots_on_target,Shots on target,1.424,90.7,268,this season
+68,assists,Assists,0.075,26.1,268,this season
+68,xa,Expected assists,0.213,77.0,296,2025/26
+68,chances,Chances created,2.098,77.0,296,2025/26
+68,final_third,Final-third passes completed,11.765,65.2,296,2025/26
+68,ground_duels,Ground duels won,3.597,37.8,296,2025/26
+79,goals,Goals,0.429,53.1,147,this season
+79,xg,Expected goals,0.439,61.8,186,2025/26
+79,shots_on_target,Shots on target,0.787,25.2,147,this season
+79,assists,Assists,0.358,89.1,147,this season
+79,xa,Expected assists,0.099,70.4,186,2025/26
+79,chances,Chances created,1.359,75.8,186,2025/26
+79,aerials,Aerial duels won,1.86,51.6,186,2025/26
+82,saves_pct,Save rate (%),80.88,95.5,110,this season
+82,goals_prevented,Goals prevented,0.313,94.7,113,2025/26
+82,conceded,Goals conceded,0.867,88.2,110,this season
+82,clean_sheets,Clean-sheet rate (%),40.0,84.1,110,this season
+87,aerials,Aerial duels won,2.643,72.5,313,2025/26
+87,clearances,Clearances,5.857,67.7,313,2025/26
+87,blocks,Blocks,0.643,38.7,313,2025/26
+87,interceptions,Interceptions,1.5,85.9,313,2025/26
+87,tackles,Tackles,1.0,14.7,313,2025/26
+87,recoveries,Ball recoveries,3.143,34.5,313,2025/26
+87,passes,Passes completed,33.786,10.9,313,2025/26
+87,final_third,Final-third passes completed,4.286,45.0,313,2025/26
+88,xa,Expected assists,0.103,56.6,251,2025/26
+88,chances,Chances created,0.828,34.3,251,2025/26
+88,final_third,Final-third passes completed,4.067,0.8,251,2025/26
+88,passes,Passes completed,23.347,16.3,251,2025/26
+88,tackles,Tackles,0.979,2.8,251,2025/26
+88,interceptions,Interceptions,1.28,79.7,251,2025/26
+88,ground_duels,Ground duels won,2.787,23.5,251,2025/26
+88,aerials,Aerial duels won,0.979,58.6,251,2025/26
+85,aerials,Aerial duels won,2.688,74.8,313,2025/26
+85,clearances,Clearances,4.792,36.1,313,2025/26
+85,blocks,Blocks,1.403,98.1,313,2025/26
+85,interceptions,Interceptions,1.286,70.0,313,2025/26
+85,tackles,Tackles,0.701,3.8,313,2025/26
+85,recoveries,Ball recoveries,5.26,96.2,313,2025/26
+85,passes,Passes completed,43.247,37.4,313,2025/26
+85,final_third,Final-third passes completed,3.273,23.5,313,2025/26
+105,goals,Goals,0.204,50.2,268,this season
+105,xg,Expected goals,0.327,84.5,296,2025/26
+105,shots_on_target,Shots on target,0.816,55.0,268,this season
+105,assists,Assists,0.408,87.7,268,this season
+105,xa,Expected assists,0.131,35.5,296,2025/26
+105,chances,Chances created,1.531,45.9,296,2025/26
+105,final_third,Final-third passes completed,9.388,43.6,296,2025/26
+105,ground_duels,Ground duels won,3.163,22.3,296,2025/26
+96,goals,Goals,0.0,9.9,268,this season
+96,xg,Expected goals,0.051,2.4,296,2025/26
+96,shots_on_target,Shots on target,0.347,17.9,268,this season
+96,assists,Assists,0.0,12.5,268,this season
+96,xa,Expected assists,0.308,93.6,296,2025/26
+96,chances,Chances created,2.432,87.2,296,2025/26
+96,final_third,Final-third passes completed,19.344,95.3,296,2025/26
+96,ground_duels,Ground duels won,3.243,26.4,296,2025/26
+98,passes,Passes completed,38.333,54.5,345,2025/26
+98,final_third,Final-third passes completed,8.986,48.4,345,2025/26
+98,chances,Chances created,0.652,25.8,345,2025/26
+98,xa,Expected assists,0.065,38.8,345,2025/26
+98,tackles,Tackles,2.174,64.9,345,2025/26
+98,interceptions,Interceptions,2.246,99.1,345,2025/26
+98,recoveries,Ball recoveries,3.986,30.1,345,2025/26
+98,ground_duels,Ground duels won,3.116,31.6,345,2025/26
+86,xa,Expected assists,0.137,73.3,251,2025/26
+86,chances,Chances created,1.544,85.7,251,2025/26
+86,final_third,Final-third passes completed,9.108,64.9,251,2025/26
+86,passes,Passes completed,28.328,35.9,251,2025/26
+86,tackles,Tackles,0.849,1.2,251,2025/26
+86,interceptions,Interceptions,0.617,20.3,251,2025/26
+86,ground_duels,Ground duels won,2.161,7.2,251,2025/26
+86,aerials,Aerial duels won,1.081,66.1,251,2025/26
+565,passes,Passes completed,40.385,62.0,345,2025/26
+565,final_third,Final-third passes completed,10.288,63.8,345,2025/26
+565,chances,Chances created,0.577,18.6,345,2025/26
+565,xa,Expected assists,0.086,56.2,345,2025/26
+565,tackles,Tackles,3.846,98.6,345,2025/26
+565,interceptions,Interceptions,2.019,98.8,345,2025/26
+565,recoveries,Ball recoveries,6.635,96.8,345,2025/26
+565,ground_duels,Ground duels won,5.769,95.7,345,2025/26
+95,goals,Goals,0.215,53.0,268,this season
+95,xg,Expected goals,0.235,62.8,296,2025/26
+95,shots_on_target,Shots on target,0.323,13.2,268,this season
+95,assists,Assists,0.323,78.0,268,this season
+95,xa,Expected assists,0.149,48.0,296,2025/26
+95,chances,Chances created,1.72,59.8,296,2025/26
+95,final_third,Final-third passes completed,5.161,4.4,296,2025/26
+95,ground_duels,Ground duels won,5.376,81.1,296,2025/26
+94,goals,Goals,0.366,80.8,268,this season
+94,xg,Expected goals,0.347,86.8,296,2025/26
+94,shots_on_target,Shots on target,0.915,65.1,268,this season
+94,assists,Assists,0.0,12.5,268,this season
+94,xa,Expected assists,0.073,8.1,296,2025/26
+94,chances,Chances created,0.549,1.4,296,2025/26
+94,final_third,Final-third passes completed,5.305,5.7,296,2025/26
+94,ground_duels,Ground duels won,3.567,36.8,296,2025/26
+102,passes,Passes completed,51.974,86.4,345,2025/26
+102,final_third,Final-third passes completed,16.771,91.9,345,2025/26
+102,chances,Chances created,0.664,27.8,345,2025/26
+102,xa,Expected assists,0.159,84.6,345,2025/26
+102,tackles,Tackles,1.661,33.6,345,2025/26
+102,interceptions,Interceptions,1.162,72.2,345,2025/26
+102,recoveries,Ball recoveries,5.148,70.7,345,2025/26
+102,ground_duels,Ground duels won,3.487,45.5,345,2025/26
+106,goals,Goals,0.268,32.0,147,this season
+106,xg,Expected goals,0.528,83.3,186,2025/26
+106,shots_on_target,Shots on target,0.537,8.8,147,this season
+106,assists,Assists,0.179,63.9,147,this season
+106,xa,Expected assists,0.117,77.4,186,2025/26
+106,chances,Chances created,0.895,38.7,186,2025/26
+106,aerials,Aerial duels won,3.4,84.4,186,2025/26
+109,saves_pct,Save rate (%),77.55,91.8,110,this season
+109,goals_prevented,Goals prevented,0.412,99.1,113,2025/26
+109,conceded,Goals conceded,0.733,98.6,110,this season
+109,clean_sheets,Clean-sheet rate (%),60.0,99.5,110,this season
+114,aerials,Aerial duels won,1.38,16.9,313,2025/26
+114,clearances,Clearances,3.773,16.6,313,2025/26
+114,blocks,Blocks,0.276,4.5,313,2025/26
+114,interceptions,Interceptions,1.564,90.4,313,2025/26
+114,tackles,Tackles,0.644,2.2,313,2025/26
+114,recoveries,Ball recoveries,3.313,42.8,313,2025/26
+114,passes,Passes completed,48.129,54.3,313,2025/26
+114,final_third,Final-third passes completed,14.632,99.0,313,2025/26
+119,xa,Expected assists,0.102,56.6,251,2025/26
+119,chances,Chances created,0.284,1.6,251,2025/26
+119,final_third,Final-third passes completed,10.095,73.3,251,2025/26
+119,passes,Passes completed,31.564,50.6,251,2025/26
+119,tackles,Tackles,2.844,92.8,251,2025/26
+119,interceptions,Interceptions,1.706,98.4,251,2025/26
+119,ground_duels,Ground duels won,4.834,89.6,251,2025/26
+119,aerials,Aerial duels won,2.559,98.8,251,2025/26
+115,xa,Expected assists,0.21,93.2,251,2025/26
+115,chances,Chances created,2.259,95.6,251,2025/26
+115,final_third,Final-third passes completed,12.826,90.4,251,2025/26
+115,passes,Passes completed,30.899,47.0,251,2025/26
+115,tackles,Tackles,1.749,38.6,251,2025/26
+115,interceptions,Interceptions,0.729,27.9,251,2025/26
+115,ground_duels,Ground duels won,3.279,47.4,251,2025/26
+115,aerials,Aerial duels won,0.291,5.2,251,2025/26
+116,aerials,Aerial duels won,2.682,74.8,313,2025/26
+116,clearances,Clearances,4.076,22.0,313,2025/26
+116,blocks,Blocks,0.429,13.1,313,2025/26
+116,interceptions,Interceptions,1.073,48.6,313,2025/26
+116,tackles,Tackles,0.858,8.3,313,2025/26
+116,recoveries,Ball recoveries,3.969,70.3,313,2025/26
+116,passes,Passes completed,75.304,96.8,313,2025/26
+116,final_third,Final-third passes completed,10.083,92.3,313,2025/26
+113,xa,Expected assists,0.053,19.5,251,2025/26
+113,chances,Chances created,1.293,71.7,251,2025/26
+113,final_third,Final-third passes completed,11.964,83.7,251,2025/26
+113,passes,Passes completed,35.353,65.7,251,2025/26
+113,tackles,Tackles,0.647,0.0,251,2025/26
+113,interceptions,Interceptions,1.078,61.8,251,2025/26
+113,ground_duels,Ground duels won,2.156,7.2,251,2025/26
+113,aerials,Aerial duels won,0.647,33.1,251,2025/26
+328,aerials,Aerial duels won,3.623,92.7,313,2025/26
+328,clearances,Clearances,4.958,40.3,313,2025/26
+328,blocks,Blocks,1.144,92.3,313,2025/26
+328,interceptions,Interceptions,0.572,4.2,313,2025/26
+328,tackles,Tackles,1.525,54.6,313,2025/26
+328,recoveries,Ball recoveries,4.958,91.7,313,2025/26
+328,passes,Passes completed,58.729,79.9,313,2025/26
+328,final_third,Final-third passes completed,6.864,76.0,313,2025/26
+504,aerials,Aerial duels won,4.807,98.7,313,2025/26
+504,clearances,Clearances,6.339,77.6,313,2025/26
+504,blocks,Blocks,0.766,56.9,313,2025/26
+504,interceptions,Interceptions,1.254,66.5,313,2025/26
+504,tackles,Tackles,0.975,13.1,313,2025/26
+504,recoveries,Ball recoveries,5.224,95.5,313,2025/26
+504,passes,Passes completed,58.793,80.5,313,2025/26
+504,final_third,Final-third passes completed,7.314,80.2,313,2025/26
+639,passes,Passes completed,40.899,62.9,345,2025/26
+639,final_third,Final-third passes completed,8.091,37.7,345,2025/26
+639,chances,Chances created,0.443,9.6,345,2025/26
+639,xa,Expected assists,0.053,26.7,345,2025/26
+639,tackles,Tackles,3.436,96.8,345,2025/26
+639,interceptions,Interceptions,0.887,47.5,345,2025/26
+639,recoveries,Ball recoveries,3.325,9.3,345,2025/26
+639,ground_duels,Ground duels won,3.99,62.6,345,2025/26
+129,passes,Passes completed,27.882,18.6,345,2025/26
+129,final_third,Final-third passes completed,9.441,54.2,345,2025/26
+129,chances,Chances created,1.147,62.6,345,2025/26
+129,xa,Expected assists,0.066,39.7,345,2025/26
+129,tackles,Tackles,0.794,0.9,345,2025/26
+129,interceptions,Interceptions,0.529,12.8,345,2025/26
+129,recoveries,Ball recoveries,3.088,4.3,345,2025/26
+129,ground_duels,Ground duels won,2.647,15.1,345,2025/26
+127,passes,Passes completed,25.846,12.2,345,2025/26
+127,final_third,Final-third passes completed,11.967,73.6,345,2025/26
+127,chances,Chances created,1.841,88.4,345,2025/26
+127,xa,Expected assists,0.151,82.3,345,2025/26
+127,tackles,Tackles,2.691,87.2,345,2025/26
+127,interceptions,Interceptions,0.85,42.9,345,2025/26
+127,recoveries,Ball recoveries,4.532,45.5,345,2025/26
+127,ground_duels,Ground duels won,3.611,50.7,345,2025/26
+124,passes,Passes completed,53.621,87.2,345,2025/26
+124,final_third,Final-third passes completed,17.243,93.6,345,2025/26
+124,chances,Chances created,2.84,98.6,345,2025/26
+124,xa,Expected assists,0.247,98.6,345,2025/26
+124,tackles,Tackles,1.488,22.3,345,2025/26
+124,interceptions,Interceptions,0.406,6.4,345,2025/26
+124,recoveries,Ball recoveries,2.975,3.2,345,2025/26
+124,ground_duels,Ground duels won,1.893,2.6,345,2025/26
+138,goals,Goals,0.39,47.6,147,this season
+138,xg,Expected goals,0.348,44.1,186,2025/26
+138,shots_on_target,Shots on target,1.266,63.3,147,this season
+138,assists,Assists,0.195,70.1,147,this season
+138,xa,Expected assists,0.027,9.1,186,2025/26
+138,chances,Chances created,0.877,37.1,186,2025/26
+138,aerials,Aerial duels won,2.143,57.0,186,2025/26
+28,saves_pct,Save rate (%),64.52,34.5,110,this season
+28,goals_prevented,Goals prevented,0.119,77.9,113,2025/26
+28,conceded,Goals conceded,2.031,18.2,110,this season
+28,clean_sheets,Clean-sheet rate (%),18.182,35.9,110,this season
+151,aerials,Aerial duels won,1.14,9.3,313,2025/26
+151,clearances,Clearances,3.326,7.7,313,2025/26
+151,blocks,Blocks,0.76,56.9,313,2025/26
+151,interceptions,Interceptions,1.045,46.3,313,2025/26
+151,tackles,Tackles,2.946,99.0,313,2025/26
+151,recoveries,Ball recoveries,3.897,67.1,313,2025/26
+151,passes,Passes completed,33.453,10.9,313,2025/26
+151,final_third,Final-third passes completed,6.367,71.2,313,2025/26
+583,xa,Expected assists,0.069,32.3,251,2025/26
+583,chances,Chances created,0.659,23.9,251,2025/26
+583,final_third,Final-third passes completed,10.756,76.9,251,2025/26
+583,passes,Passes completed,43.902,87.6,251,2025/26
+583,tackles,Tackles,1.098,5.6,251,2025/26
+583,interceptions,Interceptions,0.988,50.6,251,2025/26
+583,ground_duels,Ground duels won,2.085,4.0,251,2025/26
+583,aerials,Aerial duels won,0.659,34.3,251,2025/26
+149,aerials,Aerial duels won,2.761,77.0,313,2025/26
+149,clearances,Clearances,4.023,20.8,313,2025/26
+149,blocks,Blocks,0.631,37.1,313,2025/26
+149,interceptions,Interceptions,0.789,17.6,313,2025/26
+149,tackles,Tackles,0.947,12.1,313,2025/26
+149,recoveries,Ball recoveries,3.865,65.8,313,2025/26
+149,passes,Passes completed,59.08,80.5,313,2025/26
+149,final_third,Final-third passes completed,5.6,62.6,313,2025/26
+145,aerials,Aerial duels won,2.808,77.0,313,2025/26
+145,clearances,Clearances,6.599,85.0,313,2025/26
+145,blocks,Blocks,0.421,12.5,313,2025/26
+145,interceptions,Interceptions,2.949,100.0,313,2025/26
+145,tackles,Tackles,1.404,46.3,313,2025/26
+145,recoveries,Ball recoveries,3.931,68.4,313,2025/26
+145,passes,Passes completed,58.409,79.2,313,2025/26
+145,final_third,Final-third passes completed,7.722,81.5,313,2025/26
+200,aerials,Aerial duels won,1.845,38.0,313,2025/26
+200,clearances,Clearances,6.246,75.7,313,2025/26
+200,blocks,Blocks,0.71,49.5,313,2025/26
+200,interceptions,Interceptions,1.42,78.9,313,2025/26
+200,tackles,Tackles,1.987,83.4,313,2025/26
+200,recoveries,Ball recoveries,2.697,10.9,313,2025/26
+200,passes,Passes completed,39.464,24.3,313,2025/26
+200,final_third,Final-third passes completed,1.987,3.2,313,2025/26
+159,passes,Passes completed,67.222,95.1,345,2025/26
+159,final_third,Final-third passes completed,9.444,54.2,345,2025/26
+159,chances,Chances created,1.0,52.5,345,2025/26
+159,xa,Expected assists,0.072,45.2,345,2025/26
+159,tackles,Tackles,2.222,67.8,345,2025/26
+159,interceptions,Interceptions,2.444,99.7,345,2025/26
+159,recoveries,Ball recoveries,5.444,80.3,345,2025/26
+159,ground_duels,Ground duels won,5.111,89.6,345,2025/26
+101,passes,Passes completed,52.478,86.4,345,2025/26
+101,final_third,Final-third passes completed,11.939,73.3,345,2025/26
+101,chances,Chances created,1.05,56.5,345,2025/26
+101,xa,Expected assists,0.086,56.2,345,2025/26
+101,tackles,Tackles,0.656,0.3,345,2025/26
+101,interceptions,Interceptions,0.131,0.3,345,2025/26
+101,recoveries,Ball recoveries,3.542,15.1,345,2025/26
+101,ground_duels,Ground duels won,0.918,0.0,345,2025/26
+161,passes,Passes completed,51.672,86.1,345,2025/26
+161,final_third,Final-third passes completed,9.833,59.1,345,2025/26
+161,chances,Chances created,0.602,21.4,345,2025/26
+161,xa,Expected assists,0.028,8.7,345,2025/26
+161,tackles,Tackles,2.809,90.4,345,2025/26
+161,interceptions,Interceptions,2.107,98.8,345,2025/26
+161,recoveries,Ball recoveries,6.321,95.4,345,2025/26
+161,ground_duels,Ground duels won,5.719,95.4,345,2025/26
+156,goals,Goals,0.24,57.8,268,this season
+156,xg,Expected goals,0.163,38.2,296,2025/26
+156,shots_on_target,Shots on target,1.041,74.3,268,this season
+156,assists,Assists,0.4,87.3,268,this season
+156,xa,Expected assists,0.208,75.3,296,2025/26
+156,chances,Chances created,1.922,67.6,296,2025/26
+156,final_third,Final-third passes completed,13.932,80.4,296,2025/26
+156,ground_duels,Ground duels won,4.324,62.2,296,2025/26
+154,goals,Goals,0.272,63.4,268,this season
+154,xg,Expected goals,0.237,63.2,296,2025/26
+154,shots_on_target,Shots on target,0.952,68.8,268,this season
+154,assists,Assists,0.204,59.7,268,this season
+154,xa,Expected assists,0.124,31.8,296,2025/26
+154,chances,Chances created,2.041,75.7,296,2025/26
+154,final_third,Final-third passes completed,13.197,75.3,296,2025/26
+154,ground_duels,Ground duels won,4.15,56.8,296,2025/26
+40,goals,Goals,0.405,86.6,268,this season
+40,xg,Expected goals,0.265,70.3,296,2025/26
+40,shots_on_target,Shots on target,1.013,72.4,268,this season
+40,assists,Assists,0.135,43.7,268,this season
+40,xa,Expected assists,0.146,45.9,296,2025/26
+40,chances,Chances created,1.823,63.2,296,2025/26
+40,final_third,Final-third passes completed,11.883,65.5,296,2025/26
+40,ground_duels,Ground duels won,4.591,68.2,296,2025/26
+165,goals,Goals,0.864,90.5,147,this season
+165,xg,Expected goals,0.523,83.3,186,2025/26
+165,shots_on_target,Shots on target,1.382,72.1,147,this season
+165,assists,Assists,0.518,97.3,147,this season
+165,xa,Expected assists,0.051,32.3,186,2025/26
+165,chances,Chances created,1.209,64.0,186,2025/26
+165,aerials,Aerial duels won,3.8,89.8,186,2025/26
+110,saves_pct,Save rate (%),54.79,3.6,110,this season
+110,goals_prevented,Goals prevented,-0.549,0.9,113,2025/26
+110,conceded,Goals conceded,2.2,8.6,110,this season
+110,clean_sheets,Clean-sheet rate (%),13.333,17.7,110,this season
+176,xa,Expected assists,0.067,30.7,251,2025/26
+176,chances,Chances created,0.658,23.9,251,2025/26
+176,final_third,Final-third passes completed,9.37,67.3,251,2025/26
+176,passes,Passes completed,27.041,32.3,251,2025/26
+176,tackles,Tackles,1.315,12.7,251,2025/26
+176,interceptions,Interceptions,0.986,50.6,251,2025/26
+176,ground_duels,Ground duels won,2.219,8.4,251,2025/26
+176,aerials,Aerial duels won,0.74,43.4,251,2025/26
+656,aerials,Aerial duels won,1.902,40.9,313,2025/26
+656,clearances,Clearances,5.826,66.5,313,2025/26
+656,blocks,Blocks,0.951,77.6,313,2025/26
+656,interceptions,Interceptions,1.189,60.1,313,2025/26
+656,tackles,Tackles,2.14,88.8,313,2025/26
+656,recoveries,Ball recoveries,4.637,84.0,313,2025/26
+656,passes,Passes completed,29.247,5.4,313,2025/26
+656,final_third,Final-third passes completed,3.804,34.2,313,2025/26
+91,aerials,Aerial duels won,2.893,78.6,313,2025/26
+91,clearances,Clearances,7.157,92.0,313,2025/26
+91,blocks,Blocks,1.447,98.7,313,2025/26
+91,interceptions,Interceptions,1.371,77.0,313,2025/26
+91,tackles,Tackles,0.914,9.6,313,2025/26
+91,recoveries,Ball recoveries,1.904,0.3,313,2025/26
+91,passes,Passes completed,24.365,1.9,313,2025/26
+91,final_third,Final-third passes completed,2.589,11.8,313,2025/26
+173,aerials,Aerial duels won,3.67,92.7,313,2025/26
+173,clearances,Clearances,7.979,97.4,313,2025/26
+173,blocks,Blocks,1.037,86.6,313,2025/26
+173,interceptions,Interceptions,1.356,76.4,313,2025/26
+173,tackles,Tackles,0.798,5.8,313,2025/26
+173,recoveries,Ball recoveries,4.149,73.5,313,2025/26
+173,passes,Passes completed,29.282,5.4,313,2025/26
+173,final_third,Final-third passes completed,4.149,41.5,313,2025/26
+175,xa,Expected assists,0.046,13.1,251,2025/26
+175,chances,Chances created,0.804,33.1,251,2025/26
+175,final_third,Final-third passes completed,6.282,28.3,251,2025/26
+175,passes,Passes completed,23.669,17.9,251,2025/26
+175,tackles,Tackles,2.119,64.5,251,2025/26
+175,interceptions,Interceptions,1.534,95.6,251,2025/26
+175,ground_duels,Ground duels won,3.141,41.8,251,2025/26
+175,aerials,Aerial duels won,1.388,82.1,251,2025/26
+184,passes,Passes completed,47.57,78.6,345,2025/26
+184,final_third,Final-third passes completed,10.467,65.2,345,2025/26
+184,chances,Chances created,0.374,4.3,345,2025/26
+184,xa,Expected assists,0.044,20.6,345,2025/26
+184,tackles,Tackles,1.963,56.2,345,2025/26
+184,interceptions,Interceptions,0.561,15.1,345,2025/26
+184,recoveries,Ball recoveries,2.804,1.4,345,2025/26
+184,ground_duels,Ground duels won,2.71,17.7,345,2025/26
+104,passes,Passes completed,22.878,6.1,345,2025/26
+104,final_third,Final-third passes completed,4.538,2.0,345,2025/26
+104,chances,Chances created,0.189,1.7,345,2025/26
+104,xa,Expected assists,0.045,21.4,345,2025/26
+104,tackles,Tackles,2.647,85.8,345,2025/26
+104,interceptions,Interceptions,1.324,81.7,345,2025/26
+104,recoveries,Ball recoveries,4.916,62.9,345,2025/26
+104,ground_duels,Ground duels won,4.916,88.4,345,2025/26
+183,goals,Goals,0.311,70.9,268,this season
+183,xg,Expected goals,0.275,73.0,296,2025/26
+183,shots_on_target,Shots on target,0.777,51.7,268,this season
+183,assists,Assists,0.233,63.8,268,this season
+183,xa,Expected assists,0.172,59.8,296,2025/26
+183,chances,Chances created,2.407,86.8,296,2025/26
+183,final_third,Final-third passes completed,9.163,41.9,296,2025/26
+183,ground_duels,Ground duels won,3.883,47.0,296,2025/26
+185,goals,Goals,0.223,54.7,268,this season
+185,xg,Expected goals,0.099,13.5,296,2025/26
+185,shots_on_target,Shots on target,0.335,16.0,268,this season
+185,assists,Assists,0.0,12.5,268,this season
+185,xa,Expected assists,0.082,10.1,296,2025/26
+185,chances,Chances created,0.669,2.0,296,2025/26
+185,final_third,Final-third passes completed,7.695,26.4,296,2025/26
+185,ground_duels,Ground duels won,4.349,63.5,296,2025/26
+188,passes,Passes completed,38.246,54.5,345,2025/26
+188,final_third,Final-third passes completed,10.904,66.4,345,2025/26
+188,chances,Chances created,2.278,95.7,345,2025/26
+188,xa,Expected assists,0.144,79.7,345,2025/26
+188,tackles,Tackles,1.79,42.0,345,2025/26
+188,interceptions,Interceptions,0.651,23.8,345,2025/26
+188,recoveries,Ball recoveries,5.696,86.7,345,2025/26
+188,ground_duels,Ground duels won,3.58,49.0,345,2025/26
+575,passes,Passes completed,29.237,20.6,345,2025/26
+575,final_third,Final-third passes completed,6.602,20.6,345,2025/26
+575,chances,Chances created,0.674,29.0,345,2025/26
+575,xa,Expected assists,0.028,9.0,345,2025/26
+575,tackles,Tackles,1.213,11.3,345,2025/26
+575,interceptions,Interceptions,1.078,65.2,345,2025/26
+575,recoveries,Ball recoveries,5.524,82.6,345,2025/26
+575,ground_duels,Ground duels won,3.368,41.4,345,2025/26
+492,goals,Goals,0.367,44.2,147,this season
+492,xg,Expected goals,0.533,84.4,186,2025/26
+492,shots_on_target,Shots on target,0.916,34.0,147,this season
+492,assists,Assists,0.0,15.6,147,this season
+492,xa,Expected assists,0.012,1.1,186,2025/26
+492,chances,Chances created,0.916,40.3,186,2025/26
+492,aerials,Aerial duels won,1.283,35.5,186,2025/26
+194,goals,Goals,0.229,27.2,147,this season
+194,xg,Expected goals,0.357,46.2,186,2025/26
+194,shots_on_target,Shots on target,1.26,62.6,147,this season
+194,assists,Assists,0.229,78.2,147,this season
+194,xa,Expected assists,0.011,1.1,186,2025/26
+194,chances,Chances created,0.458,5.9,186,2025/26
+194,aerials,Aerial duels won,1.832,50.5,186,2025/26
+199,saves_pct,Save rate (%),56.0,5.0,110,this season
+199,goals_prevented,Goals prevented,0.21,91.2,113,2025/26
+199,conceded,Goals conceded,2.2,8.6,110,this season
+199,clean_sheets,Clean-sheet rate (%),20.0,42.3,110,this season
+198,saves_pct,Save rate (%),66.22,45.5,110,this season
+198,goals_prevented,Goals prevented,-0.083,22.1,113,2025/26
+198,conceded,Goals conceded,2.5,2.7,110,this season
+198,clean_sheets,Clean-sheet rate (%),0.0,5.0,110,this season
+203,aerials,Aerial duels won,1.251,12.5,313,2025/26
+203,clearances,Clearances,4.916,39.6,313,2025/26
+203,blocks,Blocks,0.894,73.5,313,2025/26
+203,interceptions,Interceptions,1.519,87.9,313,2025/26
+203,tackles,Tackles,2.145,88.8,313,2025/26
+203,recoveries,Ball recoveries,3.932,68.7,313,2025/26
+203,passes,Passes completed,42.006,33.2,313,2025/26
+203,final_third,Final-third passes completed,4.558,49.2,313,2025/26
+153,aerials,Aerial duels won,1.87,38.3,313,2025/26
+153,clearances,Clearances,6.195,74.4,313,2025/26
+153,blocks,Blocks,1.636,99.7,313,2025/26
+153,interceptions,Interceptions,2.688,100.0,313,2025/26
+153,tackles,Tackles,1.636,62.0,313,2025/26
+153,recoveries,Ball recoveries,3.39,46.6,313,2025/26
+153,passes,Passes completed,37.987,22.4,313,2025/26
+153,final_third,Final-third passes completed,2.571,11.5,313,2025/26
+588,xa,Expected assists,0.105,58.2,251,2025/26
+588,chances,Chances created,0.904,41.8,251,2025/26
+588,final_third,Final-third passes completed,5.223,12.0,251,2025/26
+588,passes,Passes completed,23.605,17.9,251,2025/26
+588,tackles,Tackles,4.018,100.0,251,2025/26
+588,interceptions,Interceptions,1.708,98.4,251,2025/26
+588,ground_duels,Ground duels won,5.424,94.4,251,2025/26
+588,aerials,Aerial duels won,1.708,91.6,251,2025/26
+204,xa,Expected assists,0.088,46.6,251,2025/26
+204,chances,Chances created,0.899,41.4,251,2025/26
+204,final_third,Final-third passes completed,7.684,49.8,251,2025/26
+204,passes,Passes completed,23.297,16.3,251,2025/26
+204,tackles,Tackles,2.371,77.3,251,2025/26
+204,interceptions,Interceptions,1.063,59.4,251,2025/26
+204,ground_duels,Ground duels won,3.597,59.4,251,2025/26
+204,aerials,Aerial duels won,0.654,33.9,251,2025/26
+202,aerials,Aerial duels won,2.533,69.3,313,2025/26
+202,clearances,Clearances,7.267,93.0,313,2025/26
+202,blocks,Blocks,1.067,88.8,313,2025/26
+202,interceptions,Interceptions,1.333,73.8,313,2025/26
+202,tackles,Tackles,2.067,86.3,313,2025/26
+202,recoveries,Ball recoveries,2.333,4.5,313,2025/26
+202,passes,Passes completed,38.4,22.4,313,2025/26
+202,final_third,Final-third passes completed,3.0,18.8,313,2025/26
+214,passes,Passes completed,30.914,24.9,345,2025/26
+214,final_third,Final-third passes completed,8.294,39.7,345,2025/26
+214,chances,Chances created,0.891,45.5,345,2025/26
+214,xa,Expected assists,0.064,37.7,345,2025/26
+214,tackles,Tackles,1.782,41.7,345,2025/26
+214,interceptions,Interceptions,0.617,20.3,345,2025/26
+214,recoveries,Ball recoveries,4.73,56.8,345,2025/26
+214,ground_duels,Ground duels won,3.839,57.1,345,2025/26
+241,goals,Goals,0.0,9.9,268,this season
+241,xg,Expected goals,0.114,18.6,296,2025/26
+241,shots_on_target,Shots on target,0.0,0.9,268,this season
+241,assists,Assists,0.0,12.5,268,this season
+241,xa,Expected assists,0.095,15.9,296,2025/26
+241,chances,Chances created,0.989,11.8,296,2025/26
+241,final_third,Final-third passes completed,6.758,17.2,296,2025/26
+241,ground_duels,Ground duels won,2.308,7.4,296,2025/26
+644,passes,Passes completed,26.206,12.8,345,2025/26
+644,final_third,Final-third passes completed,7.937,36.2,345,2025/26
+644,chances,Chances created,0.899,45.8,345,2025/26
+644,xa,Expected assists,0.059,33.6,345,2025/26
+644,tackles,Tackles,3.295,95.7,345,2025/26
+644,interceptions,Interceptions,0.449,8.4,345,2025/26
+644,recoveries,Ball recoveries,5.092,69.0,345,2025/26
+644,ground_duels,Ground duels won,7.038,99.4,345,2025/26
+210,passes,Passes completed,32.138,30.4,345,2025/26
+210,final_third,Final-third passes completed,8.102,37.7,345,2025/26
+210,chances,Chances created,1.08,59.1,345,2025/26
+210,xa,Expected assists,0.104,64.9,345,2025/26
+210,tackles,Tackles,1.958,55.7,345,2025/26
+210,interceptions,Interceptions,1.148,70.4,345,2025/26
+210,recoveries,Ball recoveries,3.376,10.4,345,2025/26
+210,ground_duels,Ground duels won,3.511,46.1,345,2025/26
+211,goals,Goals,0.269,61.9,268,this season
+211,xg,Expected goals,0.208,55.1,296,2025/26
+211,shots_on_target,Shots on target,0.808,54.5,268,this season
+211,assists,Assists,0.179,56.0,268,this season
+211,xa,Expected assists,0.179,63.5,296,2025/26
+211,chances,Chances created,1.705,58.4,296,2025/26
+211,final_third,Final-third passes completed,8.435,32.4,296,2025/26
+211,ground_duels,Ground duels won,4.128,56.4,296,2025/26
+222,goals,Goals,0.376,45.6,147,this season
+222,xg,Expected goals,0.324,38.7,186,2025/26
+222,shots_on_target,Shots on target,1.127,52.4,147,this season
+222,assists,Assists,0.125,47.6,147,this season
+222,xa,Expected assists,0.073,47.8,186,2025/26
+222,chances,Chances created,0.376,2.7,186,2025/26
+222,aerials,Aerial duels won,2.503,67.2,186,2025/26
+226,saves_pct,Save rate (%),66.67,49.1,110,this season
+226,goals_prevented,Goals prevented,-0.12,18.6,113,2025/26
+226,conceded,Goals conceded,1.4,61.8,110,this season
+226,clean_sheets,Clean-sheet rate (%),26.667,52.7,110,this season
+230,aerials,Aerial duels won,3.453,89.8,313,2025/26
+230,clearances,Clearances,7.05,90.7,313,2025/26
+230,blocks,Blocks,1.655,99.7,313,2025/26
+230,interceptions,Interceptions,1.727,94.6,313,2025/26
+230,tackles,Tackles,0.935,11.2,313,2025/26
+230,recoveries,Ball recoveries,3.094,32.3,313,2025/26
+230,passes,Passes completed,37.842,22.0,313,2025/26
+230,final_third,Final-third passes completed,4.388,46.0,313,2025/26
+233,xa,Expected assists,0.06,24.7,251,2025/26
+233,chances,Chances created,0.651,23.1,251,2025/26
+233,final_third,Final-third passes completed,8.248,55.0,251,2025/26
+233,passes,Passes completed,34.654,64.5,251,2025/26
+233,tackles,Tackles,2.026,60.6,251,2025/26
+233,interceptions,Interceptions,1.158,68.9,251,2025/26
+233,ground_duels,Ground duels won,3.039,36.7,251,2025/26
+233,aerials,Aerial duels won,1.736,92.0,251,2025/26
+232,xa,Expected assists,0.015,0.4,251,2025/26
+232,chances,Chances created,0.185,0.0,251,2025/26
+232,final_third,Final-third passes completed,2.957,0.0,251,2025/26
+232,passes,Passes completed,23.655,17.9,251,2025/26
+232,tackles,Tackles,1.294,12.4,251,2025/26
+232,interceptions,Interceptions,0.739,29.1,251,2025/26
+232,ground_duels,Ground duels won,1.663,2.0,251,2025/26
+232,aerials,Aerial duels won,2.957,98.8,251,2025/26
+229,aerials,Aerial duels won,3.67,92.7,313,2025/26
+229,clearances,Clearances,5.155,44.7,313,2025/26
+229,blocks,Blocks,0.961,79.9,313,2025/26
+229,interceptions,Interceptions,2.796,100.0,313,2025/26
+229,tackles,Tackles,1.66,64.5,313,2025/26
+229,recoveries,Ball recoveries,2.883,19.2,313,2025/26
+229,passes,Passes completed,39.932,27.8,313,2025/26
+229,final_third,Final-third passes completed,6.641,72.8,313,2025/26
+244,passes,Passes completed,29.296,20.6,345,2025/26
+244,final_third,Final-third passes completed,8.622,44.3,345,2025/26
+244,chances,Chances created,0.792,37.1,345,2025/26
+244,xa,Expected assists,0.07,43.5,345,2025/26
+244,tackles,Tackles,1.76,40.0,345,2025/26
+244,interceptions,Interceptions,0.88,46.7,345,2025/26
+244,recoveries,Ball recoveries,4.399,42.9,345,2025/26
+244,ground_duels,Ground duels won,3.167,33.6,345,2025/26
+236,goals,Goals,0.272,63.4,268,this season
+236,xg,Expected goals,0.215,57.1,296,2025/26
+236,shots_on_target,Shots on target,0.953,69.0,268,this season
+236,assists,Assists,0.068,25.4,268,this season
+236,xa,Expected assists,0.12,30.7,296,2025/26
+236,chances,Chances created,1.974,70.9,296,2025/26
+236,final_third,Final-third passes completed,15.182,86.1,296,2025/26
+236,ground_duels,Ground duels won,4.153,56.8,296,2025/26
+239,passes,Passes completed,47.976,79.1,345,2025/26
+239,final_third,Final-third passes completed,13.665,84.3,345,2025/26
+239,chances,Chances created,1.176,65.5,345,2025/26
+239,xa,Expected assists,0.122,72.2,345,2025/26
+239,tackles,Tackles,2.792,89.3,345,2025/26
+239,interceptions,Interceptions,1.102,67.8,345,2025/26
+239,recoveries,Ball recoveries,6.171,94.8,345,2025/26
+239,ground_duels,Ground duels won,3.967,62.0,345,2025/26
+242,goals,Goals,0.123,29.9,268,this season
+242,xg,Expected goals,0.074,5.4,296,2025/26
+242,shots_on_target,Shots on target,0.49,29.5,268,this season
+242,assists,Assists,0.0,12.5,268,this season
+242,xa,Expected assists,0.148,46.6,296,2025/26
+242,chances,Chances created,1.594,51.0,296,2025/26
+242,final_third,Final-third passes completed,9.319,43.6,296,2025/26
+242,ground_duels,Ground duels won,4.782,71.6,296,2025/26
+238,goals,Goals,0.0,9.9,268,this season
+238,xg,Expected goals,0.037,1.4,296,2025/26
+238,shots_on_target,Shots on target,0.263,9.3,268,this season
+238,assists,Assists,0.0,12.5,268,this season
+238,xa,Expected assists,0.242,86.8,296,2025/26
+238,chances,Chances created,2.763,93.9,296,2025/26
+238,final_third,Final-third passes completed,15.526,87.5,296,2025/26
+238,ground_duels,Ground duels won,5.395,81.4,296,2025/26
+247,passes,Passes completed,46.822,77.4,345,2025/26
+247,final_third,Final-third passes completed,17.49,93.6,345,2025/26
+247,chances,Chances created,1.64,83.8,345,2025/26
+247,xa,Expected assists,0.09,58.8,345,2025/26
+247,tackles,Tackles,2.004,57.7,345,2025/26
+247,interceptions,Interceptions,0.547,13.3,345,2025/26
+247,recoveries,Ball recoveries,5.466,80.9,345,2025/26
+247,ground_duels,Ground duels won,3.644,51.6,345,2025/26
+246,passes,Passes completed,22.67,5.5,345,2025/26
+246,final_third,Final-third passes completed,7.072,25.8,345,2025/26
+246,chances,Chances created,0.484,13.3,345,2025/26
+246,xa,Expected assists,0.043,20.6,345,2025/26
+246,tackles,Tackles,1.744,39.1,345,2025/26
+246,interceptions,Interceptions,0.581,17.1,345,2025/26
+246,recoveries,Ball recoveries,3.391,10.4,345,2025/26
+246,ground_duels,Ground duels won,3.003,26.7,345,2025/26
+249,goals,Goals,0.505,61.9,147,this season
+249,xg,Expected goals,0.664,95.2,186,2025/26
+249,shots_on_target,Shots on target,1.226,57.8,147,this season
+249,assists,Assists,0.144,52.4,147,this season
+249,xa,Expected assists,0.036,19.4,186,2025/26
+249,chances,Chances created,0.721,21.0,186,2025/26
+249,aerials,Aerial duels won,4.543,93.5,186,2025/26
+250,saves_pct,Save rate (%),66.1,41.8,110,this season
+250,goals_prevented,Goals prevented,-0.047,35.4,113,2025/26
+250,conceded,Goals conceded,1.333,67.3,110,this season
+250,clean_sheets,Clean-sheet rate (%),20.0,42.3,110,this season
+650,aerials,Aerial duels won,1.75,32.9,313,2025/26
+650,clearances,Clearances,6.583,84.7,313,2025/26
+650,blocks,Blocks,0.75,55.0,313,2025/26
+650,interceptions,Interceptions,1.583,91.4,313,2025/26
+650,tackles,Tackles,1.75,70.9,313,2025/26
+650,recoveries,Ball recoveries,4.667,85.0,313,2025/26
+650,passes,Passes completed,60.083,82.4,313,2025/26
+650,final_third,Final-third passes completed,3.333,24.0,313,2025/26
+257,aerials,Aerial duels won,1.643,27.2,313,2025/26
+257,clearances,Clearances,4.286,25.6,313,2025/26
+257,blocks,Blocks,0.786,61.3,313,2025/26
+257,interceptions,Interceptions,0.643,7.0,313,2025/26
+257,tackles,Tackles,1.714,68.7,313,2025/26
+257,recoveries,Ball recoveries,3.143,34.5,313,2025/26
+257,passes,Passes completed,60.286,83.7,313,2025/26
+257,final_third,Final-third passes completed,8.429,85.9,313,2025/26
+258,xa,Expected assists,0.105,57.4,251,2025/26
+258,chances,Chances created,0.642,23.1,251,2025/26
+258,final_third,Final-third passes completed,9.845,71.3,251,2025/26
+258,passes,Passes completed,43.876,87.6,251,2025/26
+258,tackles,Tackles,1.605,29.1,251,2025/26
+258,interceptions,Interceptions,0.963,48.6,251,2025/26
+258,ground_duels,Ground duels won,2.889,29.1,251,2025/26
+258,aerials,Aerial duels won,1.498,87.3,251,2025/26
+254,xa,Expected assists,0.076,38.6,251,2025/26
+254,chances,Chances created,1.134,60.6,251,2025/26
+254,final_third,Final-third passes completed,10.936,78.1,251,2025/26
+254,passes,Passes completed,35.968,67.7,251,2025/26
+254,tackles,Tackles,2.43,80.1,251,2025/26
+254,interceptions,Interceptions,1.134,67.3,251,2025/26
+254,ground_duels,Ground duels won,3.645,60.2,251,2025/26
+254,aerials,Aerial duels won,0.891,52.6,251,2025/26
+256,xa,Expected assists,0.074,36.3,251,2025/26
+256,chances,Chances created,0.877,39.4,251,2025/26
+256,final_third,Final-third passes completed,7.018,37.1,251,2025/26
+256,passes,Passes completed,32.982,55.8,251,2025/26
+256,tackles,Tackles,3.684,98.4,251,2025/26
+256,interceptions,Interceptions,1.754,99.6,251,2025/26
+256,ground_duels,Ground duels won,4.912,91.2,251,2025/26
+256,aerials,Aerial duels won,1.93,94.0,251,2025/26
+265,passes,Passes completed,60.934,93.3,345,2025/26
+265,final_third,Final-third passes completed,10.219,63.2,345,2025/26
+265,chances,Chances created,1.06,57.7,345,2025/26
+265,xa,Expected assists,0.071,44.6,345,2025/26
+265,tackles,Tackles,1.59,27.8,345,2025/26
+265,interceptions,Interceptions,0.757,33.0,345,2025/26
+265,recoveries,Ball recoveries,4.315,39.4,345,2025/26
+265,ground_duels,Ground duels won,2.271,5.8,345,2025/26
+264,goals,Goals,0.11,26.9,268,this season
+264,xg,Expected goals,0.211,56.1,296,2025/26
+264,shots_on_target,Shots on target,0.662,42.7,268,this season
+264,assists,Assists,0.11,38.1,268,this season
+264,xa,Expected assists,0.195,69.9,296,2025/26
+264,chances,Chances created,1.985,70.9,296,2025/26
+264,final_third,Final-third passes completed,13.015,74.0,296,2025/26
+264,ground_duels,Ground duels won,4.632,68.9,296,2025/26
+580,passes,Passes completed,49.809,81.7,345,2025/26
+580,final_third,Final-third passes completed,11.416,70.4,345,2025/26
+580,chances,Chances created,1.095,60.3,345,2025/26
+580,xa,Expected assists,0.126,73.0,345,2025/26
+580,tackles,Tackles,1.955,55.4,345,2025/26
+580,interceptions,Interceptions,1.329,81.7,345,2025/26
+580,recoveries,Ball recoveries,5.317,78.0,345,2025/26
+580,ground_duels,Ground duels won,3.44,43.5,345,2025/26
+261,passes,Passes completed,49.091,81.2,345,2025/26
+261,final_third,Final-third passes completed,16.128,90.7,345,2025/26
+261,chances,Chances created,2.203,95.4,345,2025/26
+261,xa,Expected assists,0.251,98.8,345,2025/26
+261,tackles,Tackles,0.944,3.2,345,2025/26
+261,interceptions,Interceptions,0.708,28.7,345,2025/26
+261,recoveries,Ball recoveries,4.878,62.0,345,2025/26
+261,ground_duels,Ground duels won,1.809,2.0,345,2025/26
+268,goals,Goals,0.168,42.2,268,this season
+268,xg,Expected goals,0.2,52.0,296,2025/26
+268,shots_on_target,Shots on target,1.007,72.0,268,this season
+268,assists,Assists,0.084,29.1,268,this season
+268,xa,Expected assists,0.115,27.4,296,2025/26
+268,chances,Chances created,1.007,12.2,296,2025/26
+268,final_third,Final-third passes completed,10.568,57.1,296,2025/26
+268,ground_duels,Ground duels won,4.529,67.2,296,2025/26
+569,goals,Goals,0.094,5.4,147,this season
+569,xg,Expected goals,0.454,66.1,186,2025/26
+569,shots_on_target,Shots on target,0.565,10.9,147,this season
+569,assists,Assists,0.0,15.6,147,this season
+569,xa,Expected assists,0.076,50.5,186,2025/26
+569,chances,Chances created,0.754,23.7,186,2025/26
+569,aerials,Aerial duels won,2.073,56.5,186,2025/26
+271,goals,Goals,0.692,79.6,147,this season
+271,xg,Expected goals,0.493,75.3,186,2025/26
+271,shots_on_target,Shots on target,1.558,79.6,147,this season
+271,assists,Assists,0.173,61.2,147,this season
+271,xa,Expected assists,0.056,36.0,186,2025/26
+271,chances,Chances created,1.038,49.5,186,2025/26
+271,aerials,Aerial duels won,9.346,100.0,186,2025/26
+572,saves_pct,Save rate (%),82.5,97.3,110,this season
+572,goals_prevented,Goals prevented,0.181,88.5,113,2025/26
+572,conceded,Goals conceded,0.933,85.5,110,this season
+572,clean_sheets,Clean-sheet rate (%),40.0,84.1,110,this season
+279,aerials,Aerial duels won,1.796,34.8,313,2025/26
+279,clearances,Clearances,4.559,31.3,313,2025/26
+279,blocks,Blocks,0.207,1.3,313,2025/26
+279,interceptions,Interceptions,1.52,87.9,313,2025/26
+279,tackles,Tackles,2.279,92.0,313,2025/26
+279,recoveries,Ball recoveries,3.799,62.6,313,2025/26
+279,passes,Passes completed,20.929,0.6,313,2025/26
+279,final_third,Final-third passes completed,2.625,12.5,313,2025/26
+280,xa,Expected assists,0.013,0.0,251,2025/26
+280,chances,Chances created,0.272,1.2,251,2025/26
+280,final_third,Final-third passes completed,4.359,2.0,251,2025/26
+280,passes,Passes completed,16.62,1.2,251,2025/26
+280,tackles,Tackles,1.271,9.6,251,2025/26
+280,interceptions,Interceptions,0.545,15.1,251,2025/26
+280,ground_duels,Ground duels won,2.18,7.6,251,2025/26
+280,aerials,Aerial duels won,0.636,32.7,251,2025/26
+277,aerials,Aerial duels won,1.779,34.2,313,2025/26
+277,clearances,Clearances,6.712,85.6,313,2025/26
+277,blocks,Blocks,1.132,92.0,313,2025/26
+277,interceptions,Interceptions,1.375,77.3,313,2025/26
+277,tackles,Tackles,1.456,51.8,313,2025/26
+277,recoveries,Ball recoveries,1.941,0.6,313,2025/26
+277,passes,Passes completed,17.062,0.0,313,2025/26
+277,final_third,Final-third passes completed,2.102,5.4,313,2025/26
+282,xa,Expected assists,0.082,43.4,251,2025/26
+282,chances,Chances created,1.246,67.7,251,2025/26
+282,final_third,Final-third passes completed,4.696,5.2,251,2025/26
+282,passes,Passes completed,15.431,0.0,251,2025/26
+282,tackles,Tackles,1.438,19.9,251,2025/26
+282,interceptions,Interceptions,0.958,48.6,251,2025/26
+282,ground_duels,Ground duels won,1.725,2.0,251,2025/26
+282,aerials,Aerial duels won,0.671,35.5,251,2025/26
+585,aerials,Aerial duels won,2.769,77.0,313,2025/26
+585,clearances,Clearances,6.33,77.3,313,2025/26
+585,blocks,Blocks,1.187,93.3,313,2025/26
+585,interceptions,Interceptions,1.187,60.1,313,2025/26
+585,tackles,Tackles,1.582,59.7,313,2025/26
+585,recoveries,Ball recoveries,3.165,35.5,313,2025/26
+585,passes,Passes completed,30.857,6.4,313,2025/26
+585,final_third,Final-third passes completed,4.945,52.7,313,2025/26
+586,aerials,Aerial duels won,1.85,38.0,313,2025/26
+586,clearances,Clearances,8.602,99.0,313,2025/26
+586,blocks,Blocks,1.017,85.9,313,2025/26
+586,interceptions,Interceptions,1.11,50.8,313,2025/26
+586,tackles,Tackles,1.757,71.2,313,2025/26
+586,recoveries,Ball recoveries,3.052,28.8,313,2025/26
+586,passes,Passes completed,24.512,2.2,313,2025/26
+586,final_third,Final-third passes completed,1.942,2.9,313,2025/26
+286,goals,Goals,0.364,79.7,268,this season
+286,xg,Expected goals,0.284,74.3,296,2025/26
+286,shots_on_target,Shots on target,1.002,71.6,268,this season
+286,assists,Assists,0.273,67.9,268,this season
+286,xa,Expected assists,0.139,41.9,296,2025/26
+286,chances,Chances created,1.366,34.8,296,2025/26
+286,final_third,Final-third passes completed,7.743,27.7,296,2025/26
+286,ground_duels,Ground duels won,6.103,91.6,296,2025/26
+289,passes,Passes completed,15.021,0.9,345,2025/26
+289,final_third,Final-third passes completed,3.081,0.0,345,2025/26
+289,chances,Chances created,0.642,25.2,345,2025/26
+289,xa,Expected assists,0.025,7.5,345,2025/26
+289,tackles,Tackles,2.696,87.5,345,2025/26
+289,interceptions,Interceptions,0.77,34.8,345,2025/26
+289,recoveries,Ball recoveries,2.568,0.9,345,2025/26
+289,ground_duels,Ground duels won,3.21,35.4,345,2025/26
+589,passes,Passes completed,19.506,3.5,345,2025/26
+589,final_third,Final-third passes completed,4.791,2.6,345,2025/26
+589,chances,Chances created,0.856,42.3,345,2025/26
+589,xa,Expected assists,0.052,25.5,345,2025/26
+589,tackles,Tackles,2.738,88.7,345,2025/26
+589,interceptions,Interceptions,1.198,74.8,345,2025/26
+589,recoveries,Ball recoveries,5.646,84.9,345,2025/26
+589,ground_duels,Ground duels won,4.62,83.2,345,2025/26
+290,passes,Passes completed,18.635,2.9,345,2025/26
+290,final_third,Final-third passes completed,5.452,8.4,345,2025/26
+290,chances,Chances created,1.035,55.4,345,2025/26
+290,xa,Expected assists,0.085,55.9,345,2025/26
+290,tackles,Tackles,2.002,57.4,345,2025/26
+290,interceptions,Interceptions,0.69,27.8,345,2025/26
+290,recoveries,Ball recoveries,3.106,4.3,345,2025/26
+290,ground_duels,Ground duels won,3.451,43.8,345,2025/26
+576,goals,Goals,0.0,9.9,268,this season
+576,xg,Expected goals,0.023,0.3,296,2025/26
+576,shots_on_target,Shots on target,0.255,9.0,268,this season
+576,assists,Assists,0.127,42.2,268,this season
+576,xa,Expected assists,0.04,1.0,296,2025/26
+576,chances,Chances created,0.637,1.7,296,2025/26
+576,final_third,Final-third passes completed,5.482,6.4,296,2025/26
+576,ground_duels,Ground duels won,2.805,15.2,296,2025/26
+642,goals,Goals,0.144,34.7,268,this season
+642,xg,Expected goals,0.115,19.6,296,2025/26
+642,shots_on_target,Shots on target,0.719,47.4,268,this season
+642,assists,Assists,0.144,45.5,268,this season
+642,xa,Expected assists,0.131,35.8,296,2025/26
+642,chances,Chances created,1.581,49.7,296,2025/26
+642,final_third,Final-third passes completed,6.326,13.9,296,2025/26
+642,ground_duels,Ground duels won,3.594,37.8,296,2025/26
+295,goals,Goals,0.522,63.9,147,this season
+295,xg,Expected goals,0.389,51.1,186,2025/26
+295,shots_on_target,Shots on target,0.745,20.4,147,this season
+295,assists,Assists,0.224,76.2,147,this season
+295,xa,Expected assists,0.032,13.4,186,2025/26
+295,chances,Chances created,1.043,49.5,186,2025/26
+295,aerials,Aerial duels won,4.545,93.5,186,2025/26
+300,saves_pct,Save rate (%),63.79,30.0,110,this season
+300,goals_prevented,Goals prevented,0.047,65.5,113,2025/26
+300,conceded,Goals conceded,1.909,25.9,110,this season
+300,clean_sheets,Clean-sheet rate (%),0.0,5.0,110,this season
+305,xa,Expected assists,0.061,25.5,251,2025/26
+305,chances,Chances created,0.804,33.1,251,2025/26
+305,final_third,Final-third passes completed,6.299,29.1,251,2025/26
+305,passes,Passes completed,25.197,23.5,251,2025/26
+305,tackles,Tackles,1.072,4.0,251,2025/26
+305,interceptions,Interceptions,0.938,46.6,251,2025/26
+305,ground_duels,Ground duels won,2.278,9.2,251,2025/26
+305,aerials,Aerial duels won,0.871,52.2,251,2025/26
+259,aerials,Aerial duels won,1.517,20.1,313,2025/26
+259,clearances,Clearances,5.172,45.0,313,2025/26
+259,blocks,Blocks,1.034,86.6,313,2025/26
+259,interceptions,Interceptions,1.793,95.8,313,2025/26
+259,tackles,Tackles,0.828,8.0,313,2025/26
+259,recoveries,Ball recoveries,4.552,83.1,313,2025/26
+259,passes,Passes completed,46.828,49.5,313,2025/26
+259,final_third,Final-third passes completed,2.414,9.6,313,2025/26
+306,aerials,Aerial duels won,1.562,23.0,313,2025/26
+306,clearances,Clearances,4.117,24.0,313,2025/26
+306,blocks,Blocks,0.994,83.1,313,2025/26
+306,interceptions,Interceptions,0.426,1.3,313,2025/26
+306,tackles,Tackles,1.562,58.5,313,2025/26
+306,recoveries,Ball recoveries,3.265,39.6,313,2025/26
+306,passes,Passes completed,42.445,34.8,313,2025/26
+306,final_third,Final-third passes completed,5.11,55.9,313,2025/26
+304,aerials,Aerial duels won,4.467,97.1,313,2025/26
+304,clearances,Clearances,5.533,54.3,313,2025/26
+304,blocks,Blocks,0.867,70.6,313,2025/26
+304,interceptions,Interceptions,1.333,73.8,313,2025/26
+304,tackles,Tackles,1.6,60.1,313,2025/26
+304,recoveries,Ball recoveries,4.133,73.2,313,2025/26
+304,passes,Passes completed,40.4,29.4,313,2025/26
+304,final_third,Final-third passes completed,4.467,47.3,313,2025/26
+592,xa,Expected assists,0.048,14.7,251,2025/26
+592,chances,Chances created,0.818,33.9,251,2025/26
+592,final_third,Final-third passes completed,8.273,55.0,251,2025/26
+592,passes,Passes completed,37.182,70.9,251,2025/26
+592,tackles,Tackles,1.909,52.6,251,2025/26
+592,interceptions,Interceptions,1.0,52.6,251,2025/26
+592,ground_duels,Ground duels won,2.545,17.1,251,2025/26
+592,aerials,Aerial duels won,0.727,42.2,251,2025/26
+313,goals,Goals,0.383,83.6,268,this season
+313,xg,Expected goals,0.249,65.2,296,2025/26
+313,shots_on_target,Shots on target,0.574,34.5,268,this season
+313,assists,Assists,0.383,85.4,268,this season
+313,xa,Expected assists,0.209,75.3,296,2025/26
+313,chances,Chances created,2.298,81.8,296,2025/26
+313,final_third,Final-third passes completed,12.83,73.0,296,2025/26
+313,ground_duels,Ground duels won,4.021,52.4,296,2025/26
+591,goals,Goals,0.146,34.7,268,this season
+591,xg,Expected goals,0.203,53.4,296,2025/26
+591,shots_on_target,Shots on target,0.947,66.8,268,this season
+591,assists,Assists,0.218,62.3,268,this season
+591,xa,Expected assists,0.199,72.3,296,2025/26
+591,chances,Chances created,1.529,45.9,296,2025/26
+591,final_third,Final-third passes completed,9.029,40.2,296,2025/26
+591,ground_duels,Ground duels won,4.879,73.0,296,2025/26
+315,goals,Goals,0.0,9.9,268,this season
+315,xg,Expected goals,0.093,12.5,296,2025/26
+315,shots_on_target,Shots on target,0.099,1.9,268,this season
+315,assists,Assists,0.099,32.5,268,this season
+315,xa,Expected assists,0.201,73.0,296,2025/26
+315,chances,Chances created,1.48,43.2,296,2025/26
+315,final_third,Final-third passes completed,6.316,13.9,296,2025/26
+315,ground_duels,Ground duels won,6.414,93.9,296,2025/26
+571,passes,Passes completed,37.092,49.3,345,2025/26
+571,final_third,Final-third passes completed,8.958,48.4,345,2025/26
+571,chances,Chances created,0.84,40.9,345,2025/26
+571,xa,Expected assists,0.035,14.2,345,2025/26
+571,tackles,Tackles,3.499,96.8,345,2025/26
+571,interceptions,Interceptions,1.54,90.1,345,2025/26
+571,recoveries,Ball recoveries,3.639,16.8,345,2025/26
+571,ground_duels,Ground duels won,4.479,76.2,345,2025/26
+267,passes,Passes completed,45.051,72.8,345,2025/26
+267,final_third,Final-third passes completed,9.829,59.1,345,2025/26
+267,chances,Chances created,1.126,61.7,345,2025/26
+267,xa,Expected assists,0.053,25.8,345,2025/26
+267,tackles,Tackles,2.253,69.3,345,2025/26
+267,interceptions,Interceptions,1.433,86.1,345,2025/26
+267,recoveries,Ball recoveries,4.403,43.2,345,2025/26
+267,ground_duels,Ground duels won,3.276,38.0,345,2025/26
+562,goals,Goals,0.151,36.2,268,this season
+562,xg,Expected goals,0.188,48.0,296,2025/26
+562,shots_on_target,Shots on target,0.452,26.7,268,this season
+562,assists,Assists,0.0,12.5,268,this season
+562,xa,Expected assists,0.012,0.0,296,2025/26
+562,chances,Chances created,0.301,0.3,296,2025/26
+562,final_third,Final-third passes completed,2.86,0.0,296,2025/26
+562,ground_duels,Ground duels won,3.612,38.2,296,2025/26
+619,passes,Passes completed,64.948,94.2,345,2025/26
+619,final_third,Final-third passes completed,13.711,84.6,345,2025/26
+619,chances,Chances created,1.031,55.1,345,2025/26
+619,xa,Expected assists,0.045,21.7,345,2025/26
+619,tackles,Tackles,2.784,88.7,345,2025/26
+619,interceptions,Interceptions,1.856,96.8,345,2025/26
+619,recoveries,Ball recoveries,8.66,100.0,345,2025/26
+619,ground_duels,Ground duels won,4.433,75.1,345,2025/26
+316,goals,Goals,0.287,34.7,147,this season
+316,xg,Expected goals,0.32,38.7,186,2025/26
+316,shots_on_target,Shots on target,0.478,4.8,147,this season
+316,assists,Assists,0.096,39.5,147,this season
+316,xa,Expected assists,0.025,8.1,186,2025/26
+316,chances,Chances created,0.86,34.9,186,2025/26
+316,aerials,Aerial duels won,3.535,87.1,186,2025/26
+385,saves_pct,Save rate (%),80.33,95.5,110,this season
+385,goals_prevented,Goals prevented,0.331,94.7,113,2025/26
+385,conceded,Goals conceded,0.8,93.2,110,this season
+385,clean_sheets,Clean-sheet rate (%),40.0,84.1,110,this season
+330,xa,Expected assists,0.095,52.2,251,2025/26
+330,chances,Chances created,0.923,43.8,251,2025/26
+330,final_third,Final-third passes completed,5.923,21.9,251,2025/26
+330,passes,Passes completed,21.385,10.4,251,2025/26
+330,tackles,Tackles,1.538,23.9,251,2025/26
+330,interceptions,Interceptions,0.538,13.9,251,2025/26
+330,ground_duels,Ground duels won,4.538,86.1,251,2025/26
+330,aerials,Aerial duels won,1.077,66.1,251,2025/26
+598,aerials,Aerial duels won,2.973,81.5,313,2025/26
+598,clearances,Clearances,6.75,86.3,313,2025/26
+598,blocks,Blocks,0.723,50.8,313,2025/26
+598,interceptions,Interceptions,0.723,13.4,313,2025/26
+598,tackles,Tackles,0.884,9.3,313,2025/26
+598,recoveries,Ball recoveries,3.455,49.5,313,2025/26
+598,passes,Passes completed,45.964,46.6,313,2025/26
+598,final_third,Final-third passes completed,4.821,52.1,313,2025/26
+331,xa,Expected assists,0.06,25.1,251,2025/26
+331,chances,Chances created,0.641,23.1,251,2025/26
+331,final_third,Final-third passes completed,4.395,2.0,251,2025/26
+331,passes,Passes completed,23.164,15.1,251,2025/26
+331,tackles,Tackles,2.38,78.1,251,2025/26
+331,interceptions,Interceptions,1.007,53.0,251,2025/26
+331,ground_duels,Ground duels won,5.585,96.0,251,2025/26
+331,aerials,Aerial duels won,0.549,21.5,251,2025/26
+332,xa,Expected assists,0.101,56.2,251,2025/26
+332,chances,Chances created,0.636,23.1,251,2025/26
+332,final_third,Final-third passes completed,5.581,15.5,251,2025/26
+332,passes,Passes completed,28.116,34.7,251,2025/26
+332,tackles,Tackles,2.543,84.1,251,2025/26
+332,interceptions,Interceptions,1.272,78.1,251,2025/26
+332,ground_duels,Ground duels won,3.673,61.8,251,2025/26
+332,aerials,Aerial duels won,1.625,90.0,251,2025/26
+334,aerials,Aerial duels won,4.0,95.2,313,2025/26
+334,clearances,Clearances,8.267,98.7,313,2025/26
+334,blocks,Blocks,0.533,24.0,313,2025/26
+334,interceptions,Interceptions,1.267,68.4,313,2025/26
+334,tackles,Tackles,0.933,11.2,313,2025/26
+334,recoveries,Ball recoveries,3.6,56.5,313,2025/26
+334,passes,Passes completed,52.733,67.7,313,2025/26
+334,final_third,Final-third passes completed,5.133,55.9,313,2025/26
+338,passes,Passes completed,47.467,78.3,345,2025/26
+338,final_third,Final-third passes completed,8.4,41.4,345,2025/26
+338,chances,Chances created,1.067,58.0,345,2025/26
+338,xa,Expected assists,0.065,39.1,345,2025/26
+338,tackles,Tackles,2.067,60.9,345,2025/26
+338,interceptions,Interceptions,2.067,98.8,345,2025/26
+338,recoveries,Ball recoveries,5.0,67.8,345,2025/26
+338,ground_duels,Ground duels won,3.067,29.6,345,2025/26
+339,passes,Passes completed,28.171,18.8,345,2025/26
+339,final_third,Final-third passes completed,9.512,55.7,345,2025/26
+339,chances,Chances created,1.28,70.7,345,2025/26
+339,xa,Expected assists,0.118,70.7,345,2025/26
+339,tackles,Tackles,2.378,75.1,345,2025/26
+339,interceptions,Interceptions,0.366,4.1,345,2025/26
+339,recoveries,Ball recoveries,2.012,0.3,345,2025/26
+339,ground_duels,Ground duels won,3.293,38.8,345,2025/26
+336,goals,Goals,0.484,92.9,268,this season
+336,xg,Expected goals,0.168,41.2,296,2025/26
+336,shots_on_target,Shots on target,0.605,36.9,268,this season
+336,assists,Assists,0.0,12.5,268,this season
+336,xa,Expected assists,0.086,12.5,296,2025/26
+336,chances,Chances created,1.089,19.4,296,2025/26
+336,final_third,Final-third passes completed,6.411,15.2,296,2025/26
+336,ground_duels,Ground duels won,4.718,70.3,296,2025/26
+335,passes,Passes completed,23.899,7.0,345,2025/26
+335,final_third,Final-third passes completed,6.995,24.3,345,2025/26
+335,chances,Chances created,1.516,79.4,345,2025/26
+335,xa,Expected assists,0.082,53.9,345,2025/26
+335,tackles,Tackles,2.448,79.4,345,2025/26
+335,interceptions,Interceptions,1.399,83.8,345,2025/26
+335,recoveries,Ball recoveries,3.731,20.0,345,2025/26
+335,ground_duels,Ground duels won,4.547,80.0,345,2025/26
+345,passes,Passes completed,40.04,61.3,345,2025/26
+345,final_third,Final-third passes completed,6.944,23.2,345,2025/26
+345,chances,Chances created,0.271,2.6,345,2025/26
+345,xa,Expected assists,0.031,11.0,345,2025/26
+345,tackles,Tackles,3.337,96.5,345,2025/26
+345,interceptions,Interceptions,1.082,66.1,345,2025/26
+345,recoveries,Ball recoveries,4.689,54.5,345,2025/26
+345,ground_duels,Ground duels won,4.78,87.0,345,2025/26
+260,goals,Goals,0.0,9.9,268,this season
+260,xg,Expected goals,0.107,16.9,296,2025/26
+260,shots_on_target,Shots on target,0.0,0.9,268,this season
+260,assists,Assists,0.185,57.1,268,this season
+260,xa,Expected assists,0.104,20.9,296,2025/26
+260,chances,Chances created,2.407,86.8,296,2025/26
+260,final_third,Final-third passes completed,8.889,38.2,296,2025/26
+260,ground_duels,Ground duels won,3.519,35.5,296,2025/26
+346,goals,Goals,0.553,68.0,147,this season
+346,xg,Expected goals,0.542,85.5,186,2025/26
+346,shots_on_target,Shots on target,1.174,56.5,147,this season
+346,assists,Assists,0.069,31.3,147,this season
+346,xa,Expected assists,0.052,32.8,186,2025/26
+346,chances,Chances created,0.691,18.3,186,2025/26
+346,aerials,Aerial duels won,3.592,87.1,186,2025/26
+350,saves_pct,Save rate (%),73.21,78.2,110,this season
+350,goals_prevented,Goals prevented,0.102,77.0,113,2025/26
+350,conceded,Goals conceded,1.0,84.1,110,this season
+350,clean_sheets,Clean-sheet rate (%),40.0,84.1,110,this season
+579,aerials,Aerial duels won,4.043,95.2,313,2025/26
+579,clearances,Clearances,5.801,65.8,313,2025/26
+579,blocks,Blocks,0.791,61.7,313,2025/26
+579,interceptions,Interceptions,1.143,55.3,313,2025/26
+579,tackles,Tackles,1.494,53.7,313,2025/26
+579,recoveries,Ball recoveries,3.604,56.5,313,2025/26
+579,passes,Passes completed,30.674,6.1,313,2025/26
+579,final_third,Final-third passes completed,6.24,70.3,313,2025/26
+362,aerials,Aerial duels won,2.395,63.3,313,2025/26
+362,clearances,Clearances,4.312,26.2,313,2025/26
+362,blocks,Blocks,0.958,78.3,313,2025/26
+362,interceptions,Interceptions,1.574,90.7,313,2025/26
+362,tackles,Tackles,2.259,91.7,313,2025/26
+362,recoveries,Ball recoveries,3.696,60.4,313,2025/26
+362,passes,Passes completed,51.194,63.6,313,2025/26
+362,final_third,Final-third passes completed,7.734,81.8,313,2025/26
+358,xa,Expected assists,0.044,12.0,251,2025/26
+358,chances,Chances created,0.594,19.1,251,2025/26
+358,final_third,Final-third passes completed,13.96,93.6,251,2025/26
+358,passes,Passes completed,36.386,69.3,251,2025/26
+358,tackles,Tackles,2.079,62.5,251,2025/26
+358,interceptions,Interceptions,0.965,48.6,251,2025/26
+358,ground_duels,Ground duels won,4.53,86.1,251,2025/26
+358,aerials,Aerial duels won,1.708,91.6,251,2025/26
+356,aerials,Aerial duels won,4.071,95.5,313,2025/26
+356,clearances,Clearances,6.857,87.5,313,2025/26
+356,blocks,Blocks,0.571,29.7,313,2025/26
+356,interceptions,Interceptions,0.929,31.3,313,2025/26
+356,tackles,Tackles,0.857,8.3,313,2025/26
+356,recoveries,Ball recoveries,3.5,51.4,313,2025/26
+356,passes,Passes completed,60.143,83.1,313,2025/26
+356,final_third,Final-third passes completed,10.786,93.0,313,2025/26
+627,goals,Goals,0.11,26.9,268,this season
+627,xg,Expected goals,0.315,82.1,296,2025/26
+627,shots_on_target,Shots on target,0.22,7.5,268,this season
+627,assists,Assists,0.441,91.8,268,this season
+627,xa,Expected assists,0.18,63.9,296,2025/26
+627,chances,Chances created,1.542,47.0,296,2025/26
+627,final_third,Final-third passes completed,11.016,59.8,296,2025/26
+627,ground_duels,Ground duels won,4.517,66.9,296,2025/26
+367,goals,Goals,0.13,30.6,268,this season
+367,xg,Expected goals,0.196,51.4,296,2025/26
+367,shots_on_target,Shots on target,0.389,21.6,268,this season
+367,assists,Assists,0.389,86.2,268,this season
+367,xa,Expected assists,0.263,89.9,296,2025/26
+367,chances,Chances created,2.334,83.4,296,2025/26
+367,final_third,Final-third passes completed,11.023,59.8,296,2025/26
+367,ground_duels,Ground duels won,4.28,60.5,296,2025/26
+372,passes,Passes completed,47.982,79.1,345,2025/26
+372,final_third,Final-third passes completed,15.935,90.4,345,2025/26
+372,chances,Chances created,0.979,50.7,345,2025/26
+372,xa,Expected assists,0.119,71.0,345,2025/26
+372,tackles,Tackles,2.315,71.6,345,2025/26
+372,interceptions,Interceptions,1.424,85.2,345,2025/26
+372,recoveries,Ball recoveries,5.341,78.3,345,2025/26
+372,ground_duels,Ground duels won,4.095,66.1,345,2025/26
+377,goals,Goals,0.373,82.3,268,this season
+377,xg,Expected goals,0.248,65.2,296,2025/26
+377,shots_on_target,Shots on target,0.871,61.2,268,this season
+377,assists,Assists,0.124,42.2,268,this season
+377,xa,Expected assists,0.083,10.8,296,2025/26
+377,chances,Chances created,1.12,19.9,296,2025/26
+377,final_third,Final-third passes completed,9.585,45.6,296,2025/26
+377,ground_duels,Ground duels won,4.357,63.5,296,2025/26
+375,passes,Passes completed,68.894,95.9,345,2025/26
+375,final_third,Final-third passes completed,21.106,97.4,345,2025/26
+375,chances,Chances created,0.796,37.4,345,2025/26
+375,xa,Expected assists,0.086,56.2,345,2025/26
+375,tackles,Tackles,3.186,94.8,345,2025/26
+375,interceptions,Interceptions,1.991,98.6,345,2025/26
+375,recoveries,Ball recoveries,6.372,95.9,345,2025/26
+375,ground_duels,Ground duels won,3.982,62.0,345,2025/26
+368,goals,Goals,0.264,61.2,268,this season
+368,xg,Expected goals,0.26,69.3,296,2025/26
+368,shots_on_target,Shots on target,1.056,76.9,268,this season
+368,assists,Assists,0.088,29.5,268,this season
+368,xa,Expected assists,0.211,76.0,296,2025/26
+368,chances,Chances created,2.815,94.9,296,2025/26
+368,final_third,Final-third passes completed,18.563,94.3,296,2025/26
+368,ground_duels,Ground duels won,2.551,9.8,296,2025/26
+366,goals,Goals,0.218,53.4,268,this season
+366,xg,Expected goals,0.242,63.5,296,2025/26
+366,shots_on_target,Shots on target,0.946,66.8,268,this season
+366,assists,Assists,0.364,83.6,268,this season
+366,xa,Expected assists,0.271,91.2,296,2025/26
+366,chances,Chances created,3.42,98.3,296,2025/26
+366,final_third,Final-third passes completed,19.499,95.9,296,2025/26
+366,ground_duels,Ground duels won,3.929,49.0,296,2025/26
+379,goals,Goals,0.544,66.0,147,this season
+379,xg,Expected goals,0.592,90.3,186,2025/26
+379,shots_on_target,Shots on target,1.165,55.1,147,this season
+379,assists,Assists,0.0,15.6,147,this season
+379,xa,Expected assists,0.051,31.7,186,2025/26
+379,chances,Chances created,0.932,41.9,186,2025/26
+379,aerials,Aerial duels won,0.854,18.3,186,2025/26
+384,saves_pct,Save rate (%),64.29,32.7,110,this season
+384,goals_prevented,Goals prevented,0.073,71.7,113,2025/26
+384,conceded,Goals conceded,1.333,67.3,110,this season
+384,clean_sheets,Clean-sheet rate (%),26.667,52.7,110,this season
+388,aerials,Aerial duels won,1.692,29.7,313,2025/26
+388,clearances,Clearances,3.692,15.0,313,2025/26
+388,blocks,Blocks,0.385,9.3,313,2025/26
+388,interceptions,Interceptions,0.769,16.0,313,2025/26
+388,tackles,Tackles,1.538,55.6,313,2025/26
+388,recoveries,Ball recoveries,3.538,53.0,313,2025/26
+388,passes,Passes completed,72.462,95.8,313,2025/26
+388,final_third,Final-third passes completed,12.308,96.8,313,2025/26
+391,xa,Expected assists,0.116,63.7,251,2025/26
+391,chances,Chances created,0.804,33.1,251,2025/26
+391,final_third,Final-third passes completed,9.643,68.5,251,2025/26
+391,passes,Passes completed,39.107,76.9,251,2025/26
+391,tackles,Tackles,2.143,64.9,251,2025/26
+391,interceptions,Interceptions,1.518,94.8,251,2025/26
+391,ground_duels,Ground duels won,3.75,62.5,251,2025/26
+391,aerials,Aerial duels won,2.5,97.6,251,2025/26
+393,aerials,Aerial duels won,1.676,28.8,313,2025/26
+393,clearances,Clearances,3.647,14.1,313,2025/26
+393,blocks,Blocks,0.493,21.4,313,2025/26
+393,interceptions,Interceptions,1.479,84.3,313,2025/26
+393,tackles,Tackles,2.662,98.1,313,2025/26
+393,recoveries,Ball recoveries,4.239,76.4,313,2025/26
+393,passes,Passes completed,68.412,94.2,313,2025/26
+393,final_third,Final-third passes completed,11.238,94.2,313,2025/26
+389,xa,Expected assists,0.077,39.4,251,2025/26
+389,chances,Chances created,0.689,25.5,251,2025/26
+389,final_third,Final-third passes completed,11.594,82.1,251,2025/26
+389,passes,Passes completed,44.082,87.6,251,2025/26
+389,tackles,Tackles,2.066,62.2,251,2025/26
+389,interceptions,Interceptions,0.918,44.2,251,2025/26
+389,ground_duels,Ground duels won,3.329,49.0,251,2025/26
+389,aerials,Aerial duels won,1.492,86.5,251,2025/26
+387,xa,Expected assists,0.117,64.1,251,2025/26
+387,chances,Chances created,0.984,49.4,251,2025/26
+387,final_third,Final-third passes completed,11.311,80.1,251,2025/26
+387,passes,Passes completed,37.541,71.3,251,2025/26
+387,tackles,Tackles,1.803,44.2,251,2025/26
+387,interceptions,Interceptions,0.656,23.1,251,2025/26
+387,ground_duels,Ground duels won,3.77,62.5,251,2025/26
+387,aerials,Aerial duels won,1.475,85.7,251,2025/26
+390,aerials,Aerial duels won,2.615,72.2,313,2025/26
+390,clearances,Clearances,3.769,16.6,313,2025/26
+390,blocks,Blocks,0.462,16.3,313,2025/26
+390,interceptions,Interceptions,0.769,16.0,313,2025/26
+390,tackles,Tackles,0.385,0.3,313,2025/26
+390,recoveries,Ball recoveries,3.308,42.5,313,2025/26
+390,passes,Passes completed,84.077,99.7,313,2025/26
+390,final_third,Final-third passes completed,7.615,81.5,313,2025/26
+481,passes,Passes completed,71.603,97.1,345,2025/26
+481,final_third,Final-third passes completed,16.484,91.0,345,2025/26
+481,chances,Chances created,1.472,78.0,345,2025/26
+481,xa,Expected assists,0.18,90.1,345,2025/26
+481,tackles,Tackles,1.987,57.1,345,2025/26
+481,interceptions,Interceptions,1.03,60.3,345,2025/26
+481,recoveries,Ball recoveries,6.034,93.3,345,2025/26
+481,ground_duels,Ground duels won,6.697,98.8,345,2025/26
+616,passes,Passes completed,54.58,87.8,345,2025/26
+616,final_third,Final-third passes completed,9.821,59.1,345,2025/26
+616,chances,Chances created,0.644,25.5,345,2025/26
+616,xa,Expected assists,0.071,43.5,345,2025/26
+616,tackles,Tackles,1.288,14.5,345,2025/26
+616,interceptions,Interceptions,0.483,9.6,345,2025/26
+616,recoveries,Ball recoveries,3.864,26.1,345,2025/26
+616,ground_duels,Ground duels won,3.864,58.6,345,2025/26
+399,goals,Goals,0.743,97.4,268,this season
+399,xg,Expected goals,0.303,78.7,296,2025/26
+399,shots_on_target,Shots on target,1.188,83.2,268,this season
+399,assists,Assists,0.297,72.8,268,this season
+399,xa,Expected assists,0.28,91.2,296,2025/26
+399,chances,Chances created,3.119,97.3,296,2025/26
+399,final_third,Final-third passes completed,18.713,94.6,296,2025/26
+399,ground_duels,Ground duels won,3.119,21.6,296,2025/26
+400,goals,Goals,0.12,28.9,268,this season
+400,xg,Expected goals,0.119,20.6,296,2025/26
+400,shots_on_target,Shots on target,0.481,28.9,268,this season
+400,assists,Assists,0.36,83.4,268,this season
+400,xa,Expected assists,0.3,92.9,296,2025/26
+400,chances,Chances created,2.283,81.8,296,2025/26
+400,final_third,Final-third passes completed,16.943,90.9,296,2025/26
+400,ground_duels,Ground duels won,8.171,99.0,296,2025/26
+155,passes,Passes completed,54.096,87.2,345,2025/26
+155,final_third,Final-third passes completed,18.0,94.2,345,2025/26
+155,chances,Chances created,1.733,86.4,345,2025/26
+155,xa,Expected assists,0.165,86.7,345,2025/26
+155,tackles,Tackles,1.251,12.8,345,2025/26
+155,interceptions,Interceptions,1.059,63.8,345,2025/26
+155,recoveries,Ball recoveries,3.561,15.4,345,2025/26
+155,ground_duels,Ground duels won,4.332,72.5,345,2025/26
+398,goals,Goals,0.183,45.1,268,this season
+398,xg,Expected goals,0.463,94.6,296,2025/26
+398,shots_on_target,Shots on target,0.366,19.4,268,this season
+398,assists,Assists,0.366,84.5,268,this season
+398,xa,Expected assists,0.331,96.6,296,2025/26
+398,chances,Chances created,2.927,95.6,296,2025/26
+398,final_third,Final-third passes completed,15.732,87.8,296,2025/26
+398,ground_duels,Ground duels won,5.122,78.7,296,2025/26
+237,goals,Goals,0.083,21.3,268,this season
+237,xg,Expected goals,0.261,69.3,296,2025/26
+237,shots_on_target,Shots on target,0.91,63.4,268,this season
+237,assists,Assists,0.331,78.7,268,this season
+237,xa,Expected assists,0.166,57.1,296,2025/26
+237,chances,Chances created,1.406,38.5,296,2025/26
+237,final_third,Final-third passes completed,16.213,89.9,296,2025/26
+237,ground_duels,Ground duels won,6.121,91.9,296,2025/26
+397,goals,Goals,0.26,60.4,268,this season
+397,xg,Expected goals,0.134,26.7,296,2025/26
+397,shots_on_target,Shots on target,0.91,63.8,268,this season
+397,assists,Assists,0.39,86.8,268,this season
+397,xa,Expected assists,0.204,74.3,296,2025/26
+397,chances,Chances created,1.431,40.9,296,2025/26
+397,final_third,Final-third passes completed,11.575,63.5,296,2025/26
+397,ground_duels,Ground duels won,3.251,26.4,296,2025/26
+411,goals,Goals,0.873,91.2,147,this season
+411,xg,Expected goals,0.772,96.8,186,2025/26
+411,shots_on_target,Shots on target,1.746,87.8,147,this season
+411,assists,Assists,0.0,15.6,147,this season
+411,xa,Expected assists,0.067,45.2,186,2025/26
+411,chances,Chances created,0.537,9.1,186,2025/26
+411,aerials,Aerial duels won,2.216,59.1,186,2025/26
+412,saves_pct,Save rate (%),60.98,15.5,110,this season
+412,goals_prevented,Goals prevented,-0.027,40.7,113,2025/26
+412,conceded,Goals conceded,2.133,15.9,110,this season
+412,clean_sheets,Clean-sheet rate (%),0.0,5.0,110,this season
+417,xa,Expected assists,0.096,52.2,251,2025/26
+417,chances,Chances created,1.656,88.4,251,2025/26
+417,final_third,Final-third passes completed,10.018,72.9,251,2025/26
+417,passes,Passes completed,38.004,73.3,251,2025/26
+417,tackles,Tackles,2.484,82.9,251,2025/26
+417,interceptions,Interceptions,1.573,96.4,251,2025/26
+417,ground_duels,Ground duels won,3.477,55.0,251,2025/26
+417,aerials,Aerial duels won,2.567,98.8,251,2025/26
+418,aerials,Aerial duels won,4.427,96.8,313,2025/26
+418,clearances,Clearances,4.198,24.3,313,2025/26
+418,blocks,Blocks,0.458,15.7,313,2025/26
+418,interceptions,Interceptions,1.679,94.6,313,2025/26
+418,tackles,Tackles,0.84,8.0,313,2025/26
+418,recoveries,Ball recoveries,4.427,80.5,313,2025/26
+418,passes,Passes completed,50.382,62.3,313,2025/26
+418,final_third,Final-third passes completed,5.725,64.9,313,2025/26
+419,aerials,Aerial duels won,1.475,17.9,313,2025/26
+419,clearances,Clearances,3.518,11.5,313,2025/26
+419,blocks,Blocks,0.794,62.3,313,2025/26
+419,interceptions,Interceptions,0.794,17.6,313,2025/26
+419,tackles,Tackles,0.908,9.6,313,2025/26
+419,recoveries,Ball recoveries,3.178,36.1,313,2025/26
+419,passes,Passes completed,53.001,69.0,313,2025/26
+419,final_third,Final-third passes completed,7.264,79.9,313,2025/26
+423,xa,Expected assists,0.1,55.4,251,2025/26
+423,chances,Chances created,1.036,53.4,251,2025/26
+423,final_third,Final-third passes completed,11.655,82.5,251,2025/26
+423,passes,Passes completed,42.345,84.1,251,2025/26
+423,tackles,Tackles,1.683,33.5,251,2025/26
+423,interceptions,Interceptions,1.683,98.4,251,2025/26
+423,ground_duels,Ground duels won,1.942,3.2,251,2025/26
+423,aerials,Aerial duels won,1.813,92.8,251,2025/26
+420,aerials,Aerial duels won,1.28,12.8,313,2025/26
+420,clearances,Clearances,4.123,24.0,313,2025/26
+420,blocks,Blocks,0.284,4.5,313,2025/26
+420,interceptions,Interceptions,2.559,100.0,313,2025/26
+420,tackles,Tackles,3.412,100.0,313,2025/26
+420,recoveries,Ball recoveries,4.976,92.3,313,2025/26
+420,passes,Passes completed,42.938,37.1,313,2025/26
+420,final_third,Final-third passes completed,10.806,93.3,313,2025/26
+431,goals,Goals,0.0,9.9,268,this season
+431,xg,Expected goals,0.293,75.3,296,2025/26
+431,shots_on_target,Shots on target,0.939,66.8,268,this season
+431,assists,Assists,0.0,12.5,268,this season
+431,xa,Expected assists,0.106,22.0,296,2025/26
+431,chances,Chances created,0.939,10.1,296,2025/26
+431,final_third,Final-third passes completed,12.965,74.0,296,2025/26
+431,ground_duels,Ground duels won,5.073,77.4,296,2025/26
+162,passes,Passes completed,56.582,89.9,345,2025/26
+162,final_third,Final-third passes completed,12.2,75.4,345,2025/26
+162,chances,Chances created,0.884,44.3,345,2025/26
+162,xa,Expected assists,0.066,39.1,345,2025/26
+162,tackles,Tackles,3.36,96.5,345,2025/26
+162,interceptions,Interceptions,1.061,63.8,345,2025/26
+162,recoveries,Ball recoveries,4.951,64.9,345,2025/26
+162,ground_duels,Ground duels won,5.305,90.4,345,2025/26
+426,goals,Goals,0.357,77.8,268,this season
+426,xg,Expected goals,0.361,87.5,296,2025/26
+426,shots_on_target,Shots on target,1.0,71.1,268,this season
+426,assists,Assists,0.286,70.9,268,this season
+426,xa,Expected assists,0.278,91.2,296,2025/26
+426,chances,Chances created,3.286,98.0,296,2025/26
+426,final_third,Final-third passes completed,20.714,98.3,296,2025/26
+426,ground_duels,Ground duels won,2.286,7.4,296,2025/26
+428,goals,Goals,0.308,40.1,147,this season
+428,xg,Expected goals,0.248,18.8,186,2025/26
+428,shots_on_target,Shots on target,1.13,52.4,147,this season
+428,assists,Assists,0.205,73.5,147,this season
+428,xa,Expected assists,0.157,90.3,186,2025/26
+428,chances,Chances created,1.644,86.6,186,2025/26
+428,aerials,Aerial duels won,0.514,7.5,186,2025/26
+432,passes,Passes completed,63.928,93.9,345,2025/26
+432,final_third,Final-third passes completed,18.25,94.2,345,2025/26
+432,chances,Chances created,1.356,73.9,345,2025/26
+432,xa,Expected assists,0.093,60.0,345,2025/26
+432,tackles,Tackles,2.503,81.7,345,2025/26
+432,interceptions,Interceptions,1.356,82.6,345,2025/26
+432,recoveries,Ball recoveries,8.656,100.0,345,2025/26
+432,ground_duels,Ground duels won,5.527,92.8,345,2025/26
+427,goals,Goals,0.384,83.6,268,this season
+427,xg,Expected goals,0.508,96.3,296,2025/26
+427,shots_on_target,Shots on target,1.307,86.9,268,this season
+427,assists,Assists,0.077,27.6,268,this season
+427,xa,Expected assists,0.176,62.8,296,2025/26
+427,chances,Chances created,1.845,63.9,296,2025/26
+427,final_third,Final-third passes completed,10.376,55.1,296,2025/26
+427,ground_duels,Ground duels won,2.536,9.8,296,2025/26
+43,passes,Passes completed,57.186,90.7,345,2025/26
+43,final_third,Final-third passes completed,18.366,94.8,345,2025/26
+43,chances,Chances created,1.654,83.8,345,2025/26
+43,xa,Expected assists,0.119,70.7,345,2025/26
+43,tackles,Tackles,2.785,89.0,345,2025/26
+43,interceptions,Interceptions,1.044,62.3,345,2025/26
+43,recoveries,Ball recoveries,5.832,89.6,345,2025/26
+43,ground_duels,Ground duels won,5.571,93.0,345,2025/26
+567,saves_pct,Save rate (%),72.22,76.4,110,this season
+567,goals_prevented,Goals prevented,0.465,100.0,113,2025/26
+567,conceded,Goals conceded,1.333,67.3,110,this season
+567,clean_sheets,Clean-sheet rate (%),26.667,52.7,110,this season
+447,aerials,Aerial duels won,4.834,98.7,313,2025/26
+447,clearances,Clearances,8.104,98.1,313,2025/26
+447,blocks,Blocks,1.422,98.7,313,2025/26
+447,interceptions,Interceptions,0.995,39.3,313,2025/26
+447,tackles,Tackles,0.853,8.3,313,2025/26
+447,recoveries,Ball recoveries,2.559,7.7,313,2025/26
+447,passes,Passes completed,52.749,67.7,313,2025/26
+447,final_third,Final-third passes completed,3.697,31.9,313,2025/26
+448,aerials,Aerial duels won,5.25,99.4,313,2025/26
+448,clearances,Clearances,7.375,94.6,313,2025/26
+448,blocks,Blocks,0.5,22.4,313,2025/26
+448,interceptions,Interceptions,1.25,65.8,313,2025/26
+448,tackles,Tackles,1.75,70.9,313,2025/26
+448,recoveries,Ball recoveries,2.375,4.5,313,2025/26
+448,passes,Passes completed,33.375,10.9,313,2025/26
+448,final_third,Final-third passes completed,3.875,35.5,313,2025/26
+593,xa,Expected assists,0.046,12.7,251,2025/26
+593,chances,Chances created,0.798,32.3,251,2025/26
+593,final_third,Final-third passes completed,5.475,14.3,251,2025/26
+593,passes,Passes completed,25.779,28.3,251,2025/26
+593,tackles,Tackles,1.939,54.6,251,2025/26
+593,interceptions,Interceptions,0.57,17.9,251,2025/26
+593,ground_duels,Ground duels won,2.966,34.3,251,2025/26
+593,aerials,Aerial duels won,1.255,74.5,251,2025/26
+449,xa,Expected assists,0.097,52.6,251,2025/26
+449,chances,Chances created,0.869,37.8,251,2025/26
+449,final_third,Final-third passes completed,10.824,77.7,251,2025/26
+449,passes,Passes completed,34.276,62.9,251,2025/26
+449,tackles,Tackles,2.272,72.9,251,2025/26
+449,interceptions,Interceptions,1.47,90.4,251,2025/26
+449,ground_duels,Ground duels won,5.078,92.4,251,2025/26
+449,aerials,Aerial duels won,1.002,59.8,251,2025/26
+445,aerials,Aerial duels won,3.551,91.7,313,2025/26
+445,clearances,Clearances,6.252,76.0,313,2025/26
+445,blocks,Blocks,1.158,93.0,313,2025/26
+445,interceptions,Interceptions,1.081,49.8,313,2025/26
+445,tackles,Tackles,0.309,0.0,313,2025/26
+445,recoveries,Ball recoveries,3.782,62.0,313,2025/26
+445,passes,Passes completed,43.148,37.4,313,2025/26
+445,final_third,Final-third passes completed,4.786,51.8,313,2025/26
+453,goals,Goals,0.408,87.3,268,this season
+453,xg,Expected goals,0.323,83.8,296,2025/26
+453,shots_on_target,Shots on target,0.953,69.0,268,this season
+453,assists,Assists,0.136,44.0,268,this season
+453,xa,Expected assists,0.117,27.7,296,2025/26
+453,chances,Chances created,1.43,40.9,296,2025/26
+453,final_third,Final-third passes completed,8.51,32.8,296,2025/26
+453,ground_duels,Ground duels won,2.587,11.1,296,2025/26
+454,goals,Goals,0.284,65.7,268,this season
+454,xg,Expected goals,0.168,41.2,296,2025/26
+454,shots_on_target,Shots on target,0.711,46.6,268,this season
+454,assists,Assists,0.142,45.1,268,this season
+454,xa,Expected assists,0.12,30.7,296,2025/26
+454,chances,Chances created,1.28,29.1,296,2025/26
+454,final_third,Final-third passes completed,6.825,18.6,296,2025/26
+454,ground_duels,Ground duels won,3.697,41.2,296,2025/26
+457,goals,Goals,0.144,34.7,268,this season
+457,xg,Expected goals,0.065,4.1,296,2025/26
+457,shots_on_target,Shots on target,0.289,11.2,268,this season
+457,assists,Assists,0.433,91.8,268,this season
+457,xa,Expected assists,0.197,70.9,296,2025/26
+457,chances,Chances created,2.311,82.4,296,2025/26
+457,final_third,Final-third passes completed,6.501,15.2,296,2025/26
+457,ground_duels,Ground duels won,3.323,26.7,296,2025/26
+456,passes,Passes completed,39.02,57.7,345,2025/26
+456,final_third,Final-third passes completed,11.373,70.1,345,2025/26
+456,chances,Chances created,0.784,36.8,345,2025/26
+456,xa,Expected assists,0.065,38.0,345,2025/26
+456,tackles,Tackles,3.137,94.2,345,2025/26
+456,interceptions,Interceptions,0.588,17.1,345,2025/26
+456,recoveries,Ball recoveries,4.314,39.4,345,2025/26
+456,ground_duels,Ground duels won,4.902,88.1,345,2025/26
+459,passes,Passes completed,39.873,60.6,345,2025/26
+459,final_third,Final-third passes completed,8.15,38.6,345,2025/26
+459,chances,Chances created,0.789,37.1,345,2025/26
+459,xa,Expected assists,0.048,23.2,345,2025/26
+459,tackles,Tackles,1.49,22.3,345,2025/26
+459,interceptions,Interceptions,1.402,84.1,345,2025/26
+459,recoveries,Ball recoveries,5.083,68.7,345,2025/26
+459,ground_duels,Ground duels won,2.278,5.8,345,2025/26
+405,passes,Passes completed,46.769,77.4,345,2025/26
+405,final_third,Final-third passes completed,11.004,67.0,345,2025/26
+405,chances,Chances created,1.441,77.7,345,2025/26
+405,xa,Expected assists,0.108,67.5,345,2025/26
+405,tackles,Tackles,1.703,37.4,345,2025/26
+405,interceptions,Interceptions,1.572,91.3,345,2025/26
+405,recoveries,Ball recoveries,5.895,90.1,345,2025/26
+405,ground_duels,Ground duels won,3.013,27.2,345,2025/26
+460,passes,Passes completed,28.105,18.8,345,2025/26
+460,final_third,Final-third passes completed,9.684,57.4,345,2025/26
+460,chances,Chances created,0.947,47.5,345,2025/26
+460,xa,Expected assists,0.048,23.2,345,2025/26
+460,tackles,Tackles,2.0,57.4,345,2025/26
+460,interceptions,Interceptions,0.526,12.5,345,2025/26
+460,recoveries,Ball recoveries,3.684,18.3,345,2025/26
+460,ground_duels,Ground duels won,4.632,83.5,345,2025/26
+465,goals,Goals,0.134,8.8,147,this season
+465,xg,Expected goals,0.121,1.1,186,2025/26
+465,shots_on_target,Shots on target,0.134,0.0,147,this season
+465,assists,Assists,0.268,81.0,147,this season
+465,xa,Expected assists,0.048,27.4,186,2025/26
+465,chances,Chances created,1.073,53.8,186,2025/26
+465,aerials,Aerial duels won,0.671,11.3,186,2025/26
+464,goals,Goals,0.118,8.2,147,this season
+464,xg,Expected goals,0.407,55.4,186,2025/26
+464,shots_on_target,Shots on target,0.706,18.4,147,this season
+464,assists,Assists,0.118,44.2,147,this season
+464,xa,Expected assists,0.024,7.5,186,2025/26
+464,chances,Chances created,0.588,11.8,186,2025/26
+464,aerials,Aerial duels won,2.353,64.5,186,2025/26
+467,saves_pct,Save rate (%),61.54,18.2,110,this season
+467,goals_prevented,Goals prevented,-0.081,23.0,113,2025/26
+467,conceded,Goals conceded,1.333,67.3,110,this season
+467,clean_sheets,Clean-sheet rate (%),13.333,17.7,110,this season
+581,aerials,Aerial duels won,3.958,94.6,313,2025/26
+581,clearances,Clearances,6.596,85.0,313,2025/26
+581,blocks,Blocks,1.612,99.7,313,2025/26
+581,interceptions,Interceptions,0.879,25.6,313,2025/26
+581,tackles,Tackles,1.173,25.6,313,2025/26
+581,recoveries,Ball recoveries,5.277,96.2,313,2025/26
+581,passes,Passes completed,38.111,22.4,313,2025/26
+581,final_third,Final-third passes completed,1.906,2.9,313,2025/26
+474,aerials,Aerial duels won,1.545,21.4,313,2025/26
+474,clearances,Clearances,4.017,20.8,313,2025/26
+474,blocks,Blocks,0.386,9.6,313,2025/26
+474,interceptions,Interceptions,0.618,6.1,313,2025/26
+474,tackles,Tackles,1.777,73.2,313,2025/26
+474,recoveries,Ball recoveries,4.249,76.7,313,2025/26
+474,passes,Passes completed,38.549,22.4,313,2025/26
+474,final_third,Final-third passes completed,6.18,69.0,313,2025/26
+471,aerials,Aerial duels won,2.0,45.0,313,2025/26
+471,clearances,Clearances,5.625,58.6,313,2025/26
+471,blocks,Blocks,1.0,83.7,313,2025/26
+471,interceptions,Interceptions,1.25,65.8,313,2025/26
+471,tackles,Tackles,1.125,21.4,313,2025/26
+471,recoveries,Ball recoveries,3.625,58.1,313,2025/26
+471,passes,Passes completed,31.125,6.4,313,2025/26
+471,final_third,Final-third passes completed,2.0,3.8,313,2025/26
+472,aerials,Aerial duels won,1.869,38.3,313,2025/26
+472,clearances,Clearances,5.809,65.8,313,2025/26
+472,blocks,Blocks,0.601,33.9,313,2025/26
+472,interceptions,Interceptions,1.602,92.7,313,2025/26
+472,tackles,Tackles,2.136,88.2,313,2025/26
+472,recoveries,Ball recoveries,5.007,92.7,313,2025/26
+472,passes,Passes completed,42.463,34.8,313,2025/26
+472,final_third,Final-third passes completed,7.545,81.2,313,2025/26
+201,xa,Expected assists,0.086,46.6,251,2025/26
+201,chances,Chances created,1.415,80.1,251,2025/26
+201,final_third,Final-third passes completed,9.574,68.5,251,2025/26
+201,passes,Passes completed,31.388,49.0,251,2025/26
+201,tackles,Tackles,2.914,94.8,251,2025/26
+201,interceptions,Interceptions,0.666,23.5,251,2025/26
+201,ground_duels,Ground duels won,3.414,52.2,251,2025/26
+201,aerials,Aerial duels won,1.998,94.8,251,2025/26
+469,xa,Expected assists,0.098,55.0,251,2025/26
+469,chances,Chances created,0.966,47.0,251,2025/26
+469,final_third,Final-third passes completed,6.069,24.3,251,2025/26
+469,passes,Passes completed,23.655,17.9,251,2025/26
+469,tackles,Tackles,2.0,59.8,251,2025/26
+469,interceptions,Interceptions,0.966,48.6,251,2025/26
+469,ground_duels,Ground duels won,3.379,51.0,251,2025/26
+469,aerials,Aerial duels won,1.655,90.4,251,2025/26
+480,goals,Goals,0.214,52.8,268,this season
+480,xg,Expected goals,0.364,88.9,296,2025/26
+480,shots_on_target,Shots on target,0.714,46.8,268,this season
+480,assists,Assists,0.286,70.9,268,this season
+480,xa,Expected assists,0.239,86.1,296,2025/26
+480,chances,Chances created,2.786,93.9,296,2025/26
+480,final_third,Final-third passes completed,11.714,64.9,296,2025/26
+480,ground_duels,Ground duels won,3.643,39.2,296,2025/26
+486,goals,Goals,0.0,9.9,268,this season
+486,xg,Expected goals,0.129,24.7,296,2025/26
+486,shots_on_target,Shots on target,0.631,39.9,268,this season
+486,assists,Assists,0.0,12.5,268,this season
+486,xa,Expected assists,0.171,59.1,296,2025/26
+486,chances,Chances created,1.802,62.5,296,2025/26
+486,final_third,Final-third passes completed,11.441,62.8,296,2025/26
+486,ground_duels,Ground duels won,5.225,79.7,296,2025/26
+483,goals,Goals,0.331,72.8,268,this season
+483,xg,Expected goals,0.383,89.5,296,2025/26
+483,shots_on_target,Shots on target,0.883,61.6,268,this season
+483,assists,Assists,0.11,38.1,268,this season
+483,xa,Expected assists,0.155,51.4,296,2025/26
+483,chances,Chances created,1.104,19.3,296,2025/26
+483,final_third,Final-third passes completed,5.521,6.8,296,2025/26
+483,ground_duels,Ground duels won,2.65,11.8,296,2025/26
+558,passes,Passes completed,30.675,24.3,345,2025/26
+558,final_third,Final-third passes completed,7.552,30.4,345,2025/26
+558,chances,Chances created,0.701,30.4,345,2025/26
+558,xa,Expected assists,0.085,55.7,345,2025/26
+558,tackles,Tackles,3.036,92.5,345,2025/26
+558,interceptions,Interceptions,1.168,72.5,345,2025/26
+558,recoveries,Ball recoveries,5.995,92.5,345,2025/26
+558,ground_duels,Ground duels won,4.671,84.6,345,2025/26
+167,goals,Goals,0.361,43.5,147,this season
+167,xg,Expected goals,0.341,40.9,186,2025/26
+167,shots_on_target,Shots on target,0.631,12.9,147,this season
+167,assists,Assists,0.0,15.6,147,this season
+167,xa,Expected assists,0.071,46.8,186,2025/26
+167,chances,Chances created,1.172,61.8,186,2025/26
+167,aerials,Aerial duels won,1.533,43.5,186,2025/26
+491,goals,Goals,0.341,42.9,147,this season
+491,xg,Expected goals,0.363,46.8,186,2025/26
+491,shots_on_target,Shots on target,1.023,44.9,147,this season
+491,assists,Assists,0.0,15.6,147,this season
+491,xa,Expected assists,0.025,7.5,186,2025/26
+491,chances,Chances created,0.852,34.9,186,2025/26
+491,aerials,Aerial duels won,4.602,93.5,186,2025/26
+496,saves_pct,Save rate (%),71.15,67.3,110,this season
+496,goals_prevented,Goals prevented,0.01,50.4,113,2025/26
+496,conceded,Goals conceded,1.0,84.1,110,this season
+496,clean_sheets,Clean-sheet rate (%),40.0,84.1,110,this season
+499,xa,Expected assists,0.154,82.1,251,2025/26
+499,chances,Chances created,1.664,88.8,251,2025/26
+499,final_third,Final-third passes completed,17.196,97.6,251,2025/26
+499,passes,Passes completed,44.376,88.0,251,2025/26
+499,tackles,Tackles,1.803,44.2,251,2025/26
+499,interceptions,Interceptions,0.416,7.2,251,2025/26
+499,ground_duels,Ground duels won,3.467,54.6,251,2025/26
+499,aerials,Aerial duels won,0.139,1.2,251,2025/26
+502,xa,Expected assists,0.232,94.8,251,2025/26
+502,chances,Chances created,1.998,94.8,251,2025/26
+502,final_third,Final-third passes completed,19.313,98.0,251,2025/26
+502,passes,Passes completed,55.465,96.8,251,2025/26
+502,tackles,Tackles,1.142,6.4,251,2025/26
+502,interceptions,Interceptions,0.666,23.5,251,2025/26
+502,ground_duels,Ground duels won,1.427,0.4,251,2025/26
+502,aerials,Aerial duels won,0.666,35.1,251,2025/26
+112,aerials,Aerial duels won,4.593,98.1,313,2025/26
+112,clearances,Clearances,4.519,30.0,313,2025/26
+112,blocks,Blocks,0.889,73.2,313,2025/26
+112,interceptions,Interceptions,1.259,67.1,313,2025/26
+112,tackles,Tackles,1.259,33.9,313,2025/26
+112,recoveries,Ball recoveries,3.481,50.5,313,2025/26
+112,passes,Passes completed,82.37,99.4,313,2025/26
+112,final_third,Final-third passes completed,18.963,100.0,313,2025/26
+503,aerials,Aerial duels won,2.546,69.3,313,2025/26
+503,clearances,Clearances,4.106,23.6,313,2025/26
+503,blocks,Blocks,0.411,11.2,313,2025/26
+503,interceptions,Interceptions,0.493,2.2,313,2025/26
+503,tackles,Tackles,0.985,13.4,313,2025/26
+503,recoveries,Ball recoveries,3.777,62.0,313,2025/26
+503,passes,Passes completed,81.378,99.4,313,2025/26
+503,final_third,Final-third passes completed,12.974,97.8,313,2025/26
+516,passes,Passes completed,56.598,89.9,345,2025/26
+516,final_third,Final-third passes completed,14.183,86.4,345,2025/26
+516,chances,Chances created,0.398,4.9,345,2025/26
+516,xa,Expected assists,0.034,12.8,345,2025/26
+516,tackles,Tackles,2.916,91.6,345,2025/26
+516,interceptions,Interceptions,0.795,38.0,345,2025/26
+516,recoveries,Ball recoveries,6.097,93.6,345,2025/26
+516,ground_duels,Ground duels won,3.844,57.1,345,2025/26
+525,passes,Passes completed,69.569,95.9,345,2025/26
+525,final_third,Final-third passes completed,18.103,94.2,345,2025/26
+525,chances,Chances created,1.681,85.5,345,2025/26
+525,xa,Expected assists,0.135,78.0,345,2025/26
+525,tackles,Tackles,3.75,97.7,345,2025/26
+525,interceptions,Interceptions,0.517,12.5,345,2025/26
+525,recoveries,Ball recoveries,6.078,93.3,345,2025/26
+525,ground_duels,Ground duels won,4.526,79.4,345,2025/26
+519,passes,Passes completed,46.051,76.2,345,2025/26
+519,final_third,Final-third passes completed,12.611,78.6,345,2025/26
+519,chances,Chances created,0.382,4.6,345,2025/26
+519,xa,Expected assists,0.06,34.5,345,2025/26
+519,tackles,Tackles,3.439,96.8,345,2025/26
+519,interceptions,Interceptions,1.146,70.4,345,2025/26
+519,recoveries,Ball recoveries,5.732,87.0,345,2025/26
+519,ground_duels,Ground duels won,5.732,95.4,345,2025/26
+522,xa,Expected assists,0.071,35.1,251,2025/26
+522,chances,Chances created,0.645,23.1,251,2025/26
+522,final_third,Final-third passes completed,10.778,76.9,251,2025/26
+522,passes,Passes completed,36.479,69.3,251,2025/26
+522,tackles,Tackles,1.658,31.9,251,2025/26
+522,interceptions,Interceptions,1.198,72.9,251,2025/26
+522,ground_duels,Ground duels won,3.408,52.2,251,2025/26
+522,aerials,Aerial duels won,0.737,43.0,251,2025/26
+512,goals,Goals,0.097,23.1,268,this season
+512,xg,Expected goals,0.155,34.8,296,2025/26
+512,shots_on_target,Shots on target,0.388,21.6,268,this season
+512,assists,Assists,0.291,72.0,268,this season
+512,xa,Expected assists,0.138,40.2,296,2025/26
+512,chances,Chances created,1.552,47.3,296,2025/26
+512,final_third,Final-third passes completed,15.711,87.8,296,2025/26
+512,ground_duels,Ground duels won,6.886,97.0,296,2025/26
+515,goals,Goals,0.561,93.7,268,this season
+515,xg,Expected goals,0.339,86.1,296,2025/26
+515,shots_on_target,Shots on target,1.31,87.3,268,this season
+515,assists,Assists,0.0,12.5,268,this season
+515,xa,Expected assists,0.175,62.5,296,2025/26
+515,chances,Chances created,0.936,10.1,296,2025/26
+515,final_third,Final-third passes completed,22.079,98.6,296,2025/26
+515,ground_duels,Ground duels won,4.865,72.8,296,2025/26
+514,goals,Goals,0.18,44.8,268,this season
+514,xg,Expected goals,0.131,25.7,296,2025/26
+514,shots_on_target,Shots on target,0.36,19.0,268,this season
+514,assists,Assists,0.0,12.5,268,this season
+514,xa,Expected assists,0.096,16.2,296,2025/26
+514,chances,Chances created,1.8,62.5,296,2025/26
+514,final_third,Final-third passes completed,17.28,92.2,296,2025/26
+514,ground_duels,Ground duels won,5.76,87.2,296,2025/26
+455,passes,Passes completed,50.846,84.6,345,2025/26
+455,final_third,Final-third passes completed,15.301,88.7,345,2025/26
+455,chances,Chances created,0.863,43.5,345,2025/26
+455,xa,Expected assists,0.121,71.9,345,2025/26
+455,tackles,Tackles,2.354,73.9,345,2025/26
+455,interceptions,Interceptions,0.785,36.5,345,2025/26
+455,recoveries,Ball recoveries,4.629,52.5,345,2025/26
+455,ground_duels,Ground duels won,3.688,53.3,345,2025/26
+401,goals,Goals,0.106,6.1,147,this season
+401,xg,Expected goals,0.126,1.1,186,2025/26
+401,shots_on_target,Shots on target,0.635,14.3,147,this season
+401,assists,Assists,0.106,41.2,147,this season
+401,xa,Expected assists,0.044,25.3,186,2025/26
+401,chances,Chances created,0.952,44.1,186,2025/26
+401,aerials,Aerial duels won,0.529,8.1,186,2025/26
+526,goals,Goals,0.218,25.2,147,this season
+526,xg,Expected goals,0.406,55.4,186,2025/26
+526,shots_on_target,Shots on target,1.092,48.3,147,this season
+526,assists,Assists,0.109,42.2,147,this season
+526,xa,Expected assists,0.04,22.0,186,2025/26
+526,chances,Chances created,0.983,45.2,186,2025/26
+526,aerials,Aerial duels won,1.529,43.5,186,2025/26
+529,saves_pct,Save rate (%),62.9,23.6,110,this season
+529,goals_prevented,Goals prevented,-0.133,13.3,113,2025/26
+529,conceded,Goals conceded,1.533,51.4,110,this season
+529,clean_sheets,Clean-sheet rate (%),33.333,68.2,110,this season
+532,aerials,Aerial duels won,5.2,99.0,313,2025/26
+532,clearances,Clearances,6.2,75.1,313,2025/26
+532,blocks,Blocks,0.8,62.8,313,2025/26
+532,interceptions,Interceptions,0.8,17.6,313,2025/26
+532,tackles,Tackles,2.0,84.2,313,2025/26
+532,recoveries,Ball recoveries,2.4,5.8,313,2025/26
+532,passes,Passes completed,34.4,13.7,313,2025/26
+532,final_third,Final-third passes completed,3.4,24.8,313,2025/26
+501,aerials,Aerial duels won,1.669,28.8,313,2025/26
+501,clearances,Clearances,6.399,79.6,313,2025/26
+501,blocks,Blocks,0.974,80.8,313,2025/26
+501,interceptions,Interceptions,0.696,10.9,313,2025/26
+501,tackles,Tackles,0.556,1.3,313,2025/26
+501,recoveries,Ball recoveries,3.06,29.7,313,2025/26
+501,passes,Passes completed,33.385,10.9,313,2025/26
+501,final_third,Final-third passes completed,3.617,30.0,313,2025/26
+534,xa,Expected assists,0.097,52.6,251,2025/26
+534,chances,Chances created,0.824,34.3,251,2025/26
+534,final_third,Final-third passes completed,5.11,9.6,251,2025/26
+534,passes,Passes completed,19.203,4.8,251,2025/26
+534,tackles,Tackles,2.473,82.5,251,2025/26
+534,interceptions,Interceptions,0.824,37.5,251,2025/26
+534,ground_duels,Ground duels won,3.132,41.8,251,2025/26
+534,aerials,Aerial duels won,2.143,96.0,251,2025/26
+541,xa,Expected assists,0.095,52.2,251,2025/26
+541,chances,Chances created,0.422,6.8,251,2025/26
+541,final_third,Final-third passes completed,5.625,15.9,251,2025/26
+541,passes,Passes completed,29.109,39.8,251,2025/26
+541,tackles,Tackles,1.266,9.6,251,2025/26
+541,interceptions,Interceptions,0.844,39.4,251,2025/26
+541,ground_duels,Ground duels won,1.828,2.4,251,2025/26
+541,aerials,Aerial duels won,0.984,58.6,251,2025/26
+533,xa,Expected assists,0.071,34.3,251,2025/26
+533,chances,Chances created,0.557,15.5,251,2025/26
+533,final_third,Final-third passes completed,5.411,13.9,251,2025/26
+533,passes,Passes completed,24.907,22.7,251,2025/26
+533,tackles,Tackles,2.944,95.2,251,2025/26
+533,interceptions,Interceptions,1.989,99.6,251,2025/26
+533,ground_duels,Ground duels won,4.138,77.3,251,2025/26
+533,aerials,Aerial duels won,2.706,98.8,251,2025/26
+539,aerials,Aerial duels won,1.32,14.4,313,2025/26
+539,clearances,Clearances,6.822,87.5,313,2025/26
+539,blocks,Blocks,0.55,25.9,313,2025/26
+539,interceptions,Interceptions,0.77,16.0,313,2025/26
+539,tackles,Tackles,1.54,56.9,313,2025/26
+539,recoveries,Ball recoveries,3.081,31.3,313,2025/26
+539,passes,Passes completed,25.416,2.9,313,2025/26
+539,final_third,Final-third passes completed,3.411,24.9,313,2025/26
+536,xa,Expected assists,0.03,6.0,251,2025/26
+536,chances,Chances created,0.362,5.6,251,2025/26
+536,final_third,Final-third passes completed,5.648,15.9,251,2025/26
+536,passes,Passes completed,24.907,22.7,251,2025/26
+536,tackles,Tackles,1.955,55.0,251,2025/26
+536,interceptions,Interceptions,1.303,80.9,251,2025/26
+536,ground_duels,Ground duels won,3.62,59.8,251,2025/26
+536,aerials,Aerial duels won,1.665,90.8,251,2025/26
+613,passes,Passes completed,19.412,3.5,345,2025/26
+613,final_third,Final-third passes completed,3.529,0.0,345,2025/26
+613,chances,Chances created,0.16,1.2,345,2025/26
+613,xa,Expected assists,0.046,22.0,345,2025/26
+613,tackles,Tackles,1.283,14.5,345,2025/26
+613,interceptions,Interceptions,2.086,98.8,345,2025/26
+613,recoveries,Ball recoveries,4.973,67.0,345,2025/26
+613,ground_duels,Ground duels won,4.011,64.1,345,2025/26
+542,passes,Passes completed,25.0,9.9,345,2025/26
+542,final_third,Final-third passes completed,7.632,31.3,345,2025/26
+542,chances,Chances created,1.491,78.8,345,2025/26
+542,xa,Expected assists,0.171,88.1,345,2025/26
+542,tackles,Tackles,1.579,27.8,345,2025/26
+542,interceptions,Interceptions,0.614,20.0,345,2025/26
+542,recoveries,Ball recoveries,4.035,31.0,345,2025/26
+542,ground_duels,Ground duels won,4.737,86.1,345,2025/26
+551,goals,Goals,0.133,31.7,268,this season
+551,xg,Expected goals,0.104,15.5,296,2025/26
+551,shots_on_target,Shots on target,0.533,31.7,268,this season
+551,assists,Assists,0.133,43.3,268,this season
+551,xa,Expected assists,0.048,2.0,296,2025/26
+551,chances,Chances created,0.666,2.0,296,2025/26
+551,final_third,Final-third passes completed,6.923,19.3,296,2025/26
+551,ground_duels,Ground duels won,5.459,82.1,296,2025/26
+548,goals,Goals,0.0,9.9,268,this season
+548,xg,Expected goals,0.071,5.1,296,2025/26
+548,shots_on_target,Shots on target,0.172,6.3,268,this season
+548,assists,Assists,0.0,12.5,268,this season
+548,xa,Expected assists,0.044,1.0,296,2025/26
+548,chances,Chances created,0.862,8.4,296,2025/26
+548,final_third,Final-third passes completed,5.0,3.7,296,2025/26
+548,ground_duels,Ground duels won,4.483,66.6,296,2025/26
+545,passes,Passes completed,30.926,24.9,345,2025/26
+545,final_third,Final-third passes completed,8.407,41.7,345,2025/26
+545,chances,Chances created,0.901,45.8,345,2025/26
+545,xa,Expected assists,0.04,16.2,345,2025/26
+545,tackles,Tackles,1.276,14.5,345,2025/26
+545,interceptions,Interceptions,0.901,48.1,345,2025/26
+545,recoveries,Ball recoveries,3.903,28.1,345,2025/26
+545,ground_duels,Ground duels won,3.153,33.3,345,2025/26
+549,goals,Goals,0.0,9.9,268,this season
+549,xg,Expected goals,0.096,13.2,296,2025/26
+549,shots_on_target,Shots on target,0.0,0.9,268,this season
+549,assists,Assists,0.0,12.5,268,this season
+549,xa,Expected assists,0.089,13.5,296,2025/26
+549,chances,Chances created,0.534,1.0,296,2025/26
+549,final_third,Final-third passes completed,5.87,9.5,296,2025/26
+549,ground_duels,Ground duels won,1.779,1.7,296,2025/26
+544,passes,Passes completed,51.523,86.1,345,2025/26
+544,final_third,Final-third passes completed,16.253,90.7,345,2025/26
+544,chances,Chances created,2.211,95.4,345,2025/26
+544,xa,Expected assists,0.201,93.6,345,2025/26
+544,tackles,Tackles,1.548,26.1,345,2025/26
+544,interceptions,Interceptions,1.106,67.8,345,2025/26
+544,recoveries,Ball recoveries,6.192,95.1,345,2025/26
+544,ground_duels,Ground duels won,4.201,69.0,345,2025/26
+552,goals,Goals,0.404,50.3,147,this season
+552,xg,Expected goals,0.566,87.6,186,2025/26
+552,shots_on_target,Shots on target,0.943,36.1,147,this season
+552,assists,Assists,0.0,15.6,147,this season
+552,xa,Expected assists,0.019,4.8,186,2025/26
+552,chances,Chances created,0.943,43.0,186,2025/26
+552,aerials,Aerial duels won,2.964,78.0,186,2025/26
+553,goals,Goals,0.427,53.1,147,this season
+553,xg,Expected goals,0.53,83.9,186,2025/26
+553,shots_on_target,Shots on target,0.712,19.7,147,this season
+553,assists,Assists,0.0,15.6,147,this season
+553,xa,Expected assists,0.032,12.9,186,2025/26
+553,chances,Chances created,0.285,1.6,186,2025/26
+553,aerials,Aerial duels won,2.278,61.3,186,2025/26

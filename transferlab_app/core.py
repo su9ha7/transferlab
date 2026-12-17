@@ -98,6 +98,21 @@ def load_metrics() -> dict:
     return json.loads((APP_DATA / "metrics.json").read_text(encoding="utf-8"))
 
 
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live():
+    return pd.read_csv(APP_DATA / "live_players.csv")
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live_percentiles():
+    return pd.read_csv(APP_DATA / "live_percentiles.csv")
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
+def load_live_metrics():
+    return json.loads((APP_DATA / "live_metrics.json").read_text(encoding="utf-8"))
+
+
 # ------------------------------------------------------------------ season language
 def season_label(season: int) -> str:
     return f"{season}/{str(season + 1)[-2:]}"

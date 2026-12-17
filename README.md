@@ -171,7 +171,33 @@ By position (season-specific): goalkeepers +43.0%, midfielders +22.6%, defenders
 - For players under 26 the model is no better than assuming no change; its value is concentrated in older, more predictable players.
 - The validation seasons were reused heavily during development.
 
-## 12. Run locally
+## 12. Live prices and Europe percentiles (2026/27)
+
+`scripts/update_live.py` prices every player now at a Premier League club (577 on 14 December 2026) and ranks his metrics against his position across Europe's top five leagues. The dashboard opens on "Worth the price tag?", which compares what each player's stats say with his market value.
+
+| Estimate | What it uses | Players tested | MAE | Median miss | Within 20% |
+|---|---|---|---|---|---|
+| Predicted price today | value before the last Transfermarkt update, this season's matches, age, contract, fee, club | 529 | €2.42M | 7% | 86% |
+| Old value left unchanged | baseline | 529 | €2.86M | 0% | 78% |
+| Predicted price, only players whose value moved | | 254 | €3.23M | 10% | 77% |
+| Old value, same players | baseline | 254 | €5.96M | 20% | 54% |
+| Stats alone | no price, fee or club name; output over several seasons | 531 | €7.07M | 25% | 43% |
+
+- **Test:** Transfermarkt's 14 October 2026 update, using only matches played before it. Cross-validated by player, so nobody is priced by a model that saw his own new value. It is one update, and the model settings were compared on the same update, so treat the figures as slightly optimistic.
+- **About half of all values did not move** in that update, which is why the unchanged baseline looks strong overall.
+- **Superstars and the stats-alone price:** it uses gradient boosting on this season, the last two seasons (league and Europe) and the Premier League career, plus a half-strength correction for squeezed extremes. The 57 players worth €60M+ come out at 85% of their real value on average (55% with this season's stats only).
+- **Injured or benched:** `data/live/availability.csv` records who was injured, suspended or doubtful at each update (rebuilt from the source's history back to 5 October, then extended weekly). Playing time is measured only over games a player was available for. Players who had missed 30%+ of games through injury come out at 90% of their real value from stats alone. Absences before 5 October that cannot be tied to a known injury are marked unclear.
+- **No earlier value** (45 players): a fallback model is used and the app labels the price as rough.
+- **End of season:** trained on past autumn-to-summer changes. Backtest 2023-2025: MAE €4.58M against €5.47M for no change, better in each season. It is trained on players already established in the league, so it is less certain for newcomers.
+- **Percentiles:** goals, assists, shots on target, saves, goals conceded and clean sheets are ranked against this season's top-five-league players (450+ minutes). The other metrics are ranked against full 2025/26 seasons (900+ minutes), the latest with that detail for all five leagues.
+- **Track record:** every run adds that week's stats price, predicted price and market value to `data/live/gap_history.csv`. Saved weeks are never changed. After each big Transfermarkt update, the first list saved since the previous update is checked: did players whose stats price was 25%+ above their market value rise, and the reverse? Results appear on the home page. Nothing has been checked yet, so there is no evidence so far that gaps predict price moves.
+- **Weekly update:** `.github/workflows/update-live.yml` re-runs everything on Wednesdays. If a source breaks, the tests fail and the previous numbers stay.
+
+**Sources:** [pl-catalogue](https://github.com/oladeeayo/pl-catalogue) (non-commercial, attribution), [football-player-stats](https://github.com/vttoly/football-player-stats) (MIT), and [top5-football-dataset](https://github.com/m-mahadi/top5-football-dataset) for the anonymous per-90 figures in `data/live/` (research and educational use). Underlying rights stay with Transfermarkt, FBref, Opta, SofaScore, Understat and the Fantasy Premier League.
+
+**Known issues in the official 60-feature dataset** (left as they are, because its results are locked): market-history features were joined on names, so 110 rows (41 players, including Rodri, Alisson, Ederson and Gabriel) have none, and all 129 goalkeeper rows are missing `minutes_played`.
+
+## 13. Run locally
 
 Python 3.13+ (results were produced with Python 3.14 and the exact versions in `requirements.txt`).
 
@@ -189,12 +215,13 @@ Reproducing the pipeline outputs (no step re-runs the 2024 test):
 ```bash
 python scripts/generate_locked_rf_predictions.py   # rolling validation 2021-2023
 python scripts/build_prediction_intervals.py       # empirical forecast ranges
+python scripts/update_live.py                      # live prices and Europe percentiles (downloads data)
 python scripts/build_app_data.py                   # dashboard data (valuation history needs the raw DuckDB)
 ```
 
 All paths are derived from each script's location. Scripts that read `data/raw/` need the raw data downloaded locally first.
 
-## 13. Dashboard and deployment
+## 14. Dashboard and deployment
 
 The dashboard reads only the committed files in `data/app/` (built from the finalized outputs by `scripts/build_app_data.py`); it never trains or runs the model.
 
@@ -213,7 +240,7 @@ The dashboard reads only the committed files in `data/app/` (built from the fina
 4. Under **Advanced settings**, choose **Python 3.13** (the pinned packages need Python 3.11+; 3.13 was tested).
 5. Click **Deploy**. Dependencies install from `requirements.txt`; the theme comes from `.streamlit/config.toml`. No secrets are required.
 
-## 14. Screenshots
+## 15. Screenshots
 
 | Player forecast | Model performance |
 |---|---|
