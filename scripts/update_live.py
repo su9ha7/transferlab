@@ -580,6 +580,11 @@ def main():
     assert now["price_now"].notna().all() and not now["player_id"].duplicated().any()
     assert (now["price_low"] <= now["price_now"]).all() and (now["price_now"] <= now["price_high"]).all()
     now["position"] = now["position"].map(POSITION)
+    # Show the official Premier League (Opta) goals and assists. pl-catalogue's season_goals/season_assists are
+    # Fantasy Premier League counts, which also credit e.g. winning a penalty or a shot that is saved and scored.
+    official = d.set_index("player_id")
+    for col in ("goals", "assists"):
+        now[f"season_{col}"] = now["player_id"].map(official[f"opta_{col}"]).fillna(now[f"season_{col}"]).astype(int)
     cols = ["player_id", "name", "team", "position", "role", "age", "minutes", "season_goals", "season_assists", "tm_value",
             "prior", "price_now", "price_low", "price_high", "price_stats", "price_end", "end_low", "end_high", "rating", "method",
             "games_played", "games_out", "games_unused", "games_unclear", "status", "news"]
