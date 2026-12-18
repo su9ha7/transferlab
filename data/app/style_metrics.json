@@ -251,17 +251,17 @@
     },
     "inflation_used": 1.32
   },
-  "share_real_stayed": 32.9,
-  "share_real_moved": 46.2,
+  "share_real_stayed": 22.3,
+  "share_real_moved": 42.9,
   "source_check": {
     "players": 167,
     "same_player_gap": 2.2,
     "different_player_gap": 33.9
   },
   "typical_change": 13.4,
-  "typical_chance": 11.3,
-  "real_change_stayed": 2.54,
-  "real_change_moved": 4.67,
+  "typical_chance": 12.0,
+  "real_change_stayed": 1.95,
+  "real_change_moved": 4.05,
   "pairs_stayed": 556,
   "pairs_moved": 119,
   "current_population": 290,

@@ -249,7 +249,15 @@ def fingerprints(d, min_pop, rng):
         for k in KEYS:
             g[f"p90_{k}"] = r[k]
             g[f"pct_{k}"] = percentile(r[k], r[k][pop])
-            g[f"sd_{k}"] = np.nanstd(percentile(sims[k].ravel(), r[k][pop]).reshape(sims[k].shape), axis=1)
+            sd = np.nanstd(percentile(sims[k].ravel(), r[k][pop]).reshape(sims[k].shape), axis=1)
+            # A count of 0 (or very few) has no spread in a Poisson redraw, yet the true rate need not be 0. Floor the
+            # spread at what one more event would do to his percentile (for xG and xA: one more average shot/chance).
+            how = dict((x[0], x[3]) for x in DIMS)[k]
+            if how != "share":
+                m90 = g["minutes"].to_numpy(float) / 90
+                one = (1 if how == "count" else np.nanmedian(np.divide(g[k], g[how[1]]).where(g[how[1]] > 0))) / m90
+                sd = np.maximum(sd, percentile(r[k] + one, r[k][pop]) - g[f"pct_{k}"].to_numpy())
+            g[f"sd_{k}"] = sd
         g["in_population"] = pop
         g["population"] = int(pop.sum())
         out.append(g)
@@ -337,7 +345,7 @@ def assign(fp, centres):
     order = dist.argsort(1)
     names = centres["name"].to_numpy()
     first, second = dist[np.arange(len(x)), order[:, 0]], dist[np.arange(len(x)), order[:, 1]]
-    return names[order[:, 0]], np.where(second <= 1.15 * first, names[order[:, 1]], "")
+    return names[order[:, 0]], np.where(second <= 1.3 * first, names[order[:, 1]], "")
 
 
 def drift(fp, src_sd, inflate):

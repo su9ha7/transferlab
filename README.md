@@ -207,15 +207,15 @@ The *Style drift* page shows how each current player's style has moved since 202
 
 - **Fingerprint:** 15 per-90 numbers per season (shots and xG without penalties, offsides, chances created, xA, accurate crosses, passes completed, pass accuracy, tackles, interceptions, clearances, recoveries, aerial and ground duels won, fouls). Each is a percentile against that season's Premier League outfield players with 900+ minutes (pro-rated this season), from the same source. Seasons abroad are ranked against the same Premier League players.
 - **Sources:** Premier League site stats (Opta) 2020/21 to 2023/24, SofaScore 2024/25 and 2025/26 (all top-five leagues), Opta via pl-catalogue this season. Percentiles cancel most differences in how sources count.
-- **Is a change real?** Each count is redrawn 300 times (Poisson; binomial for pass accuracy) to get a chance band for its percentile. A split-half check on this season's matches (odd vs even gameweeks) found real match-to-match swings 1.32 times the simulated variance, so all bands are widened by that. Where the source changes between seasons, the band adds the gap measured between two sources on the same 2024/25 matches. A number is a real change when it leaves its 95% band; a season-to-season change of style is real when at least 3 of the 15 are (luck alone: about 4%).
+- **Is a change real?** Each count is redrawn 300 times (Poisson; binomial for pass accuracy) to get a chance band for its percentile. A split-half check on this season's matches (odd vs even gameweeks) found real match-to-match swings 1.32 times the simulated variance, so all bands are widened by that. A count of zero or a few events gets a band of at least one more event, since a Poisson redraw of 0 is always 0. Where the source changes between seasons, the band adds the gap measured between two sources on the same 2024/25 matches. A number is a real change when it leaves its 95% band; a season-to-season change of style is real when at least 3 of the 15 are (luck alone: about 4%).
 - **Styles:** k-means with 8 clusters on every Premier League fingerprint since 2020/21. Names are matched to centres by a fixed description of each style, so a refit cannot swap them. Players close to two centres are shown as such.
 
 | Check | Result |
 |---|---|
 | Own next season is the closest of about 172 fingerprints | 38.8% (top 5: 70.7%; chance: 0.58%) |
 | Same player, same 2024/25 matches, two sources | average gap 2.2 percentile points, against 33.9 between different players |
-| Typical season-to-season change, and what chance alone gives | 13.4 and 11.3 points |
-| Changes that pass the test: moved club vs stayed | 46.2% (119) vs 32.9% (556) |
+| Typical season-to-season change, and what chance alone gives | 13.4 and 12.0 points |
+| Changes that pass the test: moved club vs stayed | 42.9% (119) vs 22.3% (556) |
 
 Limits: event counts, not tracking data (no off-ball runs or pressing shape); dribbles are left out because this season's data lacks them; no possession adjustment, so part of a change can come from the team. `data/live/style_history.csv` keeps percentiles only, not SofaScore's own numbers. Players new to the league get earlier seasons only when the history is rebuilt (`python scripts/build_style.py --history`, which downloads the SofaScore data).
 
