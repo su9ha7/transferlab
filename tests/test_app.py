@@ -70,6 +70,17 @@ def test_track_record_compares_saved_gaps_with_the_next_update():
     assert r["groups"]["stats_below"]["fell_pct"] == 100 and r["groups"]["in_line"]["average_change_pct"] == 0
 
 
+def test_shirt_numbers_are_matched_and_unique():
+    s = pd.read_csv(ROOT / "data" / "live" / "shirt_numbers.csv")
+    d = pd.read_csv(APP / "live_players.csv")
+    m = s.dropna(subset=["player_id"])
+    assert not m.player_id.duplicated().any() and set(m.player_id) <= set(d.player_id)
+    assert s.number.between(1, 99).all()
+    named = d.merge(m, on="player_id")
+    assert (named.team_x == named.team_y).all()                 # a number is only used for his own club
+    assert len(m) / len(d) > 0.85
+
+
 def test_app_uses_season_positions():
     fc = pd.read_csv(APP / "forecasts.csv")
     ds = pd.read_csv(ROOT / "data" / "processed" / "market_acceleration_features_2020_2024_season_position.csv")

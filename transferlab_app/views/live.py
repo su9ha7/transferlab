@@ -5,7 +5,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from transferlab_app.core import (BAND_80, FORECAST, GRID, INK, INK_2, MUTED, NAIVE, PLOT_CONFIG, eur, load_live,
+from transferlab_app.sprites import shirt_svg
+from transferlab_app.core import (ACTUAL, GOLD, load_shirt_numbers, BAND_80, FORECAST, GRID, INK, INK_2, MUTED, NAIVE, PLOT_CONFIG, eur, load_live,
                                   load_live_metrics, load_live_percentiles, pct)
 
 PLURAL = {"Goalkeeper": "goalkeepers", "Centre-back": "centre-backs", "Full-back": "full-backs",
@@ -38,6 +39,53 @@ def availability(r: pd.Series) -> str:
     if r.status in STATUS:
         line = f"<b>{STATUS[r.status]}</b>" + (f": {r.news}. " if pd.notna(r.news) else ". ") + line
     return line
+
+
+BADGE = {"a": ("FIT", "#4CD964"), "i": ("INJURED", "#FF5C5C"), "d": ("DOUBTFUL", "#FFD23F"),
+         "s": ("SUSPENDED", "#FF8A3D"), "n": ("UNAVAILABLE", "#8C8AA8")}
+
+
+def meters(rows: list[tuple[str, float, str]], top: float) -> str:
+    """Segmented 8-bit bars: (label, value, colour). Values are drawn against `top`."""
+    out = []
+    for label, value, colour in rows:
+        width = 0 if pd.isna(value) else max(2, min(100, value / top * 100))
+        out.append(f'<div class="px-label">{label}</div><div class="px-bar"><span style="--c:{colour};'
+                   f'width:calc({width:.1f}% - 4px)"></span></div><div class="px-value">{eur(value) if top > 100 else value}</div>')
+    return f'<div class="px-meters">{"".join(out)}</div>'
+
+
+def player_card(r: pd.Series) -> str:
+    number = load_shirt_numbers().get(int(r.player_id))
+    sprite = shirt_svg(r.team, r.role, r["name"], number, 8)
+    plate = f"#{number} · {r.team.upper()}" if number else r.team.upper()
+    label, colour = BADGE.get(r.status, BADGE["a"])
+    badges = f'<span class="px-badge" style="background:{colour}">{label}</span>'
+    if r.games_unused:
+        badges += f'<span class="px-badge" style="background:#8C8AA8">UNUSED SUB x{int(r.games_unused)}</span>'
+    age = "" if pd.isna(r.age) else f" · aged {int(r.age)}"
+    prices = [("PREDICTED TODAY", r.price_now, FORECAST), ("TRANSFERMARKT", r.tm_value, ACTUAL),
+              ("STATS ALONE", r.price_stats, GOLD), ("END OF SEASON", r.price_end, "#9B8CFF")]
+    top = max(v for _, v, _ in prices if pd.notna(v)) * 1.08
+    return (f'<div class="px-card"><div class="px-pitch">{sprite}<div class="px-plate">{plate}</div></div><div>'
+            f'<div class="px-name">{r["name"].upper()}</div>'
+            f'<div class="px-meta">{r.role} · {r.team}{age} · {r.minutes:,} minutes, {int(r.season_goals)} goals, '
+            f'{int(r.season_assists)} assists</div>{badges}{meters(prices, top)}'
+            f'<p class="px-small" style="margin-top:0.7rem">Predicted today: 80% range {eur(r.price_low)} to '
+            f'{eur(r.price_high)}. End of season: {eur(r.end_low)} to {eur(r.end_high)}.</p>'
+            f'<p class="tl-muted">{availability(r)}</p></div></div>')
+
+
+def stat_bars(p: pd.DataFrame) -> str:
+    rows = []
+    for x in p.itertuples():
+        colour = "#4CD964" if x.percentile >= 75 else GOLD if x.percentile >= 40 else ACTUAL
+        unit = "" if "%" in x.label else " per 90"
+        width = max(2, x.percentile)
+        rows.append(f'<div class="px-label">{x.label.upper()}</div><div class="px-bar"><span style="--c:{colour};'
+                    f'width:calc({width:.0f}% - 4px)"></span></div><div class="px-value" title="{x.value:.2f}{unit}, '
+                    f'compared with {x.compared_with}">{ordinal(x.percentile)}</div>')
+    return f'<div class="px-meters">{"".join(rows)}</div>'
 
 
 def price_chart(r: pd.Series) -> go.Figure:
@@ -88,26 +136,15 @@ def render() -> None:
 
     labels = (df.name + " (" + df.team + ")").tolist()
     r = df.iloc[st.selectbox("Player", range(len(labels)), format_func=lambda i: labels[i], help="Type a name to search.")]
-    age = "" if pd.isna(r.age) else f", aged {int(r.age)}"
-    left, right = st.columns([1.2, 1.8], gap="large")
-    with left:
-        st.markdown(f'<div class="tl-hero-label">{r["name"]}, predicted price today</div>'
-                    f'<div class="tl-hero-number">{eur(r.price_now)}</div>'
-                    f'<div class="tl-hero-range">80% range: {eur(r.price_low)} to {eur(r.price_high)}</div>'
-                    f'<p class="tl-muted" style="margin-top:0.6rem">{r.role}, {r.team}{age}. {r.minutes:,} league '
-                    f'minutes, {int(r.season_goals)} goals and {int(r.season_assists)} assists this season.</p>'
-                    f'<p class="tl-muted">{availability(r)}</p>',
-                    unsafe_allow_html=True)
-        if r.method != "full":
-            st.markdown('<div class="tl-note">Rough estimate: there is no earlier market value for this player, so the '
-                        'price rests on his stats, club and fantasy-football price.</div>', unsafe_allow_html=True)
-        elif pd.notna(r.tm_value) and abs(r.price_now / r.tm_value - 1) > 0.25:
-            side = "above" if r.price_now > r.tm_value else "below"
-            st.markdown(f'<div class="tl-note">This is {abs(r.price_now / r.tm_value - 1) * 100:.0f}% {side} Transfermarkt. '
-                        'Either the model is missing something (an injury, hype, a transfer) or the market is.</div>',
-                        unsafe_allow_html=True)
-    with right:
-        st.plotly_chart(price_chart(r), width="stretch", config=PLOT_CONFIG)
+    st.markdown(player_card(r), unsafe_allow_html=True)
+    if r.method != "full":
+        st.markdown('<div class="tl-note">Rough estimate: there is no earlier market value for this player, so the '
+                    'price rests on his stats, club and fantasy-football price.</div>', unsafe_allow_html=True)
+    elif pd.notna(r.tm_value) and abs(r.price_now / r.tm_value - 1) > 0.25:
+        side = "above" if r.price_now > r.tm_value else "below"
+        st.markdown(f'<div class="tl-note">The prediction is {abs(r.price_now / r.tm_value - 1) * 100:.0f}% {side} '
+                    'Transfermarkt. Either the model is missing something (an injury, hype, a transfer) or the market '
+                    'is.</div>', unsafe_allow_html=True)
 
     st.markdown("### Where he stands in Europe")
     mine = pc[pc.player_id == r.player_id]
@@ -117,10 +154,10 @@ def render() -> None:
         st.markdown(f'<p class="tl-muted">Percentile among {PLURAL[r.role]} in the Premier League, La Liga, Serie A, '
                     'Bundesliga and Ligue 1. 90th means better than 90% of them.</p>', unsafe_allow_html=True)
         a, b = st.columns([1, 3], gap="large")
-        a.metric("Average percentile", ordinal(r.rating), help="The plain average of the bars, which are the metrics "
+        a.metric("Average", ordinal(r.rating), help="The plain average of the bars, which are the metrics "
                  "chosen for his position. It describes his numbers, not his overall quality.")
         with b:
-            st.plotly_chart(percentile_chart(mine), width="stretch", config=PLOT_CONFIG)
+            st.markdown(stat_bars(mine), unsafe_allow_html=True)
         live = mine[mine.compared_with == "this season"].label.str.lower().tolist()
         text = f'Compared with this season\'s players: {", ".join(live)}. ' if live else ""
         st.markdown(f'<p class="tl-muted">{text}All other metrics compare his season so far with full 2025/26 seasons, the '

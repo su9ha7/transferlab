@@ -1,0 +1,555 @@
+team,number,name,source,player_id
+Arsenal,1,David Raya,premierleague.com squad page (18 Dec 2026),1
+Arsenal,2,William Saliba,premierleague.com squad page (18 Dec 2026),6
+Arsenal,3,Cristhian Mosquera,premierleague.com squad page (18 Dec 2026),11
+Arsenal,4,Ben White,premierleague.com squad page (18 Dec 2026),10
+Arsenal,5,Piero Hincapié,premierleague.com squad page (18 Dec 2026),9
+Arsenal,6,Gabriel Magalhães,premierleague.com squad page (18 Dec 2026),4
+Arsenal,7,Bukayo Saka,Wikipedia 2026-27 Arsenal season (5 Aug 2026),12
+Arsenal,8,Martin Ødegaard,premierleague.com squad page (18 Dec 2026),15
+Arsenal,9,Gabriel Jesus,Wikipedia Arsenal F.C. (7 Jul 2026),
+Arsenal,10,Eberechi Eze,premierleague.com squad page (18 Dec 2026),14
+Arsenal,11,Gabriel Martinelli,Wikipedia Arsenal F.C. (7 Jul 2026),
+Arsenal,12,Jurriën Timber,premierleague.com squad page (18 Dec 2026),5
+Arsenal,13,Kepa Arrizabalaga,premierleague.com squad page (18 Dec 2026),2
+Arsenal,14,Viktor Gyökeres,Wikipedia 2026-27 Arsenal season (5 Aug 2026),25
+Arsenal,15,Ezri Konsa,premierleague.com squad page (18 Dec 2026),31
+Arsenal,17,Christos Tzolis,Wikipedia 2026-27 Arsenal season (5 Aug 2026),557
+Arsenal,20,Noni Madueke,Wikipedia 2026-27 Arsenal season (5 Aug 2026),16
+Arsenal,23,Mikel Merino,premierleague.com squad page (18 Dec 2026),17
+Arsenal,29,Kai Havertz,Wikipedia 2026-27 Arsenal season (5 Aug 2026),26
+Arsenal,30,Illan Meslier,premierleague.com squad page (18 Dec 2026),3
+Arsenal,33,Riccardo Calafiori,premierleague.com squad page (18 Dec 2026),8
+Arsenal,36,Martín Zubimendi,premierleague.com squad page (18 Dec 2026),19
+Arsenal,39,Bruno Guimarães,premierleague.com squad page (18 Dec 2026),452
+Arsenal,41,Declan Rice,premierleague.com squad page (18 Dec 2026),13
+Arsenal,44,Ife Ibrahim,premierleague.com squad page (18 Dec 2026),
+Arsenal,45,Theo Julienne,premierleague.com squad page (18 Dec 2026),
+Arsenal,49,Myles Lewis-Skelly,premierleague.com squad page (18 Dec 2026),7
+Arsenal,55,Jack Porter,premierleague.com squad page (18 Dec 2026),
+Arsenal,56,Max Dowman,Wikipedia Arsenal F.C. (7 Jul 2026),20
+Arsenal,60,Marcell Washington,premierleague.com squad page (18 Dec 2026),
+Arsenal,89,Marli Salmon,premierleague.com squad page (18 Dec 2026),
+Aston Villa,1,Zion Suzuki,premierleague.com squad page (18 Dec 2026),597
+Aston Villa,2,Matty Cash,premierleague.com squad page (18 Dec 2026),32
+Aston Villa,3,Victor Lindelöf,premierleague.com squad page (18 Dec 2026),37
+Aston Villa,4,Taylor Harwood-Bellis,premierleague.com squad page (18 Dec 2026),630
+Aston Villa,5,Tyrone Mings,premierleague.com squad page (18 Dec 2026),33
+Aston Villa,6,Ross Barkley,premierleague.com squad page (18 Dec 2026),46
+Aston Villa,7,John McGinn,premierleague.com squad page (18 Dec 2026),45
+Aston Villa,8,Boubacar Kamara,premierleague.com squad page (18 Dec 2026),47
+Aston Villa,10,Emiliano Buendía,premierleague.com squad page (18 Dec 2026),41
+Aston Villa,11,Nicolas Jackson,premierleague.com squad page (18 Dec 2026),166
+Aston Villa,13,Matteo Ruggeri,premierleague.com squad page (18 Dec 2026),596
+Aston Villa,14,Pau Torres,premierleague.com squad page (18 Dec 2026),34
+Aston Villa,17,Alejandro Garnacho,premierleague.com squad page (18 Dec 2026),160
+Aston Villa,18,Tammy Abraham,premierleague.com squad page (18 Dec 2026),56
+Aston Villa,19,Ibrahim Mbaye,premierleague.com squad page (18 Dec 2026),631
+Aston Villa,22,Ian Maatsen,premierleague.com squad page (18 Dec 2026),36
+Aston Villa,24,Amadou Onana,premierleague.com squad page (18 Dec 2026),48
+Aston Villa,26,Lamare Bogarde,premierleague.com squad page (18 Dec 2026),35
+Aston Villa,27,Leon Goretzka,premierleague.com squad page (18 Dec 2026),618
+Aston Villa,29,Aaron Wan-Bissaka,premierleague.com squad page (18 Dec 2026),611
+Aston Villa,35,João Gomes,premierleague.com squad page (18 Dec 2026),54
+Aston Villa,39,Brian Madjo,premierleague.com squad page (18 Dec 2026),582
+Aston Villa,40,Marco Bizot,premierleague.com squad page (18 Dec 2026),29
+Aston Villa,42,James Wright,premierleague.com squad page (18 Dec 2026),667
+Aston Villa,44,Johan Manzambi,premierleague.com squad page (18 Dec 2026),53
+Aston Villa,47,Alysson,premierleague.com squad page (18 Dec 2026),52
+Aston Villa,48,Modou Kéba Cissé,premierleague.com squad page (18 Dec 2026),672
+Aston Villa,53,George Hemmings,premierleague.com squad page (18 Dec 2026),51
+Aston Villa,60,Owen Asemota,premierleague.com squad page (18 Dec 2026),
+Bournemouth,1,Đorđe Petrović,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),57
+Bournemouth,3,Adrien Truffert,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),61
+Bournemouth,4,Lewis Cook,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),71
+Bournemouth,5,James Hill,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),60
+Bournemouth,6,Julio Soler,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),66
+Bournemouth,7,David Brooks,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),74
+Bournemouth,8,Alex Scott,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),69
+Bournemouth,9,Evanilson,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),79
+Bournemouth,10,Ryan Christie,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),75
+Bournemouth,11,Ben Gannon-Doak,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),72
+Bournemouth,12,Tyler Adams,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),73
+Bournemouth,14,António Silva,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),566
+Bournemouth,15,Adam Smith,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),64
+Bournemouth,16,Marcus Tavernier,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),68
+Bournemouth,18,Bafodé Diakité,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),62
+Bournemouth,19,Justin Kluivert,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),70
+Bournemouth,20,Michele Di Gregorio,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),615
+Bournemouth,21,Amine Adli,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),77
+Bournemouth,24,Juanlu Sánchez,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),573
+Bournemouth,27,Alex Tóth,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),76
+Bournemouth,29,Daniel Jebbison,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),608
+Bournemouth,30,Álvaro Rodríguez,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),81
+Bournemouth,37,Rayan,Wikipedia 2026-27 AFC Bournemouth season (18 Oct 2026),67
+Brentford,1,Caoimhín Kelleher,Wikipedia 2026-27 Brentford season (22 Aug 2026),82
+Brentford,2,Aaron Hickey,Wikipedia 2026-27 Brentford season (22 Aug 2026),90
+Brentford,3,Rico Henry,Wikipedia 2026-27 Brentford season (22 Aug 2026),89
+Brentford,4,Sepp van den Berg,Wikipedia 2026-27 Brentford season (22 Aug 2026),85
+Brentford,6,Yehor Yarmolyuk,Wikipedia 2026-27 Brentford season (22 Aug 2026),102
+Brentford,7,Kevin Schade,Wikipedia 2026-27 Brentford season (22 Aug 2026),94
+Brentford,8,Mathias Jensen,Wikipedia 2026-27 Brentford season (22 Aug 2026),97
+Brentford,9,Igor Thiago,Wikipedia 2026-27 Brentford season (22 Aug 2026),106
+Brentford,10,Josh Dasilva,Wikipedia 2026-27 Brentford season (22 Aug 2026),103
+Brentford,11,Dango Ouattara,Wikipedia 2026-27 Brentford season (22 Aug 2026),95
+Brentford,12,Hákon Valdimarsson,Wikipedia 2026-27 Brentford season (22 Aug 2026),83
+Brentford,13,Callum Wilson,Wikipedia 2026-27 Brentford season (22 Aug 2026),108
+Brentford,14,Fábio Carvalho,Wikipedia 2026-27 Brentford season (22 Aug 2026),100
+Brentford,17,Antoni Milambo,Wikipedia 2026-27 Brentford season (22 Aug 2026),99
+Brentford,18,Mamadou Sangaré,Wikipedia 2026-27 Brentford season (22 Aug 2026),565
+Brentford,19,Jaidon Anthony,Wikipedia 2026-27 Brentford season (22 Aug 2026),105
+Brentford,20,Kristoffer Ajer,Wikipedia 2026-27 Brentford season (22 Aug 2026),87
+Brentford,21,Jayden Meghoma,Wikipedia 2026-27 Brentford season (22 Aug 2026),
+Brentford,22,Nathan Collins,Wikipedia 2026-27 Brentford season (22 Aug 2026),84
+Brentford,23,Keane Lewis-Potter,Wikipedia 2026-27 Brentford season (22 Aug 2026),86
+Brentford,24,Mikkel Damsgaard,Wikipedia 2026-27 Brentford season (22 Aug 2026),96
+Brentford,25,El Hadji Malick Diouf,Wikipedia 2026-27 Brentford season (22 Aug 2026),620
+Brentford,27,Vitaly Janelt,Wikipedia 2026-27 Brentford season (22 Aug 2026),98
+Brentford,31,Ellery Balcombe,Wikipedia 2026-27 Brentford season (22 Aug 2026),661
+Brentford,33,Michael Kayode,Wikipedia 2026-27 Brentford season (22 Aug 2026),88
+Brentford,36,Kim Ji-soo,Wikipedia 2026-27 Brentford season (22 Aug 2026),92
+Brentford,39,Gustavo Nunes,Wikipedia 2026-27 Brentford season (22 Aug 2026),657
+Brentford,44,Jannik Schuster,Wikipedia 2026-27 Brentford season (22 Aug 2026),93
+Brentford,47,Kaye Furo,Wikipedia 2026-27 Brentford season (22 Aug 2026),107
+Brentford,48,Benjamin Fredrick,Wikipedia 2026-27 Brentford season (22 Aug 2026),660
+Brighton,1,Bart Verbruggen,Wikipedia 2026-27 Brighton season (22 Nov 2026),109
+Brighton,3,Jaouen Hadjam,Wikipedia 2026-27 Brighton season (22 Nov 2026),614
+Brighton,4,Pascal Struijk,Wikipedia 2026-27 Brighton season (22 Nov 2026),328
+Brighton,5,Lewis Dunk,Wikipedia 2026-27 Brighton season (22 Nov 2026),116
+Brighton,8,Jack Hinshelwood,Wikipedia 2026-27 Brighton season (22 Nov 2026),123
+Brighton,10,Georginio Rutter,Wikipedia 2026-27 Brighton season (22 Nov 2026),125
+Brighton,11,Yankuba Minteh,Wikipedia 2026-27 Brighton season (22 Nov 2026),122
+Brighton,12,Promise David,Wikipedia 2026-27 Brighton season (22 Nov 2026),594
+Brighton,13,Pascal Groß,Wikipedia 2026-27 Brighton season (22 Nov 2026),124
+Brighton,14,Chema Andrés,Wikipedia 2026-27 Brighton season (22 Nov 2026),639
+Brighton,15,Ibrahim Osman,Wikipedia 2026-27 Brighton season (22 Nov 2026),600
+Brighton,19,Charalampos Kostoulas,Wikipedia 2026-27 Brighton season (22 Nov 2026),138
+Brighton,20,Costinha,Wikipedia 2026-27 Brighton season (22 Nov 2026),119
+Brighton,21,Olivier Boscagli,Wikipedia 2026-27 Brighton season (22 Nov 2026),114
+Brighton,23,Jason Steele,Wikipedia 2026-27 Brighton season (22 Nov 2026),111
+Brighton,24,Ferdi Kadıoğlu,Wikipedia 2026-27 Brighton season (22 Nov 2026),113
+Brighton,25,Diego Gómez,Wikipedia 2026-27 Brighton season (22 Nov 2026),127
+Brighton,26,Yasin Ayari,Wikipedia 2026-27 Brighton season (22 Nov 2026),129
+Brighton,27,Mats Wieffer,Wikipedia 2026-27 Brighton season (22 Nov 2026),130
+Brighton,29,Maxim De Cuyper,Wikipedia 2026-27 Brighton season (22 Nov 2026),115
+Brighton,30,Michael Svoboda,Wikipedia 2026-27 Brighton season (22 Nov 2026),120
+Brighton,33,Matt O'Riley,Wikipedia 2026-27 Brighton season (22 Nov 2026),126
+Brighton,35,Malick Yalcouyé,Wikipedia 2026-27 Brighton season (22 Nov 2026),605
+Brighton,36,Zadok Yohanna,Wikipedia 2026-27 Brighton season (22 Nov 2026),135
+Brighton,44,Luka Vušković,Wikipedia 2026-27 Brighton season (22 Nov 2026),504
+Brighton,59,Younes Ibrahim,Wikipedia 2026-27 Brighton season (22 Nov 2026),658
+Chelsea,1,Emiliano Martínez,Wikipedia 2026-27 Chelsea season (6 Sep 2026),28
+Chelsea,2,Marco Palestra,Wikipedia 2026-27 Chelsea season (6 Sep 2026),152
+Chelsea,3,Wesley Fofana,Wikipedia 2026-27 Chelsea season (6 Sep 2026),145
+Chelsea,4,Valentín Barco,Wikipedia 2026-27 Chelsea season (6 Sep 2026),568
+Chelsea,5,Maxence Lacroix,Wikipedia 2026-27 Chelsea season (6 Sep 2026),200
+Chelsea,6,Levi Colwill,Wikipedia 2026-27 Chelsea season (6 Sep 2026),149
+Chelsea,7,Pedro Neto,Wikipedia 2026-27 Chelsea season (6 Sep 2026),156
+Chelsea,9,João Pedro,Wikipedia 2026-27 Chelsea season (6 Sep 2026),165
+Chelsea,10,Cole Palmer,Wikipedia 2026-27 Chelsea season (6 Sep 2026),154
+Chelsea,11,Jamie Gittens,Wikipedia 2026-27 Chelsea season (6 Sep 2026),158
+Chelsea,14,Jordan Henderson,Wikipedia 2026-27 Chelsea season (6 Sep 2026),101
+Chelsea,17,Morgan Rogers,Wikipedia 2026-27 Chelsea season (6 Sep 2026),40
+Chelsea,18,Danny Welbeck,Wikipedia 2026-27 Chelsea season (6 Sep 2026),136
+Chelsea,21,Jorrel Hato,Wikipedia 2026-27 Chelsea season (6 Sep 2026),148
+Chelsea,22,Emmanuel Emegha,Wikipedia 2026-27 Chelsea season (6 Sep 2026),170
+Chelsea,23,Geovany Quenda,Wikipedia 2026-27 Chelsea season (6 Sep 2026),164
+Chelsea,24,Reece James,Wikipedia 2026-27 Chelsea season (6 Sep 2026),142
+Chelsea,25,Moisés Caicedo,Wikipedia 2026-27 Chelsea season (6 Sep 2026),159
+Chelsea,27,Malo Gusto,Wikipedia 2026-27 Chelsea season (6 Sep 2026),144
+Chelsea,28,Teddy Sharman-Lowe,Wikipedia 2026-27 Chelsea season (6 Sep 2026),669
+Chelsea,29,Pep Chavarría,Wikipedia 2026-27 Chelsea season (6 Sep 2026),583
+Chelsea,30,Aarón Anselmino,Wikipedia 2026-27 Chelsea season (6 Sep 2026),561
+Chelsea,31,Reggie Watson,Wikipedia 2026-27 Chelsea season (6 Sep 2026),
+Chelsea,32,Mahdi Nicoll-Jazuli,Wikipedia 2026-27 Chelsea season (6 Sep 2026),662
+Chelsea,34,Josh Acheampong,Wikipedia 2026-27 Chelsea season (6 Sep 2026),151
+Chelsea,37,Olutayo Subuloye,Wikipedia 2026-27 Chelsea season (6 Sep 2026),670
+Chelsea,39,Mike Penders,Wikipedia 2026-27 Chelsea season (6 Sep 2026),560
+Chelsea,41,Estêvão,Wikipedia 2026-27 Chelsea season (6 Sep 2026),157
+Chelsea,44,Gabriel Slonina,Wikipedia 2026-27 Chelsea season (6 Sep 2026),
+Chelsea,45,Roméo Lavia,Wikipedia 2026-27 Chelsea season (6 Sep 2026),161
+Coventry City,2,Ethan Pinnock,Wikipedia 2026-27 Coventry City season (22 Aug 2026),91
+Coventry City,3,Jay Dasilva,Wikipedia 2026-27 Coventry City season (22 Aug 2026),176
+Coventry City,4,Bobby Thomas,Wikipedia 2026-27 Coventry City season (22 Aug 2026),173
+Coventry City,5,Jack Rudoni,Wikipedia 2026-27 Coventry City season (22 Aug 2026),183
+Coventry City,6,Matt Grimes,Wikipedia 2026-27 Coventry City season (22 Aug 2026),184
+Coventry City,7,Tatsuhiro Sakamoto,Wikipedia 2026-27 Coventry City season (22 Aug 2026),185
+Coventry City,8,Caleb Yirenkyi,Wikipedia 2026-27 Coventry City season (22 Aug 2026),575
+Coventry City,9,Ellis Simms,Wikipedia 2026-27 Coventry City season (22 Aug 2026),195
+Coventry City,10,Ephron Mason-Clark,Wikipedia 2026-27 Coventry City season (22 Aug 2026),186
+Coventry City,11,Haji Wright,Wikipedia 2026-27 Coventry City season (22 Aug 2026),193
+Coventry City,12,Stephen Mfuni,Wikipedia 2026-27 Coventry City season (22 Aug 2026),656
+Coventry City,13,Ben Wilson,Wikipedia 2026-27 Coventry City season (22 Aug 2026),172
+Coventry City,14,Taiwo Awoniyi,Wikipedia 2026-27 Coventry City season (22 Aug 2026),492
+Coventry City,16,Frank Onyeka,Wikipedia 2026-27 Coventry City season (22 Aug 2026),104
+Coventry City,17,Loum Tchaouna,Wikipedia 2026-27 Coventry City season (22 Aug 2026),190
+Coventry City,19,Carl Rushworth,Wikipedia 2026-27 Coventry City season (22 Aug 2026),110
+Coventry City,20,Kaine Kesler-Hayden,Wikipedia 2026-27 Coventry City season (22 Aug 2026),177
+Coventry City,21,Jake Bidwell,Wikipedia 2026-27 Coventry City season (22 Aug 2026),178
+Coventry City,22,Joel Latibeaudiere,Wikipedia 2026-27 Coventry City season (22 Aug 2026),179
+Coventry City,23,Brandon Thomas-Asante,Wikipedia 2026-27 Coventry City season (22 Aug 2026),194
+Coventry City,24,Aurèle Amenda,Wikipedia 2026-27 Coventry City season (22 Aug 2026),182
+Coventry City,25,Dan Bentley,Wikipedia 2026-27 Coventry City season (22 Aug 2026),623
+Coventry City,26,Luke Woolfenden,Wikipedia 2026-27 Coventry City season (22 Aug 2026),180
+Coventry City,27,Milan van Ewijk,Wikipedia 2026-27 Coventry City season (22 Aug 2026),175
+Coventry City,28,Josh Eccles,Wikipedia 2026-27 Coventry City season (22 Aug 2026),187
+Coventry City,29,Victor Torp,Wikipedia 2026-27 Coventry City season (22 Aug 2026),188
+Coventry City,34,Yann Gboho,Wikipedia 2026-27 Coventry City season (22 Aug 2026),655
+Coventry City,38,Gustavo Hamer,Wikipedia 2026-27 Coventry City season (22 Aug 2026),584
+Coventry City,44,Riccardo Di Trolio,Wikipedia 2026-27 Coventry City season (22 Aug 2026),
+Coventry City,48,Luke Bell,Wikipedia 2026-27 Coventry City season (22 Aug 2026),
+Coventry City,49,Sidiki Cherif,Wikipedia 2026-27 Coventry City season (22 Aug 2026),599
+Coventry City,50,George Shepherd,Wikipedia 2026-27 Coventry City season (22 Aug 2026),189
+Coventry City,51,Oscar Varney,Wikipedia 2026-27 Coventry City season (22 Aug 2026),
+Coventry City,59,Aidan Dausch,Wikipedia 2026-27 Coventry City season (22 Aug 2026),
+Crystal Palace,1,Dean Henderson,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),198
+Crystal Palace,3,Tyrick Mitchell,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),204
+Crystal Palace,4,Chadi Riad,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),206
+Crystal Palace,5,Axel Disasi,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),153
+Crystal Palace,6,Jaydee Canvot,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),203
+Crystal Palace,7,Ismaïla Sarr,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),208
+Crystal Palace,8,Jefferson Lerma,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),213
+Crystal Palace,9,Eddie Nketiah,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),224
+Crystal Palace,10,Yéremy Pino,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),211
+Crystal Palace,11,Dwight McNeil,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),241
+Crystal Palace,12,Zavier Gozo,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),595
+Crystal Palace,14,Jean-Philippe Mateta,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),223
+Crystal Palace,17,Takehiro Tomiyasu,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),577
+Crystal Palace,18,Daichi Kamada,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),214
+Crystal Palace,19,Will Hughes,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),212
+Crystal Palace,20,Adam Wharton,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),210
+Crystal Palace,21,Honest Ahanor,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),633
+Crystal Palace,22,Jørgen Strand Larsen,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),222
+Crystal Palace,23,Quinten Timber,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),644
+Crystal Palace,24,Darío Osorio,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),647
+Crystal Palace,25,Anan Khalaili,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),588
+Crystal Palace,26,Chris Richards,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),202
+Crystal Palace,29,Evann Guessand,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),42
+Crystal Palace,30,Óscar Mingueza,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),207
+Crystal Palace,33,Ben Chilwell,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),643
+Crystal Palace,44,Walter Benítez,Wikipedia 2026-27 Crystal Palace season (17 Sep 2026),199
+Everton,1,Jordan Pickford,Wikipedia 2026-27 Everton season (6 Sep 2026),226
+Everton,2,Ainsley Maitland-Niles,Wikipedia 2026-27 Everton season (6 Sep 2026),649
+Everton,4,Jarrad Branthwaite,Wikipedia 2026-27 Everton season (6 Sep 2026),230
+Everton,5,Michael Keane,Wikipedia 2026-27 Everton season (6 Sep 2026),231
+Everton,6,James Tarkowski,Wikipedia 2026-27 Everton season (6 Sep 2026),229
+Everton,8,Kiernan Dewsbury-Hall,Wikipedia 2026-27 Everton season (6 Sep 2026),236
+Everton,10,Jack Grealish,Wikipedia 2026-27 Everton season (6 Sep 2026),238
+Everton,11,Thierno Barry,Wikipedia 2026-27 Everton season (6 Sep 2026),249
+Everton,12,Mark Travers,Wikipedia 2026-27 Everton season (6 Sep 2026),227
+Everton,15,Jake O'Brien,Wikipedia 2026-27 Everton season (6 Sep 2026),232
+Everton,16,Vitaliy Mykolenko,Wikipedia 2026-27 Everton season (6 Sep 2026),233
+Everton,19,Tyrique George,Wikipedia 2026-27 Everton season (6 Sep 2026),242
+Everton,20,Tyler Dibling,Wikipedia 2026-27 Everton season (6 Sep 2026),245
+Everton,22,Brennan Johnson,Wikipedia 2026-27 Everton season (6 Sep 2026),209
+Everton,23,Christian Nørgaard,Wikipedia 2026-27 Everton season (6 Sep 2026),21
+Everton,24,Charly Alcaraz,Wikipedia 2026-27 Everton season (6 Sep 2026),243
+Everton,30,Hayden Hackney,Wikipedia 2026-27 Everton season (6 Sep 2026),247
+Everton,31,Tom King,Wikipedia 2026-27 Everton season (6 Sep 2026),228
+Everton,34,Merlin Röhl,Wikipedia 2026-27 Everton season (6 Sep 2026),246
+Everton,37,James Garner,Wikipedia 2026-27 Everton season (6 Sep 2026),239
+Everton,45,Harrison Armstrong,Wikipedia 2026-27 Everton season (6 Sep 2026),244
+Fulham,1,Bernd Leno,Wikipedia 2026-27 Fulham season (20 Sep 2026),250
+Fulham,2,Kenny Tete,Wikipedia 2026-27 Fulham season (20 Sep 2026),256
+Fulham,3,Calvin Bassey,Wikipedia 2026-27 Fulham season (20 Sep 2026),257
+Fulham,4,Jorge Cuenca,Wikipedia 2026-27 Fulham season (20 Sep 2026),255
+Fulham,5,Joachim Andersen,Wikipedia 2026-27 Fulham season (20 Sep 2026),253
+Fulham,6,Harrison Reed,Wikipedia 2026-27 Fulham season (20 Sep 2026),270
+Fulham,7,Gonzalo García,Wikipedia 2026-27 Fulham season (20 Sep 2026),569
+Fulham,8,César Palacios,Wikipedia 2026-27 Fulham season (20 Sep 2026),570
+Fulham,9,Rodrigo Muniz,Wikipedia 2026-27 Fulham season (20 Sep 2026),271
+Fulham,11,Kevin,Wikipedia 2026-27 Fulham season (20 Sep 2026),263
+Fulham,14,Oscar Bobb,Wikipedia 2026-27 Fulham season (20 Sep 2026),264
+Fulham,15,Hugo Larsson,Wikipedia 2026-27 Fulham season (20 Sep 2026),635
+Fulham,16,Sander Berge,Wikipedia 2026-27 Fulham season (20 Sep 2026),265
+Fulham,17,Alex Iwobi,Wikipedia 2026-27 Fulham season (20 Sep 2026),261
+Fulham,19,Shea Charles,Wikipedia 2026-27 Fulham season (20 Sep 2026),580
+Fulham,20,Manuel Ángel,Wikipedia 2026-27 Fulham season (20 Sep 2026),636
+Fulham,21,Timothy Castagne,Wikipedia 2026-27 Fulham season (20 Sep 2026),258
+Fulham,22,David Affengruber,Wikipedia 2026-27 Fulham season (20 Sep 2026),650
+Fulham,23,Benjamin Lecomte,Wikipedia 2026-27 Fulham season (20 Sep 2026),251
+Fulham,24,Josh King,Wikipedia 2026-27 Fulham season (20 Sep 2026),268
+Fulham,30,Ryan Sessegnon,Wikipedia 2026-27 Fulham season (20 Sep 2026),269
+Fulham,32,Emile Smith Rowe,Wikipedia 2026-27 Fulham season (20 Sep 2026),262
+Fulham,33,Antonee Robinson,Wikipedia 2026-27 Fulham season (20 Sep 2026),254
+Fulham,34,Chibuzo Nwoko,Wikipedia 2026-27 Fulham season (20 Sep 2026),
+Fulham,35,Macauley Zepa,Wikipedia 2026-27 Fulham season (20 Sep 2026),626
+Hull City,1,Jack Butland,Wikipedia 2026-27 Hull City season (Oct 2026),274
+Hull City,2,Lewie Coyle,Wikipedia 2026-27 Hull City season (Oct 2026),280
+Hull City,3,Ryan Giles,Wikipedia 2026-27 Hull City season (Oct 2026),282
+Hull City,4,Charlie Hughes,Wikipedia 2026-27 Hull City season (Oct 2026),278
+Hull City,5,Hidemasa Morita,Wikipedia 2026-27 Hull City season (Oct 2026),563
+Hull City,6,Semi Ajayi,Wikipedia 2026-27 Hull City season (Oct 2026),279
+Hull City,7,Sorba Thomas,Wikipedia 2026-27 Hull City season (Oct 2026),642
+Hull City,8,Eliot Matazo,Wikipedia 2026-27 Hull City season (Oct 2026),291
+Hull City,9,Oli McBurnie,Wikipedia 2026-27 Hull City season (Oct 2026),295
+Hull City,10,Mohamed Belloumi,Wikipedia 2026-27 Hull City season (Oct 2026),286
+Hull City,11,Joe Gelhardt,Wikipedia 2026-27 Hull City season (Oct 2026),340
+Hull City,12,Dillon Phillips,Wikipedia 2026-27 Hull City season (Oct 2026),273
+Hull City,14,Jens Hjertø-Dahl,Wikipedia 2026-27 Hull City season (Oct 2026),574
+Hull City,15,John Egan,Wikipedia 2026-27 Hull City season (Oct 2026),277
+Hull City,17,Paddy McNair,Wikipedia 2026-27 Hull City season (Oct 2026),285
+Hull City,18,Brooke Norton-Cuffy,Wikipedia 2026-27 Hull City season (Oct 2026),638
+Hull City,19,Konstantinos Tzolakis,Wikipedia 2026-27 Hull City season (Oct 2026),572
+Hull City,20,Óscar Zambrano,Wikipedia 2026-27 Hull City season (Oct 2026),294
+Hull City,21,Elliot Stroud,Wikipedia 2026-27 Hull City season (Oct 2026),576
+Hull City,22,Lucas Herrington,Wikipedia 2026-27 Hull City season (Oct 2026),585
+Hull City,23,Matt Targett,Wikipedia 2026-27 Hull City season (Oct 2026),556
+Hull City,24,Darko Gyabi,Wikipedia 2026-27 Hull City season (Oct 2026),297
+Hull City,25,Matt Crooks,Wikipedia 2026-27 Hull City season (Oct 2026),289
+Hull City,26,Kieran Dowell,Wikipedia 2026-27 Hull City season (Oct 2026),288
+Hull City,27,Regan Slater,Wikipedia 2026-27 Hull City season (Oct 2026),290
+Hull City,28,Ilyas Ansah,Wikipedia 2026-27 Hull City season (Oct 2026),632
+Hull City,29,Lucas Gourna-Douath,Wikipedia 2026-27 Hull City season (Oct 2026),589
+Hull City,32,Nobel Mendy,Wikipedia 2026-27 Hull City season (Oct 2026),586
+Hull City,33,Abdülkadir Ömür,Wikipedia 2026-27 Hull City season (Oct 2026),292
+Hull City,36,Christos Mouzakitis,Wikipedia 2026-27 Hull City season (Oct 2026),645
+Hull City,42,Tim Iroegbunam,Wikipedia 2026-27 Hull City season (Oct 2026),240
+Hull City,47,Robinio Vaz,Wikipedia 2026-27 Hull City season (Oct 2026),637
+Hull City,50,Mohamed-Ali Cho,Wikipedia 2026-27 Hull City season (Oct 2026),617
+Ipswich Town,1,Alex Palmer,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),301
+Ipswich Town,2,Darnell Furlong,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),308
+Ipswich Town,3,Leif Davis,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),305
+Ipswich Town,4,Cédric Kipré,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),303
+Ipswich Town,5,Azor Matusiwa,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),310
+Ipswich Town,6,Issa Diop,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),259
+Ipswich Town,7,Abdul Fatawu,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),315
+Ipswich Town,8,Sindre Walle Egeli,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),321
+Ipswich Town,9,Zian Flemming,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),640
+Ipswich Town,10,Julio Enciso,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),591
+Ipswich Town,11,Jaden Philogene,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),318
+Ipswich Town,12,Florentino Luís,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),571
+Ipswich Town,14,Jack Taylor,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),312
+Ipswich Town,19,Emersonn,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),316
+Ipswich Town,20,Kasey McAteer,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),323
+Ipswich Town,23,Saša Lukić,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),267
+Ipswich Town,24,Jacob Greaves,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),306
+Ipswich Town,25,Exequiel Palacios,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),619
+Ipswich Town,26,Dara O'Shea,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),304
+Ipswich Town,27,David Button,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),302
+Ipswich Town,28,Christian Walton,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),300
+Ipswich Town,29,Chuba Akpom,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),320
+Ipswich Town,32,Marcelino Núñez,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),309
+Ipswich Town,33,Anis Mehmeti,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),324
+Ipswich Town,37,Kjell Scherpen,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),564
+Ipswich Town,38,Daizen Maeda,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),562
+Ipswich Town,42,Abdoul Ouattara,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),592
+Ipswich Town,47,Jack Clarke,Wikipedia 2026-27 Ipswich Town season (29 Sep 2026),313
+Leeds,1,James Trafford,Wikipedia 2026-27 Leeds United season (30 Aug 2026),385
+Leeds,2,Jayden Bogle,Wikipedia 2026-27 Leeds United season (30 Aug 2026),330
+Leeds,3,Gabriel Gudmundsson,Wikipedia 2026-27 Leeds United season (30 Aug 2026),331
+Leeds,4,Ethan Ampadu,Wikipedia 2026-27 Leeds United season (30 Aug 2026),338
+Leeds,5,Tarik Muharemović,Wikipedia 2026-27 Leeds United season (30 Aug 2026),334
+Leeds,6,Joe Rodon,Wikipedia 2026-27 Leeds United season (30 Aug 2026),329
+Leeds,7,Daniel James,Wikipedia 2026-27 Leeds United season (30 Aug 2026),343
+Leeds,8,Sean Longstaff,Wikipedia 2026-27 Leeds United season (30 Aug 2026),339
+Leeds,9,Dominic Calvert-Lewin,Wikipedia 2026-27 Leeds United season (30 Aug 2026),346
+Leeds,10,Harry Wilson,Wikipedia 2026-27 Leeds United season (30 Aug 2026),260
+Leeds,11,Brenden Aaronson,Wikipedia 2026-27 Leeds United season (30 Aug 2026),337
+Leeds,14,Lukas Nmecha,Wikipedia 2026-27 Leeds United season (30 Aug 2026),347
+Leeds,15,Jaka Bijol,Wikipedia 2026-27 Leeds United season (30 Aug 2026),327
+Leeds,18,Anton Stach,Wikipedia 2026-27 Leeds United season (30 Aug 2026),335
+Leeds,19,Noah Okafor,Wikipedia 2026-27 Leeds United season (30 Aug 2026),336
+Leeds,22,Ao Tanaka,Wikipedia 2026-27 Leeds United season (30 Aug 2026),345
+Leeds,24,James Justin,Wikipedia 2026-27 Leeds United season (30 Aug 2026),332
+Leeds,29,Wilfried Gnonto,Wikipedia 2026-27 Leeds United season (30 Aug 2026),
+Leeds,30,Nico Elvedi,Wikipedia 2026-27 Leeds United season (30 Aug 2026),598
+Leeds,44,Ilia Gruev,Wikipedia 2026-27 Leeds United season (30 Aug 2026),344
+Liverpool,1,Alisson Becker,Wikipedia 2026-27 Liverpool season (5 Dec 2026),350
+Liverpool,2,Joe Gomez,Wikipedia 2026-27 Liverpool season (5 Dec 2026),359
+Liverpool,3,Wataru Endo,Wikipedia 2026-27 Liverpool season (5 Dec 2026),374
+Liverpool,4,Virgil van Dijk,Wikipedia 2026-27 Liverpool season (5 Dec 2026),356
+Liverpool,5,Jérémy Jacquet,Wikipedia 2026-27 Liverpool season (5 Dec 2026),362
+Liverpool,6,Milos Kerkez,Wikipedia 2026-27 Liverpool season (5 Dec 2026),358
+Liverpool,7,Florian Wirtz,Wikipedia 2026-27 Liverpool season (5 Dec 2026),366
+Liverpool,8,Dominik Szoboszlai,Wikipedia 2026-27 Liverpool season (5 Dec 2026),368
+Liverpool,9,Alexander Isak,Wikipedia 2026-27 Liverpool season (5 Dec 2026),379
+Liverpool,10,Alexis Mac Allister,Wikipedia 2026-27 Liverpool season (5 Dec 2026),372
+Liverpool,12,Conor Bradley,Wikipedia 2026-27 Liverpool season (5 Dec 2026),360
+Liverpool,14,Federico Chiesa,Wikipedia 2026-27 Liverpool season (5 Dec 2026),370
+Liverpool,15,Giovanni Leoni,Wikipedia 2026-27 Liverpool season (5 Dec 2026),363
+Liverpool,18,Cody Gakpo,Wikipedia 2026-27 Liverpool season (5 Dec 2026),367
+Liverpool,21,Kostas Tsimikas,Wikipedia 2026-27 Liverpool season (5 Dec 2026),364
+Liverpool,22,Hugo Ekitike,Wikipedia 2026-27 Liverpool season (5 Dec 2026),380
+Liverpool,23,Víctor Muñoz,Wikipedia 2026-27 Liverpool season (5 Dec 2026),377
+Liverpool,25,Giorgi Mamardashvili,Wikipedia 2026-27 Liverpool season (5 Dec 2026),351
+Liverpool,28,Freddie Woodman,Wikipedia 2026-27 Liverpool season (5 Dec 2026),352
+Liverpool,29,Bradley Barcola,Wikipedia 2026-27 Liverpool season (5 Dec 2026),627
+Liverpool,30,Jeremie Frimpong,Wikipedia 2026-27 Liverpool season (5 Dec 2026),357
+Liverpool,33,Ronald Araújo,Wikipedia 2026-27 Liverpool season (5 Dec 2026),579
+Liverpool,38,Ryan Gravenberch,Wikipedia 2026-27 Liverpool season (5 Dec 2026),371
+Liverpool,42,Trey Nyoni,Wikipedia 2026-27 Liverpool season (5 Dec 2026),375
+Liverpool,44,Luke Chambers,Wikipedia 2026-27 Liverpool season (5 Dec 2026),678
+Liverpool,53,James McConnell,Wikipedia 2026-27 Liverpool season (5 Dec 2026),378
+Liverpool,56,Vítězslav Jaroš,Wikipedia 2026-27 Liverpool season (5 Dec 2026),354
+Liverpool,67,Lewis Koumas,Wikipedia 2026-27 Liverpool season (5 Dec 2026),381
+Liverpool,73,Rio Ngumoha,Wikipedia 2026-27 Liverpool season (5 Dec 2026),369
+Liverpool,75,Talla Ndiaye,premierleague.com squad page (18 Dec 2026),682
+Liverpool,76,Jayden Danns,Wikipedia 2026-27 Liverpool season (5 Dec 2026),382
+Liverpool,92,Wellity Lucky,premierleague.com squad page (18 Dec 2026),361
+Liverpool,94,Michael Laffey,premierleague.com squad page (18 Dec 2026),
+Liverpool,95,Harvey Davies,Wikipedia 2026-27 Liverpool season (5 Dec 2026),355
+Man City,1,Gianluigi Donnarumma,Wikipedia 2026-27 Manchester City season (2 Sep 2026),384
+Man City,3,Rúben Dias,Wikipedia 2026-27 Manchester City season (2 Sep 2026),390
+Man City,5,Elliot Anderson,Wikipedia 2026-27 Manchester City season (2 Sep 2026),481
+Man City,6,Marc Guéhi,Wikipedia 2026-27 Manchester City season (2 Sep 2026),388
+Man City,7,Iliman Ndiaye,Wikipedia 2026-27 Manchester City season (2 Sep 2026),237
+Man City,8,Mateo Kovačić,Wikipedia 2026-27 Manchester City season (2 Sep 2026),406
+Man City,9,Erling Haaland,Wikipedia 2026-27 Manchester City season (2 Sep 2026),411
+Man City,10,Rayan Cherki,Wikipedia 2026-27 Manchester City season (2 Sep 2026),399
+Man City,11,Jérémy Doku,Wikipedia 2026-27 Manchester City season (2 Sep 2026),400
+Man City,13,Marcus Bettinelli,Wikipedia 2026-27 Manchester City season (2 Sep 2026),386
+Man City,17,Enzo Fernández,Wikipedia 2026-27 Manchester City season (2 Sep 2026),155
+Man City,21,Rayan Aït-Nouri,Wikipedia 2026-27 Manchester City season (2 Sep 2026),392
+Man City,22,Vitor Reis,Wikipedia 2026-27 Manchester City season (2 Sep 2026),396
+Man City,24,Joško Gvardiol,Wikipedia 2026-27 Manchester City season (2 Sep 2026),391
+Man City,27,Matheus Nunes,Wikipedia 2026-27 Manchester City season (2 Sep 2026),389
+Man City,28,Gerónimo Rulli,Wikipedia 2026-27 Manchester City season (2 Sep 2026),587
+Man City,32,Ayyoub Bouaddi,Wikipedia 2026-27 Manchester City season (2 Sep 2026),616
+Man City,33,Nico O'Reilly,Wikipedia 2026-27 Manchester City season (2 Sep 2026),387
+Man City,37,Allan,Wikipedia 2026-27 Manchester City season (2 Sep 2026),628
+Man City,42,Antoine Semenyo,Wikipedia 2026-27 Manchester City season (2 Sep 2026),397
+Man City,45,Abdukodir Khusanov,Wikipedia 2026-27 Manchester City season (2 Sep 2026),393
+Man City,47,Phil Foden,Wikipedia 2026-27 Manchester City season (2 Sep 2026),398
+Man City,56,Ryan McAidoo,Wikipedia 2026-27 Manchester City season (2 Sep 2026),621
+Man City,61,Kaden Braithwaite,Wikipedia 2026-27 Manchester City season (2 Sep 2026),622
+Man City,75,Floyd Samba,Wikipedia 2026-27 Manchester City season (2 Sep 2026),653
+Man City,82,Rico Lewis,Wikipedia 2026-27 Manchester City season (2 Sep 2026),395
+Man Utd,1,Senne Lammens,Wikipedia 2026-27 Manchester United season (10 Sep 2026),412
+Man Utd,2,Diogo Dalot,Wikipedia 2026-27 Manchester United season (10 Sep 2026),417
+Man Utd,3,Noussair Mazraoui,Wikipedia 2026-27 Manchester United season (10 Sep 2026),422
+Man Utd,4,Matthijs de Ligt,Wikipedia 2026-27 Manchester United season (10 Sep 2026),416
+Man Utd,5,Harry Maguire,Wikipedia 2026-27 Manchester United season (10 Sep 2026),418
+Man Utd,6,Lisandro Martínez,Wikipedia 2026-27 Manchester United season (10 Sep 2026),419
+Man Utd,7,Mason Mount,Wikipedia 2026-27 Manchester United season (10 Sep 2026),430
+Man Utd,8,Bruno Fernandes,Wikipedia 2026-27 Manchester United season (10 Sep 2026),426
+Man Utd,9,Marcus Rashford,Wikipedia 2026-27 Manchester United season (10 Sep 2026),429
+Man Utd,10,Matheus Cunha,Wikipedia 2026-27 Manchester United season (10 Sep 2026),428
+Man Utd,11,Joshua Zirkzee,Wikipedia 2026-27 Manchester United season (10 Sep 2026),440
+Man Utd,12,Karl Darlow,Wikipedia 2026-27 Manchester United season (10 Sep 2026),325
+Man Utd,13,Patrick Dorgu,Wikipedia 2026-27 Manchester United season (10 Sep 2026),415
+Man Utd,15,Leny Yoro,Wikipedia 2026-27 Manchester United season (10 Sep 2026),420
+Man Utd,16,Amad Diallo,Wikipedia 2026-27 Manchester United season (10 Sep 2026),431
+Man Utd,17,Andrey Santos,Wikipedia 2026-27 Manchester United season (10 Sep 2026),162
+Man Utd,18,Youri Tielemans,Wikipedia 2026-27 Manchester United season (10 Sep 2026),43
+Man Utd,19,Bryan Mbeumo,Wikipedia 2026-27 Manchester United season (10 Sep 2026),427
+Man Utd,20,Carlos Baleba,Wikipedia 2026-27 Manchester United season (10 Sep 2026),131
+Man Utd,22,Tom Heaton,Wikipedia 2026-27 Manchester United season (10 Sep 2026),414
+Man Utd,23,Luke Shaw,Wikipedia 2026-27 Manchester United season (10 Sep 2026),423
+Man Utd,25,Manuel Ugarte,Wikipedia 2026-27 Manchester United season (10 Sep 2026),433
+Man Utd,26,Ayden Heaven,Wikipedia 2026-27 Manchester United season (10 Sep 2026),421
+Man Utd,30,Benjamin Šeško,Wikipedia 2026-27 Manchester United season (10 Sep 2026),439
+Man Utd,31,Shea Lacey,Wikipedia 2026-27 Manchester United season (10 Sep 2026),435
+Man Utd,37,Kobbie Mainoo,Wikipedia 2026-27 Manchester United season (10 Sep 2026),432
+Man Utd,38,Jack Fletcher,Wikipedia 2026-27 Manchester United season (10 Sep 2026),434
+Man Utd,39,Tyler Fletcher,Wikipedia 2026-27 Manchester United season (10 Sep 2026),438
+Man Utd,41,Harry Amass,Wikipedia 2026-27 Manchester United season (10 Sep 2026),424
+Man Utd,45,Dermot Mee,Wikipedia 2026-27 Manchester United season (10 Sep 2026),
+Newcastle,1,Nick Pope,Wikipedia 2026-27 Newcastle United season (Sep 2026),442
+Newcastle,2,Tino Livramento,Wikipedia 2026-27 Newcastle United season (Sep 2026),450
+Newcastle,3,Lewis Hall,Wikipedia 2026-27 Newcastle United season (Sep 2026),449
+Newcastle,4,Sven Botman,Wikipedia 2026-27 Newcastle United season (Sep 2026),447
+Newcastle,5,Fabian Schär,Wikipedia 2026-27 Newcastle United season (Sep 2026),446
+Newcastle,6,Nico González,Wikipedia 2026-27 Newcastle United season (Sep 2026),405
+Newcastle,7,Joelinton,Wikipedia 2026-27 Newcastle United season (Sep 2026),458
+Newcastle,8,Aladji Bamba,Wikipedia 2026-27 Newcastle United season (Sep 2026),559
+Newcastle,9,Yoane Wissa,Wikipedia 2026-27 Newcastle United season (Sep 2026),464
+Newcastle,10,William Osula,Wikipedia 2026-27 Newcastle United season (Sep 2026),465
+Newcastle,11,Harvey Barnes,Wikipedia 2026-27 Newcastle United season (Sep 2026),453
+Newcastle,12,Malick Thiaw,Wikipedia 2026-27 Newcastle United season (Sep 2026),445
+Newcastle,14,Sean Steur,Wikipedia 2026-27 Newcastle United season (Sep 2026),462
+Newcastle,17,Bazoumana Touré,Wikipedia 2026-27 Newcastle United season (Sep 2026),461
+Newcastle,19,Anthony Elanga,Wikipedia 2026-27 Newcastle United season (Sep 2026),454
+Newcastle,20,Matias Fernandez-Pardo,Wikipedia 2026-27 Newcastle United season (Sep 2026),634
+Newcastle,21,Lukáš Horníček,Wikipedia 2026-27 Newcastle United season (Sep 2026),567
+Newcastle,23,Jacob Murphy,Wikipedia 2026-27 Newcastle United season (Sep 2026),457
+Newcastle,24,Ewen Jaouen,Wikipedia 2026-27 Newcastle United season (Sep 2026),444
+Newcastle,28,Joe Willock,Wikipedia 2026-27 Newcastle United season (Sep 2026),460
+Newcastle,29,Mark Gillespie,Wikipedia 2026-27 Newcastle United season (Sep 2026),443
+Newcastle,31,Aidan Harris,Wikipedia 2026-27 Newcastle United season (Sep 2026),
+Newcastle,33,Dan Burn,Wikipedia 2026-27 Newcastle United season (Sep 2026),448
+Newcastle,37,Amar Dedić,Wikipedia 2026-27 Newcastle United season (Sep 2026),593
+Newcastle,41,Jacob Ramsey,Wikipedia 2026-27 Newcastle United season (Sep 2026),456
+Newcastle,67,Lewis Miley,Wikipedia 2026-27 Newcastle United season (Sep 2026),459
+Nott'm Forest,2,Ousmane Diomande,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),581
+Nott'm Forest,3,Neco Williams,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),469
+Nott'm Forest,5,Murillo,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),472
+Nott'm Forest,6,Ibrahim Sangaré,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),488
+Nott'm Forest,7,Callum Hudson-Odoi,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),482
+Nott'm Forest,8,Nicolás Domínguez,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),487
+Nott'm Forest,9,Chris Wood,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),490
+Nott'm Forest,10,Morgan Gibbs-White,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),480
+Nott'm Forest,11,Igor Jesus,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),491
+Nott'm Forest,12,John Victor,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),468
+Nott'm Forest,14,Dan Ndoye,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),483
+Nott'm Forest,15,Arnaud Kalimuendo,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),493
+Nott'm Forest,19,Liam Delap,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),167
+Nott'm Forest,21,Xaver Schlager,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),558
+Nott'm Forest,22,Ryan Yates,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),489
+Nott'm Forest,23,Jair Cunha,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),474
+Nott'm Forest,24,James McAtee,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),486
+Nott'm Forest,25,Luca Netz,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),478
+Nott'm Forest,26,Matz Sels,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),467
+Nott'm Forest,27,Daniel Muñoz,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),201
+Nott'm Forest,31,Nikola Milenković,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),471
+Nott'm Forest,33,Steven Benda,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),590
+Nott'm Forest,34,Ola Aina,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),473
+Nott'm Forest,37,Nicolò Savona,Wikipedia 2026-27 Nottingham Forest season (19 Sep 2026),475
+Spurs,3,Andy Robertson,premierleague.com squad page (18 Dec 2026),502
+Spurs,4,Tosin Adarabioyo,premierleague.com squad page (18 Dec 2026),147
+Spurs,5,Marcos Senesi,premierleague.com squad page (18 Dec 2026),498
+Spurs,6,Jan Paul van Hecke,premierleague.com squad page (18 Dec 2026),112
+Spurs,7,Xavi Simons,premierleague.com squad page (18 Dec 2026),513
+Spurs,8,Conor Gallagher,premierleague.com squad page (18 Dec 2026),519
+Spurs,9,Richarlison,premierleague.com squad page (18 Dec 2026),
+Spurs,10,James Maddison,premierleague.com squad page (18 Dec 2026),515
+Spurs,11,Mathys Tel,premierleague.com squad page (18 Dec 2026),514
+Spurs,13,Destiny Udogie,premierleague.com squad page (18 Dec 2026),506
+Spurs,14,Archie Gray,premierleague.com squad page (18 Dec 2026),522
+Spurs,15,Lucas Bergvall,premierleague.com squad page (18 Dec 2026),520
+Spurs,16,Sandro Tonali,premierleague.com squad page (18 Dec 2026),455
+Spurs,17,Sávio,premierleague.com squad page (18 Dec 2026),403
+Spurs,18,Mateus Fernandes,premierleague.com squad page (18 Dec 2026),525
+Spurs,19,Dominic Solanke,premierleague.com squad page (18 Dec 2026),526
+Spurs,20,Mohammed Kudus,premierleague.com squad page (18 Dec 2026),512
+Spurs,21,Dejan Kulusevski,premierleague.com squad page (18 Dec 2026),521
+Spurs,22,Omar Marmoush,premierleague.com squad page (18 Dec 2026),401
+Spurs,23,Pedro Porro,premierleague.com squad page (18 Dec 2026),499
+Spurs,27,Mykhailo Mudryk,premierleague.com squad page (18 Dec 2026),578
+Spurs,28,Wilson Odobert,premierleague.com squad page (18 Dec 2026),517
+Spurs,30,Rodrigo Bentancur,premierleague.com squad page (18 Dec 2026),516
+Spurs,31,Antonín Kinsky,premierleague.com squad page (18 Dec 2026),496
+Spurs,33,Ben Davies,premierleague.com squad page (18 Dec 2026),508
+Spurs,37,Micky van de Ven,premierleague.com squad page (18 Dec 2026),503
+Spurs,39,Martin Dúbravka,premierleague.com squad page (18 Dec 2026),497
+Spurs,40,Brandon Austin,premierleague.com squad page (18 Dec 2026),495
+Spurs,46,Luca Gunter,premierleague.com squad page (18 Dec 2026),671
+Spurs,52,Callum Olusesi,premierleague.com squad page (18 Dec 2026),524
+Spurs,68,Luca Williams-Barnett,premierleague.com squad page (18 Dec 2026),601
+Sunderland,4,Kevin Danso,Wikipedia 2026-27 Sunderland season (20 Sep 2026),501
+Sunderland,5,Daniel Ballard,Wikipedia 2026-27 Sunderland season (20 Sep 2026),532
+Sunderland,6,Dayann Methalie,Wikipedia 2026-27 Sunderland season (20 Sep 2026),612
+Sunderland,7,Chemsdine Talbi,Wikipedia 2026-27 Sunderland season (20 Sep 2026),549
+Sunderland,8,Alan Browne,Wikipedia 2026-27 Sunderland season (20 Sep 2026),673
+Sunderland,9,Brian Brobbey,Wikipedia 2026-27 Sunderland season (20 Sep 2026),552
+Sunderland,10,Nilson Angulo,Wikipedia 2026-27 Sunderland season (20 Sep 2026),551
+Sunderland,11,Chris Rigg,Wikipedia 2026-27 Sunderland season (20 Sep 2026),548
+Sunderland,12,Thomas Meunier,Wikipedia 2026-27 Sunderland season (20 Sep 2026),541
+Sunderland,13,Luke O'Nien,Wikipedia 2026-27 Sunderland season (20 Sep 2026),539
+Sunderland,14,Romaine Mundle,Wikipedia 2026-27 Sunderland season (20 Sep 2026),547
+Sunderland,15,Omar Alderete,Wikipedia 2026-27 Sunderland season (20 Sep 2026),535
+Sunderland,17,Reinildo Mandava,Wikipedia 2026-27 Sunderland season (20 Sep 2026),536
+Sunderland,18,Wilson Isidor,Wikipedia 2026-27 Sunderland season (20 Sep 2026),553
+Sunderland,19,Habib Diarra,Wikipedia 2026-27 Sunderland season (20 Sep 2026),543
+Sunderland,20,Nordi Mukiele,Wikipedia 2026-27 Sunderland season (20 Sep 2026),533
+Sunderland,22,Robin Roefs,Wikipedia 2026-27 Sunderland season (20 Sep 2026),529
+Sunderland,27,Noah Sadiki,Wikipedia 2026-27 Sunderland season (20 Sep 2026),545
+Sunderland,28,Enzo Le Fée,Wikipedia 2026-27 Sunderland season (20 Sep 2026),542
+Sunderland,29,Jules Ahoka,Wikipedia 2026-27 Sunderland season (20 Sep 2026),613
+Sunderland,31,Melker Ellborg,Wikipedia 2026-27 Sunderland season (20 Sep 2026),531
+Sunderland,32,Trai Hume,Wikipedia 2026-27 Sunderland season (20 Sep 2026),534
+Sunderland,34,Granit Xhaka,Wikipedia 2026-27 Sunderland season (20 Sep 2026),544
+Sunderland,37,Jocelin Ta Bi,Wikipedia 2026-27 Sunderland season (20 Sep 2026),550
+Sunderland,39,Malick Fofana,Wikipedia 2026-27 Sunderland season (20 Sep 2026),646
+Sunderland,57,Timur Tutierov,Wikipedia 2026-27 Sunderland season (20 Sep 2026),668
+Sunderland,77,Tom Proctor,Wikipedia 2026-27 Sunderland season (20 Sep 2026),675

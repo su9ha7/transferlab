@@ -5,6 +5,7 @@ It never trains or runs the model.
 """
 from __future__ import annotations
 
+import base64
 import json
 from pathlib import Path
 
@@ -17,20 +18,22 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 APP_DATA = ROOT / "data" / "app"
 
-# ------------------------------------------------------------------ palette (validated: blue/orange pass CVD checks)
-INK = "#16213A"
-INK_2 = "#4A5468"
-MUTED = "#7B8394"
-GRID = "#E3E6EC"
-SURFACE = "#FFFFFF"
-PAGE = "#F6F7F9"
-FORECAST = "#2A78D6"      # model forecast
-BAND_80 = "#86B6EF"       # 80% empirical range
-BAND_90 = "#CDE2FB"       # 90% empirical range
-ACTUAL = "#EB6834"        # what actually happened
-NAIVE = "#9AA1AD"         # naive baseline (next = current)
-GOOD = "#0CA30C"          # status: better than naive (always with icon + label)
-CRITICAL = "#D03B3B"      # status: worse than naive (always with icon + label)
+# ------------------------------------------------------------------ palette: 8-bit night match
+INK = "#F4F1E8"           # cream text
+INK_2 = "#C9C6D9"
+MUTED = "#8C8AA8"
+GRID = "#2E3260"
+SURFACE = "#1B1E3F"       # panels
+PAGE = "#10122B"          # background
+FORECAST = "#4FA3FF"      # model price
+BAND_80 = "#2F5E9E"
+BAND_90 = "#22385F"
+ACTUAL = "#FF8A3D"        # market / what happened
+NAIVE = "#8C8AA8"
+GOLD = "#FFD23F"          # stats price, highlights
+GOOD = "#4CD964"
+CRITICAL = "#FF5C5C"
+PIXEL = "'Press Start 2P', monospace"
 
 POSITIONS = ["Attack", "Midfield", "Defender", "Goalkeeper"]
 AGE_BANDS = ["<20", "20-22", "23-25", "26-29", "30+"]
@@ -104,6 +107,13 @@ def load_live():
 
 
 @st.cache_data(show_spinner=False, ttl=3600)
+def load_shirt_numbers() -> dict:
+    """player_id -> squad number, from data/live/shirt_numbers.csv (official squad lists, matched by name)."""
+    s = pd.read_csv(ROOT / "data" / "live" / "shirt_numbers.csv").dropna(subset=["player_id"])
+    return dict(zip(s.player_id.astype(int), s.number.astype(int)))
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
 def load_live_percentiles():
     return pd.read_csv(APP_DATA / "live_percentiles.csv")
 
@@ -152,52 +162,66 @@ def pct(x: float, digits: int = 1, signed: bool = False) -> str:
 
 
 # ------------------------------------------------------------------ theme
+# Bundled so the pixel font loads even where Google Fonts is blocked (SIL Open Font License, see fonts/OFL.txt).
+_FONT = base64.b64encode((Path(__file__).parent / "fonts" / "PressStart2P-Regular.ttf").read_bytes()).decode()
 _CSS = f"""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap');
+@font-face {{ font-family: 'Press Start 2P'; src: url(data:font/ttf;base64,{_FONT}) format('truetype'); font-display: swap; }}
 html, body, [class*="css"], .stMarkdown, p, li, label, input, textarea, select, button {{
   font-family: 'Public Sans', system-ui, sans-serif;
 }}
-h1, h2, h3, h4, .tl-display {{
-  font-family: 'Barlow Semi Condensed', 'Public Sans', sans-serif !important;
-  color: {INK}; letter-spacing: 0.005em;
-}}
-h1 {{ font-weight: 700 !important; }}
-h2, h3 {{ font-weight: 600 !important; }}
+h1, h2, h3, h4, .tl-display {{ font-family: {PIXEL} !important; color: {INK}; letter-spacing: 0; }}
+h1 {{ font-size: 1.55rem !important; line-height: 1.55 !important; color: {GOLD} !important;
+      text-shadow: 3px 3px 0 #000; font-weight: 400 !important; }}
+h2, h3 {{ font-size: 0.95rem !important; line-height: 1.6 !important; font-weight: 400 !important; margin-top: 1.2rem; }}
 .block-container {{ padding-top: 2.2rem; max-width: 1240px; }}
-[data-testid="stMetricValue"] {{
-  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; color: {INK};
-  font-variant-numeric: tabular-nums;
-}}
+[data-testid="stSidebarNavLink"] p {{ font-family: {PIXEL}; font-size: 0.6rem; line-height: 1.7; }}
+[data-testid="stMetricValue"] {{ font-family: {PIXEL}; font-size: 1.2rem; color: {GOLD}; }}
 [data-testid="stMetricLabel"] p {{ color: {INK_2}; font-size: 0.86rem; }}
-.tl-sub {{ color: {INK_2}; font-size: 1.02rem; max-width: 72ch; margin-top: -0.4rem; }}
+.tl-sub {{ color: {INK_2}; font-size: 1.02rem; max-width: 72ch; margin-top: -0.2rem; }}
 .tl-muted {{ color: {MUTED}; font-size: 0.86rem; }}
+.tl-muted a, .tl-sub a {{ color: {FORECAST}; }}
 .tl-hero-label {{ color: {INK_2}; font-size: 0.95rem; margin-bottom: 0.1rem; }}
-.tl-hero-number {{
-  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 4.6rem; line-height: 1.02;
-  margin: 0.15rem 0 0.35rem !important;
-  color: {FORECAST}; font-variant-numeric: tabular-nums; margin: 0;
-}}
-.tl-hero-range {{
-  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 600; font-size: 1.3rem; color: {INK};
-  font-variant-numeric: tabular-nums;
-}}
-.tl-chip {{
-  display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.18rem 0.6rem; border-radius: 999px;
-  font-size: 0.84rem; font-weight: 600; border: 1px solid {GRID}; background: {SURFACE}; color: {INK};
-}}
-.tl-chip .dot {{ width: 0.55rem; height: 0.55rem; border-radius: 50%; display: inline-block; }}
-.tl-note {{
-  border-left: 3px solid {BAND_80}; padding: 0.55rem 0.9rem; background: {SURFACE}; color: {INK_2};
-  font-size: 0.97rem; line-height: 1.55; border-radius: 0 6px 6px 0;
-}}
+.tl-hero-number {{ font-family: {PIXEL}; font-size: 2.4rem; line-height: 1.3; color: {FORECAST}; margin: 0.3rem 0; }}
+.tl-hero-range {{ font-weight: 600; font-size: 1.1rem; color: {INK}; font-variant-numeric: tabular-nums; }}
+.tl-chip {{ display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.18rem 0.6rem;
+  font-size: 0.84rem; font-weight: 600; border: 2px solid {GRID}; background: {SURFACE}; color: {INK}; }}
+.tl-chip .dot {{ width: 0.55rem; height: 0.55rem; display: inline-block; }}
+.tl-note {{ border: 3px solid {GOLD}; padding: 0.6rem 0.9rem; background: {SURFACE}; color: {INK_2};
+  font-size: 0.95rem; line-height: 1.55; box-shadow: 4px 4px 0 #000; }}
 .tl-step {{ display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.6rem; margin-bottom: 0.9rem; }}
-.tl-step .n {{
-  font-family: 'Barlow Semi Condensed', sans-serif; font-weight: 700; font-size: 1.6rem; color: {FORECAST};
-  line-height: 1.1;
-}}
+.tl-step .n {{ font-family: {PIXEL}; font-size: 1.1rem; color: {FORECAST}; line-height: 1.4; }}
 .tl-step .t {{ font-weight: 600; color: {INK}; }}
 .tl-step .d {{ color: {INK_2}; font-size: 0.92rem; }}
+/* pixel panels */
+[data-testid="stPlotlyChart"], [data-testid="stDataFrame"], .px-panel {{
+  border: 4px solid {INK}; background: {SURFACE}; box-shadow: 6px 6px 0 #000; padding: 6px; }}
+.stMarkdown table {{ border: 4px solid {INK}; box-shadow: 6px 6px 0 #000; }}
+/* player card */
+.px-card {{ display: grid; grid-template-columns: auto 1fr; gap: 1.6rem; align-items: start; }}
+.px-pitch {{ background: repeating-linear-gradient(#2E8B4A 0 14px, #277A40 14px 28px); border: 4px solid {INK};
+  box-shadow: 6px 6px 0 #000; padding: 18px 22px 10px; text-align: center; }}
+.px-pitch svg {{ display: block; margin: 0 auto; }}
+.px-plate {{ margin-top: 10px; background: #000; color: {INK}; font-family: {PIXEL}; font-size: 0.6rem;
+  padding: 6px 8px; letter-spacing: 0.05em; }}
+.px-name {{ font-family: {PIXEL}; font-size: 1.25rem; line-height: 1.5; color: {INK}; text-shadow: 3px 3px 0 #000; }}
+.px-meta {{ color: {INK_2}; margin: 0.35rem 0 0.6rem; }}
+.px-badge {{ display: inline-block; font-family: {PIXEL}; font-size: 0.58rem; padding: 6px 8px; margin-right: 6px;
+  border: 2px solid #000; box-shadow: 3px 3px 0 #000; color: #000; }}
+.px-meters {{ margin-top: 1rem; display: grid; grid-template-columns: 11.5rem 1fr 6rem; gap: 0.55rem 0.9rem;
+  align-items: center; }}
+.px-label {{ font-family: {PIXEL}; font-size: 0.56rem; line-height: 1.5; color: {INK_2}; }}
+.px-bar {{ height: 18px; background: #000; border: 2px solid {INK}; position: relative; }}
+.px-bar span {{ position: absolute; inset: 2px auto 2px 2px;
+  background-image: repeating-linear-gradient(90deg, var(--c) 0 10px, transparent 10px 12px); }}
+.px-value {{ font-weight: 700; font-size: 1.05rem; color: {INK}; font-variant-numeric: tabular-nums; text-align: right; }}
+.px-small {{ color: {MUTED}; font-size: 0.8rem; }}
+@media (max-width: 760px) {{
+  .px-card {{ grid-template-columns: 1fr; }}
+  .px-meters {{ grid-template-columns: 7.5rem 1fr 4.5rem; }}
+  h1 {{ font-size: 1.05rem !important; }}
+}}
 @media (prefers-reduced-motion: reduce) {{ * {{ transition: none !important; animation: none !important; }} }}
 </style>
 """
@@ -208,12 +232,12 @@ def apply_theme() -> None:
     tmpl = go.layout.Template()
     tmpl.layout = go.Layout(
         font=dict(family="Public Sans, system-ui, sans-serif", size=13, color=INK_2),
-        title=dict(font=dict(family="Barlow Semi Condensed, sans-serif", size=18, color=INK)),
+        title=dict(font=dict(family="Press Start 2P, monospace", size=12, color=INK)),
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-        colorway=[FORECAST, ACTUAL, NAIVE],
+        colorway=[FORECAST, ACTUAL, GOLD, NAIVE],
         xaxis=dict(gridcolor=GRID, zeroline=False, linecolor=GRID, ticks="", tickfont=dict(color=MUTED)),
         yaxis=dict(gridcolor=GRID, zeroline=False, linecolor=GRID, ticks="", tickfont=dict(color=MUTED)),
-        hoverlabel=dict(bgcolor=SURFACE, bordercolor=GRID, font=dict(color=INK, family="Public Sans")),
+        hoverlabel=dict(bgcolor="#000000", bordercolor=INK, font=dict(color=INK, family="Public Sans")),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0, font=dict(color=INK_2)),
         margin=dict(l=10, r=10, t=40, b=10),
         bargap=0.28, bargroupgap=0.08,
