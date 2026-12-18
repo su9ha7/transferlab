@@ -68,6 +68,13 @@ def render() -> None:
                 "this season. The rest compare with full 2025/26 seasons, the latest with that detail for all five leagues. "
                 "He needs 450 league minutes.")
 
+    st.markdown("### Style drift")
+    st.markdown("Each season becomes 15 numbers (shots, chances created, passes, tackles, headers and more), each "
+                "ranked against that season's Premier League outfield players. Comparing seasons shows how a player's "
+                "role has changed. A number only counts as changed when it moves further than luck could move it with "
+                "those minutes; the luck band was checked against real match-to-match swings, and widened where the "
+                "data source changes. Three or more such numbers make a real change of style.")
+
     st.markdown("### Where it goes wrong")
     st.markdown(f"- **Superstars:** from stats alone, players worth €60M or more come out at about "
                 f"{stars['share_of_real_value_pct']:.0f}% of their market value.\n"

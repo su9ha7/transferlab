@@ -1,4 +1,4 @@
-# Once a week: re-prices every player, saves the gaps between stats price and market value, checks older gaps
+# Once a week: re-prices every player, updates this season's style fingerprints, saves the gaps between stats price and market value, checks older gaps
 # after a Transfermarkt update, then commits the result. Run it by hand from the Actions tab at any time.
 name: Update live prices
 
@@ -24,10 +24,11 @@ jobs:
           python-version: "3.14"
       - run: pip install -r requirements.txt
       - run: python scripts/update_live.py
+      - run: python scripts/build_style.py
       - run: python -m pytest -q      # a failed check stops the update, so the old numbers stay up
       - name: Commit if anything changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/app/live_players.csv data/app/live_percentiles.csv data/app/live_metrics.json data/live/availability.csv data/live/gap_history.csv
+          git add data/app/live_players.csv data/app/live_percentiles.csv data/app/live_metrics.json data/live/availability.csv data/live/gap_history.csv data/app/style_profiles.csv data/app/style_drift.csv data/app/style_metrics.json
           git diff --cached --quiet || (git commit -m "Weekly price update" && git pull --rebase -q && git push)

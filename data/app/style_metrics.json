@@ -1,0 +1,269 @@
+{
+  "dims": [
+    {
+      "key": "np_shots",
+      "label": "Shots (no penalties)",
+      "group": "Shooting"
+    },
+    {
+      "key": "np_xg",
+      "label": "Expected goals (no penalties)",
+      "group": "Shooting"
+    },
+    {
+      "key": "offsides",
+      "label": "Offsides",
+      "group": "Shooting"
+    },
+    {
+      "key": "chances",
+      "label": "Chances created",
+      "group": "Creating"
+    },
+    {
+      "key": "xa",
+      "label": "Expected assists",
+      "group": "Creating"
+    },
+    {
+      "key": "crosses",
+      "label": "Accurate crosses",
+      "group": "Creating"
+    },
+    {
+      "key": "passes",
+      "label": "Passes completed",
+      "group": "Passing"
+    },
+    {
+      "key": "pass_pct",
+      "label": "Pass accuracy",
+      "group": "Passing"
+    },
+    {
+      "key": "tackles",
+      "label": "Tackles",
+      "group": "Defending"
+    },
+    {
+      "key": "interceptions",
+      "label": "Interceptions",
+      "group": "Defending"
+    },
+    {
+      "key": "clearances",
+      "label": "Clearances",
+      "group": "Defending"
+    },
+    {
+      "key": "recoveries",
+      "label": "Ball recoveries",
+      "group": "Defending"
+    },
+    {
+      "key": "aerials",
+      "label": "Aerial duels won",
+      "group": "Duels"
+    },
+    {
+      "key": "ground",
+      "label": "Ground duels won",
+      "group": "Duels"
+    },
+    {
+      "key": "fouls",
+      "label": "Fouls committed",
+      "group": "Duels"
+    }
+  ],
+  "archetypes": [
+    {
+      "name": "All-action runner",
+      "np_shots": 67.0,
+      "np_xg": 64.8,
+      "offsides": 62.6,
+      "chances": 71.5,
+      "xa": 68.6,
+      "crosses": 66.6,
+      "passes": 34.1,
+      "pass_pct": 36.4,
+      "tackles": 72.0,
+      "interceptions": 44.7,
+      "clearances": 32.1,
+      "recoveries": 63.8,
+      "aerials": 38.0,
+      "ground": 82.6,
+      "fouls": 72.3
+    },
+    {
+      "name": "Ball-winning midfielder",
+      "np_shots": 35.3,
+      "np_xg": 33.4,
+      "offsides": 27.5,
+      "chances": 39.7,
+      "xa": 37.6,
+      "crosses": 35.1,
+      "passes": 67.9,
+      "pass_pct": 69.9,
+      "tackles": 81.8,
+      "interceptions": 75.2,
+      "clearances": 53.1,
+      "recoveries": 76.4,
+      "aerials": 51.2,
+      "ground": 70.4,
+      "fouls": 75.9
+    },
+    {
+      "name": "Attacking creator",
+      "np_shots": 80.3,
+      "np_xg": 78.2,
+      "offsides": 72.3,
+      "chances": 81.9,
+      "xa": 82.9,
+      "crosses": 72.8,
+      "passes": 34.6,
+      "pass_pct": 44.7,
+      "tackles": 26.8,
+      "interceptions": 20.9,
+      "clearances": 15.0,
+      "recoveries": 35.9,
+      "aerials": 19.7,
+      "ground": 61.7,
+      "fouls": 37.0
+    },
+    {
+      "name": "Penalty-box striker",
+      "np_shots": 86.2,
+      "np_xg": 88.4,
+      "offsides": 87.8,
+      "chances": 49.9,
+      "xa": 45.0,
+      "crosses": 29.8,
+      "passes": 8.7,
+      "pass_pct": 15.2,
+      "tackles": 17.0,
+      "interceptions": 12.3,
+      "clearances": 29.5,
+      "recoveries": 11.1,
+      "aerials": 66.1,
+      "ground": 36.5,
+      "fouls": 63.8
+    },
+    {
+      "name": "Deep playmaker",
+      "np_shots": 51.3,
+      "np_xg": 44.8,
+      "offsides": 42.6,
+      "chances": 75.0,
+      "xa": 76.7,
+      "crosses": 69.8,
+      "passes": 78.1,
+      "pass_pct": 71.7,
+      "tackles": 57.3,
+      "interceptions": 54.1,
+      "clearances": 40.9,
+      "recoveries": 74.3,
+      "aerials": 32.9,
+      "ground": 51.4,
+      "fouls": 39.2
+    },
+    {
+      "name": "Crossing full-back",
+      "np_shots": 21.1,
+      "np_xg": 19.9,
+      "offsides": 39.7,
+      "chances": 48.7,
+      "xa": 49.8,
+      "crosses": 77.2,
+      "passes": 42.4,
+      "pass_pct": 34.5,
+      "tackles": 66.8,
+      "interceptions": 65.3,
+      "clearances": 67.6,
+      "recoveries": 52.2,
+      "aerials": 44.3,
+      "ground": 51.5,
+      "fouls": 42.3
+    },
+    {
+      "name": "Ball-playing centre-back",
+      "np_shots": 23.4,
+      "np_xg": 30.0,
+      "offsides": 27.4,
+      "chances": 11.8,
+      "xa": 16.0,
+      "crosses": 18.5,
+      "passes": 84.1,
+      "pass_pct": 83.9,
+      "tackles": 31.2,
+      "interceptions": 60.0,
+      "clearances": 84.4,
+      "recoveries": 44.2,
+      "aerials": 75.8,
+      "ground": 14.0,
+      "fouls": 24.2
+    },
+    {
+      "name": "Stopper centre-back",
+      "np_shots": 31.4,
+      "np_xg": 37.0,
+      "offsides": 39.3,
+      "chances": 17.7,
+      "xa": 20.3,
+      "crosses": 29.8,
+      "passes": 51.7,
+      "pass_pct": 38.5,
+      "tackles": 48.5,
+      "interceptions": 72.8,
+      "clearances": 88.1,
+      "recoveries": 43.4,
+      "aerials": 81.0,
+      "ground": 22.6,
+      "fouls": 42.2
+    }
+  ],
+  "seasons": [
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25",
+    "2025/26",
+    "2026/27"
+  ],
+  "players_shown": 407,
+  "players_with_two_seasons": 325,
+  "self_match": {
+    "pairs": 652,
+    "top1_pct": 38.8,
+    "top5_pct": 70.7,
+    "chance_top1_pct": 0.58,
+    "median_rank": 2.0
+  },
+  "real_dims_needed": 3,
+  "noise_check": {
+    "players": 110,
+    "gameweeks": 15,
+    "ratios": {
+      "Tackles": 1.39,
+      "Ball recoveries": 1.2,
+      "Clearances, blocks and interceptions": 1.32
+    },
+    "inflation_used": 1.32
+  },
+  "share_real_stayed": 32.9,
+  "share_real_moved": 46.2,
+  "source_check": {
+    "players": 167,
+    "same_player_gap": 2.2,
+    "different_player_gap": 33.9
+  },
+  "typical_change": 13.4,
+  "typical_chance": 11.3,
+  "real_change_stayed": 2.54,
+  "real_change_moved": 4.67,
+  "pairs_stayed": 556,
+  "pairs_moved": 119,
+  "current_population": 290,
+  "current_min_minutes": 355
+}

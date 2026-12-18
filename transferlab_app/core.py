@@ -114,6 +114,15 @@ def load_shirt_numbers() -> dict:
 
 
 @st.cache_data(show_spinner=False, ttl=3600)
+def load_style():
+    """Style fingerprints per player and season, the change between seasons, and the checks behind them."""
+    profiles = pd.read_csv(APP_DATA / "style_profiles.csv")
+    drift = pd.read_csv(APP_DATA / "style_drift.csv")
+    metrics = json.loads((APP_DATA / "style_metrics.json").read_text(encoding="utf-8"))
+    return profiles, drift, metrics
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
 def load_live_percentiles():
     return pd.read_csv(APP_DATA / "live_percentiles.csv")
 

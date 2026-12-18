@@ -81,6 +81,33 @@ def test_shirt_numbers_are_matched_and_unique():
     assert len(m) / len(d) > 0.85
 
 
+def test_style_drift_is_consistent():
+    import numpy as np
+    prof = pd.read_csv(APP / "style_profiles.csv")
+    drift = pd.read_csv(APP / "style_drift.csv")
+    m = json.loads((APP / "style_metrics.json").read_text(encoding="utf-8"))
+    names = set(pd.read_csv(ROOT / "data" / "live" / "style_archetypes.csv")["name"])
+    keys = [d["key"] for d in m["dims"]]
+    assert len(keys) == 15 and len(names) == 8
+    assert not prof.duplicated(["pid", "season"]).any() and set(prof.season) <= set(m["seasons"])
+    assert set(prof.pid) <= set(pd.read_csv(APP / "live_players.csv").player_id)
+    pct = prof[[f"pct_{k}" for k in keys]]
+    assert ((pct >= 0) & (pct <= 100) | pct.isna()).all().all() and set(prof.archetype) <= names
+    assert (prof.minutes >= 450).all()
+    # a number is only flagged when it moved beyond its chance band, and the season test counts those flags
+    d = drift[[f"d_{k}" for k in keys]].to_numpy()
+    band = drift[[f"band_{k}" for k in keys]].to_numpy()
+    real = drift[[f"real_{k}" for k in keys]].to_numpy()
+    assert (np.abs(d)[real] >= band[real] - 0.01).all() and (np.abs(d)[~real] <= band[~real] + 0.01).all()   # rounded
+    assert (drift.real_dims == real.sum(1)).all()
+    assert (drift["from"] < drift.to).all()
+    # catch broken data: a fingerprint must recognise the same player next season far better than chance, and two
+    # sources describing the same matches must agree far better than two different players do
+    assert m["self_match"]["top1_pct"] > 10 * m["self_match"]["chance_top1_pct"]
+    assert m["source_check"]["same_player_gap"] * 3 < m["source_check"]["different_player_gap"]
+    assert 1 <= m["noise_check"]["inflation_used"] < 4
+
+
 def test_app_uses_season_positions():
     fc = pd.read_csv(APP / "forecasts.csv")
     ds = pd.read_csv(ROOT / "data" / "processed" / "market_acceleration_features_2020_2024_season_position.csv")
@@ -96,7 +123,7 @@ def test_ranges_never_called_confidence_intervals():
             assert "not" in text[max(0, m.start() - 25):m.start()], f"{f.name}: '{text[m.start()-40:m.end()]}'"
 
 
-@pytest.mark.parametrize("page", ["price_tags", "live", "how", "forecast", "performance", "errors", "method"])
+@pytest.mark.parametrize("page", ["price_tags", "live", "style", "how", "forecast", "performance", "errors", "method"])
 def test_pages_render_without_errors(page, tmp_path):
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest

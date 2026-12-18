@@ -201,6 +201,24 @@ By position (season-specific): goalkeepers +43.0%, midfielders +22.6%, defenders
 
 **Sources:** [pl-catalogue](https://github.com/oladeeayo/pl-catalogue) (non-commercial, attribution), [football-player-stats](https://github.com/vttoly/football-player-stats) (MIT), and [top5-football-dataset](https://github.com/m-mahadi/top5-football-dataset) for the anonymous per-90 figures in `data/live/` (research and educational use). Shirt numbers in `data/live/shirt_numbers.csv` come from premierleague.com squad pages, club websites and Wikipedia season pages (each row names its source and date); they are not refreshed by the weekly job. Shirts are simplified pixel kits in club colours, with no badges, sponsors or maker logos. Underlying rights stay with Transfermarkt, FBref, Opta, SofaScore, Understat and the Fantasy Premier League.
 
+## 12b. Style drift: how a player's way of playing changes
+
+The *Style drift* page shows how each current player's style has moved since 2020/21, and only calls a change real when luck and data differences cannot explain it. Built by `scripts/build_style.py`; this season is refreshed weekly.
+
+- **Fingerprint:** 15 per-90 numbers per season (shots and xG without penalties, offsides, chances created, xA, accurate crosses, passes completed, pass accuracy, tackles, interceptions, clearances, recoveries, aerial and ground duels won, fouls). Each is a percentile against that season's Premier League outfield players with 900+ minutes (pro-rated this season), from the same source. Seasons abroad are ranked against the same Premier League players.
+- **Sources:** Premier League site stats (Opta) 2020/21 to 2023/24, SofaScore 2024/25 and 2025/26 (all top-five leagues), Opta via pl-catalogue this season. Percentiles cancel most differences in how sources count.
+- **Is a change real?** Each count is redrawn 300 times (Poisson; binomial for pass accuracy) to get a chance band for its percentile. A split-half check on this season's matches (odd vs even gameweeks) found real match-to-match swings 1.32 times the simulated variance, so all bands are widened by that. Where the source changes between seasons, the band adds the gap measured between two sources on the same 2024/25 matches. A number is a real change when it leaves its 95% band; a season-to-season change of style is real when at least 3 of the 15 are (luck alone: about 4%).
+- **Styles:** k-means with 8 clusters on every Premier League fingerprint since 2020/21. Names are matched to centres by a fixed description of each style, so a refit cannot swap them. Players close to two centres are shown as such.
+
+| Check | Result |
+|---|---|
+| Own next season is the closest of about 172 fingerprints | 38.8% (top 5: 70.7%; chance: 0.58%) |
+| Same player, same 2024/25 matches, two sources | average gap 2.2 percentile points, against 33.9 between different players |
+| Typical season-to-season change, and what chance alone gives | 13.4 and 11.3 points |
+| Changes that pass the test: moved club vs stayed | 46.2% (119) vs 32.9% (556) |
+
+Limits: event counts, not tracking data (no off-ball runs or pressing shape); dribbles are left out because this season's data lacks them; no possession adjustment, so part of a change can come from the team. `data/live/style_history.csv` keeps percentiles only, not SofaScore's own numbers. Players new to the league get earlier seasons only when the history is rebuilt (`python scripts/build_style.py --history`, which downloads the SofaScore data).
+
 **Known issues in the official 60-feature dataset** (left as they are, because its results are locked): market-history features were joined on names, so 110 rows (41 players, including Rodri, Alisson, Ederson and Gabriel) have none, and all 129 goalkeeper rows are missing `minutes_played`.
 
 ## 13. Run locally
@@ -222,6 +240,7 @@ Reproducing the pipeline outputs (no step re-runs the 2024 test):
 python scripts/generate_locked_rf_predictions.py   # rolling validation 2021-2023
 python scripts/build_prediction_intervals.py       # empirical forecast ranges
 python scripts/update_live.py                      # live prices and Europe percentiles (downloads data)
+python scripts/build_style.py                      # style fingerprints and drift (after update_live)
 python scripts/build_app_data.py                   # dashboard data (valuation history needs the raw DuckDB)
 ```
 
