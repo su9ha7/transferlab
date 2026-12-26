@@ -81,6 +81,16 @@ def test_shirt_numbers_are_matched_and_unique():
     assert len(m) / len(d) > 0.85
 
 
+def test_europe_copy_is_used_when_the_source_is_gone():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import update_live
+    assert update_live.europe_source(str(ROOT / "no-such-folder")) == str(update_live.EU_COPY)
+    for name in ("profiles.js", "positions.js", "cups.js", "players-2024-25.js", "players-2025-26.js",
+                 "players-2026-27.js", "LICENSE"):
+        assert (update_live.EU_COPY / name).stat().st_size > 1000
+
+
 def test_style_drift_is_consistent():
     import numpy as np
     prof = pd.read_csv(APP / "style_profiles.csv")

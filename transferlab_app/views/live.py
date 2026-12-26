@@ -158,8 +158,10 @@ def render() -> None:
                  "chosen for his position. It describes his numbers, not his overall quality.")
         with b:
             st.markdown(stat_bars(mine), unsafe_allow_html=True)
-        live = mine[mine.compared_with == "this season"].label.str.lower().tolist()
-        text = f'Compared with this season\'s players: {", ".join(live)}. ' if live else ""
+        now = mine[mine.compared_with.str.startswith("this season")]
+        live = now.label.str.lower().tolist()
+        when = now.compared_with.iloc[0].replace("this season", "this season's players") if live else ""
+        text = f'Compared with {when}: {", ".join(live)}. ' if live else ""
         st.markdown(f'<p class="tl-muted">{text}All other metrics compare his season so far with full 2025/26 seasons, the '
                     'latest with this detail for all five leagues. High tackles or clearances can also mean his team '
                     'defends a lot.</p>', unsafe_allow_html=True)

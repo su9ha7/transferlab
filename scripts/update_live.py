@@ -7,7 +7,9 @@ Run:  python scripts/update_live.py
 Sources, downloaded on each run
   pl-catalogue          github.com/oladeeayo/pl-catalogue          squads, match stats, Transfermarkt values
                         (non-commercial use, attribution required)
-  football-player-stats github.com/vttoly/football-player-stats    this season's top-5-league stats and roles (MIT)
+  football-player-stats github.com/vttoly/football-player-stats    this season's top-5-league stats and roles (MIT).
+                        Taken down in December 2026: when it cannot be reached, the copy in data/europe/ is used
+                        (this season's Europe numbers then run to mid-December).
 
 Already in this repo
   data/processed/*, data/app/valuation_history.csv      past seasons
@@ -48,6 +50,8 @@ ROOT = Path(__file__).resolve().parents[1]
 P, APP, LIVE = ROOT / "data" / "processed", ROOT / "data" / "app", ROOT / "data" / "live"
 PL_URL = "https://raw.githubusercontent.com/oladeeayo/pl-catalogue/main/data/2026-27"
 EU_URL = "https://raw.githubusercontent.com/vttoly/football-player-stats/main/data"
+EU_COPY = ROOT / "data" / "europe"        # last good copy (16 Dec 2026), used when EU_URL cannot be reached
+EU_COPY_DATE = "16 Dec"
 SEASON = 2026
 GAP = 0.25                 # stats price this far from the market value counts as a gap
 MIN_MINUTES = 450          # below this, per-90 numbers are mostly noise
@@ -116,6 +120,16 @@ END = ["log_value", "since_summer", "from_peak", "age", "pos_Attack", "pos_Midfi
 
 
 # ------------------------------------------------------------------ loading
+def europe_source(eu: str) -> str:
+    """The Europe data folder to use: the one asked for, or the copy in data/europe/ if it cannot be reached."""
+    try:
+        read(eu, "profiles.js")
+        return eu
+    except (OSError, ValueError) as e:                  # HTTP 404, no network, missing folder
+        print(f"Europe data not reachable at {eu} ({e}); using the copy in {EU_COPY}")
+        return str(EU_COPY)
+
+
 def read(base: str, name: str) -> str:
     if base.startswith("http"):
         with urllib.request.urlopen(f"{base}/{name}", timeout=60) as r:
@@ -464,7 +478,7 @@ def europe_this_season(eu, roles):
                          "clean_sheets": (e["cs"] / e["gk_mp"] * 100).where(gk)})
 
 
-def percentiles(d, gw, live, ref):
+def percentiles(d, gw, live, ref, live_label="this season"):
     played = gw[gw["minutes"] > 0]
     sheets = played.assign(kept=(played["goals_conceded"] == 0) & (played["minutes"] >= 60)).groupby("element")["kept"].mean() * 100
     rows = []
@@ -480,7 +494,7 @@ def percentiles(d, gw, live, ref):
             pct = (below + same / 2) * 100
             rows.append({"player_id": r.player_id, "metric": key, "label": label, "value": round(v, 3),
                          "percentile": round(pct if up else 100 - pct, 1), "peers": len(peers),
-                         "compared_with": "this season" if group == "live" else "2025/26"})
+                         "compared_with": live_label if group == "live" else "2025/26"})
     return pd.DataFrame(rows)
 
 
@@ -531,6 +545,7 @@ def main():
     ap.add_argument("--eu", default=EU_URL, help="football-player-stats data folder (URL or local path)")
     a = ap.parse_args()
 
+    a.eu = europe_source(a.eu)
     d, roles = load_players(a.pl, a.eu)
     value_date = d.attrs["value_date"]
     gw = table(a.pl, "gws/merged_gw.csv").merge(table(a.pl, "fixtures.csv")[["fixture_id", "kickoff_time", "finished"]], on="fixture_id")
@@ -572,7 +587,9 @@ def main():
         now.loc[rows, "price_low"], now.loc[rows, "price_high"] = now["price_now"] * np.exp(lo), now["price_now"] * np.exp(hi)
     now["price_end"], now["end_low"], now["end_high"], metrics["test_end_of_season"] = end_of_season(now)
 
-    pc = percentiles(d, gw, europe_this_season(a.eu, roles), pd.read_csv(LIVE / "europe_2025_26_reference.csv"))
+    live_label = "this season" if a.eu.startswith("http") else f"this season to {EU_COPY_DATE}"
+    pc = percentiles(d, gw, europe_this_season(a.eu, roles), pd.read_csv(LIVE / "europe_2025_26_reference.csv"), live_label)
+    metrics["europe_source"] = "online" if a.eu.startswith("http") else f"copy from {EU_COPY_DATE} 2026"
     now["rating"] = now["player_id"].map(pc.groupby("player_id")["percentile"].mean())
     now["minutes"] = now["player_id"].map(gw.groupby("element")["minutes"].sum()).fillna(0).astype(int)
     metrics["rated_players"] = int(now["rating"].notna().sum())
