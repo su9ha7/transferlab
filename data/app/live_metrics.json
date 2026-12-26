@@ -1,8 +1,8 @@
 {
   "value_date": "2026-10-14",
   "update_date": "2026-10-14",
-  "last_match": "2026-12-14",
-  "players": 577,
+  "last_match": "2026-12-21",
+  "players": 580,
   "test_price": {
     "players": 529,
     "mae": 2424401.319471446,
@@ -37,10 +37,10 @@
   },
   "test_no_earlier_value": {
     "players": 531,
-    "mae": 6584581.113934248,
-    "median_miss_pct": 23.578662771868807,
-    "within_10_pct": 26.17702448210923,
-    "within_20_pct": 45.38606403013183,
+    "mae": 6660035.9176788675,
+    "median_miss_pct": 22.71680418131229,
+    "within_10_pct": 25.98870056497175,
+    "within_20_pct": 43.50282485875706,
     "within_30_pct": 60.8286252354049
   },
   "test_stats_only": {
@@ -72,7 +72,7 @@
         "no_change_mae": 6119780.793319415
       },
       "2025": {
-        "mae": 4349167.513306739,
+        "mae": 4349167.513306738,
         "no_change_mae": 5568478.260869565
       }
     },
@@ -80,7 +80,8 @@
     "no_change_mae": 5472464.016449623,
     "median_miss_pct": 18.119008935916106
   },
-  "rated_players": 276,
+  "europe_source": "copy from 16 Dec 2026",
+  "rated_players": 285,
   "test_stats_only_injured": {
     "share_of_real_value_pct": 89.83804003878006,
     "players": 83,
@@ -92,8 +93,8 @@
   },
   "track_record": [],
   "saved_lists": {
-    "count": 1,
+    "count": 2,
     "first": "2026-12-16",
-    "latest": "2026-12-16"
+    "latest": "2026-12-22"
   }
 }

@@ -234,36 +234,36 @@
   "players_shown": 407,
   "players_with_two_seasons": 325,
   "self_match": {
-    "pairs": 652,
-    "top1_pct": 38.8,
-    "top5_pct": 70.7,
+    "pairs": 651,
+    "top1_pct": 39.3,
+    "top5_pct": 71.6,
     "chance_top1_pct": 0.58,
     "median_rank": 2.0
   },
   "real_dims_needed": 3,
   "noise_check": {
-    "players": 110,
-    "gameweeks": 15,
+    "players": 129,
+    "gameweeks": 16,
     "ratios": {
-      "Tackles": 1.39,
-      "Ball recoveries": 1.2,
-      "Clearances, blocks and interceptions": 1.32
+      "Tackles": 1.26,
+      "Ball recoveries": 1.15,
+      "Clearances, blocks and interceptions": 1.35
     },
-    "inflation_used": 1.32
+    "inflation_used": 1.26
   },
-  "share_real_stayed": 22.3,
-  "share_real_moved": 42.9,
+  "share_real_stayed": 24.3,
+  "share_real_moved": 46.2,
   "source_check": {
     "players": 167,
     "same_player_gap": 2.2,
     "different_player_gap": 33.9
   },
   "typical_change": 13.4,
-  "typical_chance": 12.0,
-  "real_change_stayed": 1.95,
-  "real_change_moved": 4.05,
+  "typical_chance": 11.7,
+  "real_change_stayed": 2.11,
+  "real_change_moved": 4.26,
   "pairs_stayed": 556,
   "pairs_moved": 119,
-  "current_population": 290,
-  "current_min_minutes": 355
+  "current_population": 286,
+  "current_min_minutes": 379
 }
